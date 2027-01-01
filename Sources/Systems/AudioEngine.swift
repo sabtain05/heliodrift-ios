@@ -84,3 +84,5 @@ final class FlightAudioEngine {
                 self.turbinePhase += twoPi * turbineFreq * invSr
                 if self.turbinePhase > twoPi { self.turbinePhase -= twoPi }
                 self.subPhase += twoPi * subFreq * invSr
+                if self.subPhase > twoPi { self.subPhase -= twoPi }
+
