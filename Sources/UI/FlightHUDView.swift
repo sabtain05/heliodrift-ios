@@ -60,3 +60,5 @@ struct FlightRootView: View {
             if controller == nil {
                 controller = FlightSceneController(telemetry: telemetry)
             }
+        }
+    }
