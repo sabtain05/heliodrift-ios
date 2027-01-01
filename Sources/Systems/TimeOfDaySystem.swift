@@ -182,3 +182,5 @@ final class TimeOfDaySystem {
         state.phase = classifyPhase(h)
 
         state.skyZenith = simd_mix(state.skyZenith, simd_mix(a.skyZenith, b.skyZenith, SIMD3(repeating: t)), SIMD3(repeating: blend))
+        state.skyMid = simd_mix(state.skyMid, simd_mix(a.skyMid, b.skyMid, SIMD3(repeating: t)), SIMD3(repeating: blend))
+        state.skyHorizon = simd_mix(state.skyHorizon, simd_mix(a.skyHorizon, b.skyHorizon, SIMD3(repeating: t)), SIMD3(repeating: blend))
