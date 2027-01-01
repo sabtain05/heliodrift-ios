@@ -136,3 +136,5 @@ final class FlightAudioEngine {
 
             self.lock.lock()
             self.flareEnv = flare
+            self.launchEnv = launch
+            self.boomEnv = boom
