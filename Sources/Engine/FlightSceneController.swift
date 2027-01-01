@@ -158,3 +158,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         playerVel = .zero
         speedKmh = FlightConfig.speedCruiseKmh
         targetSpeedKmh = FlightConfig.speedCruiseKmh
+        displaySpeedKmh = FlightConfig.speedCruiseKmh
+        bankAngle = 0
