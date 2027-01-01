@@ -242,3 +242,5 @@ struct FlightRootView: View {
             .padding(24)
             .frame(maxWidth: 400)
             .background(Color(red: 0.03, green: 0.08, blue: 0.14).opacity(0.92))
+            .overlay(RoundedRectangle(cornerRadius: 10).stroke(Color.cyan.opacity(0.55), lineWidth: 1))
+            .cornerRadius(10)
