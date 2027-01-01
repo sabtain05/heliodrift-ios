@@ -148,3 +148,5 @@ final class HimalayanTerrainSystem {
         let valleyCol = SIMD3<Float>(0.21, 0.25, 0.26)
         let graniteCol = SIMD3<Float>(0.22 + strata * 0.14, 0.24 + strata * 0.14, 0.29 + strata * 0.15)
         let snowCol = SIMD3<Float>(0.92 + nVar * 0.06, 0.95 + nVar * 0.04, 0.98 + nVar * 0.02)
+
+        let rockBlend = min(max((y + 24.0) / 26.0, 0.0), 1.0)
