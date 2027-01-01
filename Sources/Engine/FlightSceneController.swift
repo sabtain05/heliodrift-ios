@@ -468,3 +468,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                     lightHaptic.impactOccurred()
                     break
                 }
+            }
+
