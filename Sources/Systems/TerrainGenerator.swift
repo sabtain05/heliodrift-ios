@@ -214,3 +214,5 @@ final class HimalayanTerrainSystem {
         let geometry = SCNGeometry(sources: [vSource, nSource, cSource], elements: [element])
         geometry.materials = [sharedMaterial]
         return geometry
+    }
+}
