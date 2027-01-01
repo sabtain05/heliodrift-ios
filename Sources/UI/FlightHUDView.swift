@@ -222,3 +222,5 @@ struct FlightRootView: View {
                 Button(action: {
                     if telemetry.state == .paused {
                         ctrl.togglePause()
+                    } else {
+                        ctrl.launchSortie()
