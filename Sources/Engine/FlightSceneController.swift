@@ -614,3 +614,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     private func applyAtmosphere(forceSkyTexture: Bool) {
         let tod = todSystem.state
         if forceSkyTexture {
+            scene.background.contents = todSystem.makeSkyGradientImage()
+        }
