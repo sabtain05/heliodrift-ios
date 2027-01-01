@@ -22,3 +22,5 @@ jobs:
       - name: Build Heliodrift for iOS Simulator
         run: |
           xcodebuild \
+            -project Heliodrift.xcodeproj \
+            -scheme Heliodrift \
