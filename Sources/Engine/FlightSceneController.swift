@@ -548,3 +548,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         missileAlert += (maxAlert - missileAlert) * min(max(dt * 8.0, 0.0), 1.0)
     }
 
+    private func spawnSamMissile() {
+        for m in missiles where !m.active {
