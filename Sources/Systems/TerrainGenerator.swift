@@ -34,3 +34,5 @@ final class HimalayanTerrainSystem {
     func update(worldOffsetZ: Float) {
         guard !chunks.isEmpty else { return }
         var minBaseZ = chunks[0].baseWorldZ
+        for c in chunks where c.baseWorldZ < minBaseZ {
+            minBaseZ = c.baseWorldZ
