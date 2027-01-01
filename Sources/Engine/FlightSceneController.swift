@@ -342,3 +342,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
         difficulty = min(max(distance / 9000.0, 0.0), 1.0)
         let baseCruise = FlightConfig.speedCruiseKmh + difficulty * 220.0
+
+        if throttleInput > 0 {
