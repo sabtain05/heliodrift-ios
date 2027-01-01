@@ -12,3 +12,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     private let todSystem = TimeOfDaySystem()
     private let terrainSystem = HimalayanTerrainSystem()
     private let cloudSystem = CloudSystem()
+    private let jf17: JF17Rig
+
