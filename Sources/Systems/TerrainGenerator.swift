@@ -72,3 +72,5 @@ final class HimalayanTerrainSystem {
             h = h + (-29.5 - h) * (riverT * riverT * 0.88)
         }
         return h
+    }
+
