@@ -54,3 +54,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     private var flareCooldown: Float = 0.0
     private var interceptorCooldown: Float = 0.0
     private var missileSpawnTimer: Float = 2.8
+    private var interceptorWingSide: Int = 0
+    private var boostActive: Bool = false
