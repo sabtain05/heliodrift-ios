@@ -162,3 +162,5 @@ struct FlightRootView: View {
                     }
                     .font(.system(size: 11, weight: .bold, design: .monospaced))
 
+                    Text(telemetry.flaresReady ? "FLARES READY" : "FLARES RELOADING")
+                        .font(.system(size: 10, weight: .bold, design: .monospaced))
