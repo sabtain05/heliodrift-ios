@@ -72,3 +72,5 @@ final class CloudSystem {
     private func createCluster(z: Float, layer: Int) -> Cluster {
         let holder = SCNNode()
         var cluster = Cluster(node: holder, position: .zero, drift: .zero, radius: 22.0, layer: layer)
+        resetCluster(&cluster, z: z)
+
