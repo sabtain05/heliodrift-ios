@@ -50,3 +50,5 @@ final class TimeOfDaySystem {
             sunColor: SIMD3(1.00, 0.84, 0.58),
             ambient: SIMD3(0.46, 0.44, 0.46),
             fog: SIMD3(0.820, 0.740, 0.660),
+            cloudLit: SIMD3(1.00, 0.91, 0.78),
+            fogStart: 95.0, fogEnd: 560.0, sunIntensity: 0.88, starAlpha: 0.10, navLight: 0.35
