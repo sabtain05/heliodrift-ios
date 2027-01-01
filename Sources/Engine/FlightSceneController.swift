@@ -558,3 +558,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
             m.active = true
             m.tracking = true
+            m.decoyed = false
+            m.decoyFlareIndex = -1
