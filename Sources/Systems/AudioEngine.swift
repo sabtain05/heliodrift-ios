@@ -18,3 +18,5 @@ final class FlightAudioEngine {
     // One-shot envelope triggers
     private var flareEnv: Float = 0.0
     private var launchEnv: Float = 0.0
+    private var boomEnv: Float = 0.0
+
