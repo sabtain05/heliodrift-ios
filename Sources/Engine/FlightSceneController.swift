@@ -306,3 +306,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         cloudImmersion += (targetImmersion - cloudImmersion) * min(max(dt * 4.5, 0.0), 1.0)
 
         if state == .title {
+            bankAngle = sin(elapsed * 0.72) * 0.24
+            pitchAngle = cos(elapsed * 0.55) * 0.06
