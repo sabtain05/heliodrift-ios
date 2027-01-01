@@ -78,3 +78,5 @@ final class CloudSystem {
         for p in 0..<FlightConfig.puffsPerCluster {
             let angle = (Float(p) / Float(FlightConfig.puffsPerCluster)) * 2.0 * .pi + Float.random(in: -0.35...0.35)
             let spread = p == 0 ? 0.0 : Float.random(in: 0.45...1.15) * baseRadius
+            let puffSize = CGFloat(baseRadius * Float.random(in: 1.45...2.35))
+
