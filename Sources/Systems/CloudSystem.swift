@@ -90,3 +90,5 @@ final class CloudSystem {
             )
             let billboard = SCNBillboardConstraint()
             billboard.freeAxes = .all
+            puffNode.constraints = [billboard]
+            holder.addChildNode(puffNode)
