@@ -30,3 +30,5 @@ A native iOS 3D open-world **JF-17 Thunder** flight experience across the Himala
 
 ## Requirements
 
+- **iOS 16.0+** (iPhone & iPad)
+- **Xcode 15.0+** on macOS
