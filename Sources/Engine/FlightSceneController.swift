@@ -136,3 +136,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             scene.rootNode.addChildNode(n)
             missiles.append(SamMissileEntity(node: n))
         }
+        for _ in 0..<FlightConfig.maxFlares {
+            let n = AircraftBuilder.buildFlareNode()
