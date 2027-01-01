@@ -194,3 +194,5 @@ enum AircraftBuilder {
         m.lightingModel = .constant
         m.diffuse.contents = color
         m.emission.contents = color
+        m.writesToDepthBuffer = false
+        return m
