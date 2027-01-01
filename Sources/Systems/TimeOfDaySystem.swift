@@ -122,3 +122,5 @@ final class TimeOfDaySystem {
         sample(hours: localHours, blend: blend)
     }
 
+    private func currentDeviceLocalHours() -> Float {
+        let now = Date()
