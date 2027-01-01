@@ -26,3 +26,5 @@ enum TimePhase: Int {
         case .morning: return "MORNING"
         case .noon: return "NOON"
         case .evening: return "EVENING"
+        case .night: return "NIGHT"
+        }
