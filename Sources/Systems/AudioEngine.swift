@@ -178,3 +178,5 @@ final class FlightAudioEngine {
         flareEnv = 1.0
         lock.unlock()
     }
+
+    func triggerInterceptorLaunch() {
