@@ -382,3 +382,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let hCenter = HimalayanTerrainSystem.sampleHeight(worldX: playerPos.x, worldZ: wz)
         let hLeft = HimalayanTerrainSystem.sampleHeight(worldX: playerPos.x - 2.4, worldZ: wz)
         let hRight = HimalayanTerrainSystem.sampleHeight(worldX: playerPos.x + 2.4, worldZ: wz)
+        let hAhead = HimalayanTerrainSystem.sampleHeight(worldX: playerPos.x + playerVel.x * 0.18, worldZ: wz - 14.0)
+        let clearanceNow = playerPos.y - max(hCenter, max(hLeft, hRight))
