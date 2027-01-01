@@ -470,3 +470,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                 }
             }
 
+            if cm.age > 3.6 || cm.position.z < -520.0 {
+                cm.active = false
