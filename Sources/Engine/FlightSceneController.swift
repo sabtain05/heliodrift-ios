@@ -240,3 +240,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     func fireAntiMissile() {
         guard state == .playing, interceptorCooldown <= 0.0 else { return }
         interceptorCooldown = FlightConfig.interceptorCooldown
+        audio.triggerInterceptorLaunch()
+        lightHaptic.impactOccurred()
