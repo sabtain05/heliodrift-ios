@@ -60,3 +60,5 @@ final class CloudSystem {
                 clusters[i].position.z
             )
 
+            let dist = simd_distance(playerPos, clusters[i].position)
+            if dist < clusters[i].radius * 1.15 {
