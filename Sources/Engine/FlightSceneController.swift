@@ -390,3 +390,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             triggerCrash(.terrain)
             return
         }
+
+        let targetWarn: Float = minClearance < 12.0 ? min(max(1.0 - (minClearance - 1.35) / 10.65, 0.0), 1.0) : 0.0
