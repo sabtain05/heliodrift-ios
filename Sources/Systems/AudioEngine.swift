@@ -134,3 +134,5 @@ final class FlightAudioEngine {
                 outData[i] = max(-0.95, min(0.95, sample))
             }
 
+            self.lock.lock()
+            self.flareEnv = flare
