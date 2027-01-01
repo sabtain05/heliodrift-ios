@@ -60,3 +60,5 @@ enum AircraftBuilder {
         root.addChildNode(tankNode)
         addBox(to: root, size: (0.05, 0.24, 0.82), pos: (-0.34, -0.24, 1.55), mat: darkGrey)
         addBox(to: root, size: (0.05, 0.24, 0.82), pos: (0.34, -0.24, 1.55), mat: darkGrey)
+
+        // Wingtip missile rails & twin underwing anti-missile pods
