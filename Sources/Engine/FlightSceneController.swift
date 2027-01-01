@@ -416,3 +416,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     private func updateFlares(dt: Float, moveZ: Float) {
         for f in flares where f.active {
             f.life -= dt
+            if f.life <= 0 {
+                f.active = false
