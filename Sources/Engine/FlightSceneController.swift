@@ -650,3 +650,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let showNav = nav > 0.05
         jf17.portNavNode.isHidden = !showNav
         jf17.stbdNavNode.isHidden = !showNav
+        jf17.tailStrobeNode.isHidden = !showNav || sin(elapsed * 8.5) <= 0.55
+
