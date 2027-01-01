@@ -10,3 +10,5 @@ enum GameState: Int {
 }
 
 enum CrashReason: Int {
+    case none = 0
+    case terrain = 1
