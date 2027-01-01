@@ -110,3 +110,5 @@ final class HimalayanTerrainSystem {
         var weight: Float = 1.0
 
         for _ in 0..<4 {
+            let n = valueNoise2D(x * freq, z * freq)
+            var ridge = 1.0 - abs(n * 2.0 - 1.0)
