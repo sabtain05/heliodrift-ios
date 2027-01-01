@@ -140,3 +140,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             let n = AircraftBuilder.buildFlareNode()
             scene.rootNode.addChildNode(n)
             flares.append(CounterFlareEntity(node: n))
+        }
+        for _ in 0..<FlightConfig.maxInterceptors {
