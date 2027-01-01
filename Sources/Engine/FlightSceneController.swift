@@ -588,3 +588,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let burst = SCNParticleSystem()
         burst.birthRate = 280
         burst.emissionDuration = 0.14
+        burst.loops = false
+        burst.particleLifeSpan = 0.65
