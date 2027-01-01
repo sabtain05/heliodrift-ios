@@ -66,3 +66,5 @@ final class FlightAudioEngine {
             self.lock.unlock()
 
             let invSr = Float(1.0 / sampleRate)
+            let twoPi = Float.pi * 2.0
+            let fanFreq = 135.0 + spd * 115.0
