@@ -96,3 +96,5 @@ final class CloudSystem {
 
         holder.position = SCNVector3(cluster.position.x, cluster.position.y, cluster.position.z)
         return cluster
+    }
+
