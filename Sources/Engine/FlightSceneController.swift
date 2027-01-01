@@ -160,3 +160,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         targetSpeedKmh = FlightConfig.speedCruiseKmh
         displaySpeedKmh = FlightConfig.speedCruiseKmh
         bankAngle = 0
+        pitchAngle = 0
+        yawAngle = 0
