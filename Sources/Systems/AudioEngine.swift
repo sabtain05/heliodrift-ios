@@ -104,3 +104,5 @@ final class FlightAudioEngine {
                     self.rwrClock = 0.0
                 }
 
+                if gpws > 0.30 {
+                    self.gpwsClock += invSr
