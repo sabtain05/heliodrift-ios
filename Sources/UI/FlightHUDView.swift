@@ -156,3 +156,5 @@ struct FlightRootView: View {
                         Text("ALT \(telemetry.altitudeMeters) M")
                             .foregroundColor(.gray)
                         if telemetry.boostActive {
+                            Text("• BOOST")
+                                .foregroundColor(.orange)
