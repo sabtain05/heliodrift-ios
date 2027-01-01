@@ -8,3 +8,5 @@ struct HeliodriftApp: App {
                 .statusBarHidden(true)
                 .persistentSystemOverlays(.hidden)
                 .preferredColorScheme(.dark)
+        }
+    }
