@@ -86,3 +86,5 @@ final class HimalayanTerrainSystem {
     }
 
     private static func valueNoise2D(_ x: Float, _ z: Float) -> Float {
+        let ix = Int32(floor(x))
+        let iz = Int32(floor(z))
