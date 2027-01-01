@@ -10,3 +10,4 @@ struct HeliodriftApp: App {
                 .preferredColorScheme(.dark)
         }
     }
+}
