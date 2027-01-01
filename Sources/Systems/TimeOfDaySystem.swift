@@ -10,3 +10,5 @@ struct SkyKeyframe {
     let sunColor: SIMD3<Float>
     let ambient: SIMD3<Float>
     let fog: SIMD3<Float>
+    let cloudLit: SIMD3<Float>
+    let fogStart: Float
