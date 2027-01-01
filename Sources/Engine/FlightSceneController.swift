@@ -150,3 +150,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
     // MARK: - Player Actions
 
+    func launchSortie() {
+        audio.startIfNeeded()
