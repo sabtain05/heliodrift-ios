@@ -16,3 +16,5 @@ final class HimalayanTerrainSystem {
     init() {
         let mat = SCNMaterial()
         mat.lightingModel = .blinn
+        mat.isDoubleSided = false
+        mat.roughness.contents = 0.88
