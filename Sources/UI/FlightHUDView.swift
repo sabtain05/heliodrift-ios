@@ -56,3 +56,5 @@ struct FlightRootView: View {
                 }
             }
         }
+        .onAppear {
+            if controller == nil {
