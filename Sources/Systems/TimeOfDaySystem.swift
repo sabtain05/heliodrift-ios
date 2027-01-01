@@ -168,3 +168,5 @@ final class TimeOfDaySystem {
                 idx = i
                 break
             }
+        }
+
