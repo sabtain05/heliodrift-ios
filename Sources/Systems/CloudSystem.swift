@@ -132,3 +132,5 @@ final class CloudSystem {
                 let billow = min(max(radial * 1.15 + (wave - 0.5) * 0.35, 0.0), 1.0)
                 let alpha = billow * billow * min(max((1.0 - dist) * 2.3, 0.0), 1.0)
                 let shade = min(max(0.66 - ny * 0.24 + wave * 0.14, 0.0), 1.0)
+
+                let idx = (y * size + x) * 4
