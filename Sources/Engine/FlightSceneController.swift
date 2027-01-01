@@ -576,3 +576,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         crashReason = reason
         shakeTimer = 0.78
         terrainWarning = 0
+        missileAlert = 0
+        jf17.rootNode.isHidden = true
