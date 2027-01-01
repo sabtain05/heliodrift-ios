@@ -190,3 +190,5 @@ enum AircraftBuilder {
     }
 
     private static func emissiveMaterial(_ color: UIColor) -> SCNMaterial {
+        let m = SCNMaterial()
+        m.lightingModel = .constant
