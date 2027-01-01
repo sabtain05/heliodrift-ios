@@ -44,3 +44,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     private var camRoll: Float = 0.0
 
     private var distance: Float = 0.0
+    private var worldOffsetZ: Float = 0.0
+    private var elapsed: Float = 0.0
