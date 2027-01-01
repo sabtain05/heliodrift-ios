@@ -48,3 +48,5 @@ struct FlightRootView: View {
                         .ignoresSafeArea()
                         .allowsHitTesting(false)
                 }
+
+                hudOverlay(ctrl: ctrl)
