@@ -662,3 +662,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         cameraNode.look(at: SCNVector3(camTarget.x, camTarget.y, camTarget.z), up: SCNVector3(sin(camRoll), cos(camRoll), 0), localFront: SCNVector3(0, 0, -1))
 
         let speedNorm = min(max((speedKmh - FlightConfig.speedMinKmh) / (FlightConfig.speedMaxKmh - FlightConfig.speedMinKmh), 0.0), 1.0)
+        cameraNode.camera?.fieldOfView = CGFloat(62.0 + speedNorm * 15.0 + (boostActive ? 5.0 : 0.0))
+    }
