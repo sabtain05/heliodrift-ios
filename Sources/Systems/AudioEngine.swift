@@ -90,3 +90,5 @@ final class FlightAudioEngine {
                 let whine = sin(self.turbinePhase) * (0.045 + spd * 0.065)
                 let reheat = (self.lp3 * 1.25 + sin(self.subPhase) * 0.24 + self.lp1 * 0.18) * ab * 0.42
                 let wind = (noise - self.lp1) * (0.06 + spd * 0.14 + bank * 0.05 + cloud * 0.08)
+
+                var cockpit: Float = 0.0
