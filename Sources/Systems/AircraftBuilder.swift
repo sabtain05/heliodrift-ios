@@ -48,3 +48,5 @@ enum AircraftBuilder {
         addBox(to: root, size: (0.30, 0.32, 1.75), pos: (0.48, -0.02, -0.52), mat: hullMid)
 
         // Cropped-delta main wings (inner + outer sweep)
+        addBox(to: root, size: (3.15, 0.08, 1.95), pos: (0, -0.04, 0.35), mat: hullLight)
+        addBox(to: root, size: (5.15, 0.065, 1.02), pos: (0, -0.04, 0.88), mat: hullLight)
