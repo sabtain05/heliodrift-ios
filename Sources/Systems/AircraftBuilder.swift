@@ -166,3 +166,5 @@ enum AircraftBuilder {
     static func buildFlareNode() -> SCNNode {
         let root = SCNNode()
         let halo = makeLightSphere(radius: 0.68, color: UIColor(red: 1.0, green: 0.66, blue: 0.18, alpha: 0.72))
+        let core = makeLightSphere(radius: 0.32, color: UIColor(red: 1.0, green: 0.98, blue: 0.88, alpha: 1.0))
+        root.addChildNode(halo)
