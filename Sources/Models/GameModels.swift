@@ -108,3 +108,5 @@ final class HUDTelemetry: ObservableObject {
     @Published var missileLockWarning: Bool = false
     @Published var flaresReady: Bool = true
     @Published var interceptorReady: Bool = true
+    @Published var cloudMistAlpha: Double = 0.0
+    @Published var tiltSteeringEnabled: Bool = false
