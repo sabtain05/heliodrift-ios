@@ -88,3 +88,5 @@ final class FlightAudioEngine {
 
                 let coreJet = (self.lp3 * 0.90 + self.lp2 * 0.44 + sin(self.fanPhase) * 0.09) * (0.32 + spd * 0.34)
                 let whine = sin(self.turbinePhase) * (0.045 + spd * 0.065)
+                let reheat = (self.lp3 * 1.25 + sin(self.subPhase) * 0.24 + self.lp1 * 0.18) * ab * 0.42
+                let wind = (noise - self.lp1) * (0.06 + spd * 0.14 + bank * 0.05 + cloud * 0.08)
