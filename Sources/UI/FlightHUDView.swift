@@ -236,3 +236,5 @@ struct FlightRootView: View {
                 }
                 Text("Drag Screen or Enable Tilt: Fly • Hold BOOST / BRAKE • Tap FLARE or INTERCEPT")
                     .font(.system(size: 11, weight: .medium, design: .monospaced))
+                    .foregroundColor(.gray)
+                    .multilineTextAlignment(.center)
