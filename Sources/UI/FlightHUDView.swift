@@ -264,3 +264,5 @@ struct FlightRootView: View {
         case .paused:
             return "Tap Resume to continue your Himalayan sortie."
         case .crashed:
+            if telemetry.crashReason == .missile {
+                return "A heat-seeking SAM locked onto your engine burner. Deploy FLARE decoys or fire INTERCEPT anti-missiles to survive."
