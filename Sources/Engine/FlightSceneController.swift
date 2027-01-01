@@ -308,3 +308,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         if state == .title {
             bankAngle = sin(elapsed * 0.72) * 0.24
             pitchAngle = cos(elapsed * 0.55) * 0.06
+            yawAngle = -bankAngle * 0.18
+            playerPos.x = sin(elapsed * 0.36) * 14.0
