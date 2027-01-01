@@ -154,3 +154,5 @@ struct FlightRootView: View {
                     }
                     HStack(spacing: 4) {
                         Text("ALT \(telemetry.altitudeMeters) M")
+                            .foregroundColor(.gray)
+                        if telemetry.boostActive {
