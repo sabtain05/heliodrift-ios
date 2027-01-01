@@ -10,3 +10,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     let audio = FlightAudioEngine()
 
     private let todSystem = TimeOfDaySystem()
+    private let terrainSystem = HimalayanTerrainSystem()
+    private let cloudSystem = CloudSystem()
