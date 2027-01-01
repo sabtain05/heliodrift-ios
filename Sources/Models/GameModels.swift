@@ -48,3 +48,5 @@ struct TimeOfDayState {
     var fogEnd: Float = 720.0
     var sunIntensity: Float = 1.15
     var starAlpha: Float = 0.0
+    var navLightIntensity: Float = 0.0
+}
