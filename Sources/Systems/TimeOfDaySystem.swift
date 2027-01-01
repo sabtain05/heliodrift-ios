@@ -136,3 +136,5 @@ final class TimeOfDaySystem {
         return h + m / 60.0 + s / 3600.0
     }
 
+    private func classifyPhase(_ h: Float) -> TimePhase {
+        if h >= 5.0 && h < 11.0 { return .morning }
