@@ -632,3 +632,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         starRootNode.isHidden = tod.starAlpha < 0.03
         starRootNode.opacity = CGFloat(tod.starAlpha)
     }
+
+    private func updateVisualNodes() {
