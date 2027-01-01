@@ -62,3 +62,5 @@ final class FlightAudioEngine {
             let gpws = self.gpwsAlert
             var flare = self.flareEnv
             var launch = self.launchEnv
+            var boom = self.boomEnv
+            self.lock.unlock()
