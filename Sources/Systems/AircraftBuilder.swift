@@ -22,3 +22,5 @@ enum AircraftBuilder {
         let pafGreen = material(UIColor(red: 0.09, green: 0.38, blue: 0.22, alpha: 1.0), metalness: 0.15, roughness: 0.55)
         let podWhite = material(UIColor(red: 0.84, green: 0.88, blue: 0.93, alpha: 1.0), metalness: 0.25, roughness: 0.40)
 
+        // Main fuselage & dorsal avionics spine
+        addBox(to: root, size: (0.76, 0.44, 4.75), pos: (0, 0, 0), mat: hullLight)
