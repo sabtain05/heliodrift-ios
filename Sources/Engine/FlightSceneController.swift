@@ -582,3 +582,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         audio.triggerBoom()
         heavyHaptic.impactOccurred()
         syncHUD()
+    }
+
