@@ -204,3 +204,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         } else {
             motionManager.stopDeviceMotionUpdates()
         }
+        syncHUD()
+    }
