@@ -46,3 +46,5 @@ final class HimalayanTerrainSystem {
                 chunks[i].node.geometry = buildChunkGeometry(baseWorldZ: minBaseZ)
                 renderZ = minBaseZ + worldOffsetZ
             }
+            chunks[i].node.position.z = renderZ
+        }
