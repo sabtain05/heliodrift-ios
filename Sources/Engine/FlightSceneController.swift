@@ -556,3 +556,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             let ridgeY = HimalayanTerrainSystem.sampleHeight(worldX: launchX, worldZ: -worldOffsetZ + launchZ)
             let launchY = max(ridgeY + 4.5, Float.random(in: 8...34))
 
+            m.active = true
+            m.tracking = true
