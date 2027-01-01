@@ -286,3 +286,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         elapsed += dt
         todSystem.update(dt: dt)
         if elapsed - lastSkyUpdateTime > 1.0 {
+            lastSkyUpdateTime = elapsed
+            applyAtmosphere(forceSkyTexture: true)
