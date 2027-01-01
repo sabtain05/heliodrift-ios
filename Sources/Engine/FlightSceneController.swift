@@ -594,3 +594,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         burst.particleVelocity = 22.0
         burst.particleVelocityVariation = 10.0
         burst.spreadingAngle = 180
+        burst.particleColor = UIColor(red: 1.0, green: 0.56, blue: 0.14, alpha: 1.0)
+        burst.blendMode = .additive
