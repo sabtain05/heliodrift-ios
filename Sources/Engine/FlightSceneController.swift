@@ -310,3 +310,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             pitchAngle = cos(elapsed * 0.55) * 0.06
             yawAngle = -bankAngle * 0.18
             playerPos.x = sin(elapsed * 0.36) * 14.0
+            playerPos.y = 30.0 + sin(elapsed * 0.65) * 3.0
+            camPos = SIMD3(playerPos.x * 0.78 - bankAngle * 3.0, playerPos.y + 3.8, 13.8)
