@@ -24,3 +24,5 @@
     <true/>
     <key>UIApplicationSceneManifest</key>
     <dict>
+        <key>UIApplicationSupportsMultipleScenes</key>
+        <false/>
