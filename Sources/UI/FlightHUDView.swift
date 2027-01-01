@@ -64,3 +64,5 @@ struct FlightRootView: View {
     }
 
     @ViewBuilder
+    private func hudOverlay(ctrl: FlightSceneController) -> some View {
+        VStack {
