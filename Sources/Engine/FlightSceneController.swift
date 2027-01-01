@@ -34,3 +34,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     private var playerPos = SIMD3<Float>(0, 28, 0)
     private var playerVel = SIMD3<Float>(0, 0, 0)
     private var speedKmh: Float = FlightConfig.speedCruiseKmh
+    private var targetSpeedKmh: Float = FlightConfig.speedCruiseKmh
+    private var displaySpeedKmh: Float = FlightConfig.speedCruiseKmh
