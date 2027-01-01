@@ -200,3 +200,5 @@ final class HimalayanTerrainSystem {
         let nSource = SCNGeometrySource(normals: normals)
         let colorData = colors.withUnsafeBufferPointer { Data(buffer: $0) }
         let cSource = SCNGeometrySource(
+            data: colorData,
+            semantic: .color,
