@@ -120,3 +120,5 @@ final class TimeOfDaySystem {
         let localHours = currentDeviceLocalHours()
         let blend: Float = immediate ? 1.0 : min(max(dt * 1.8, 0.02), 1.0)
         sample(hours: localHours, blend: blend)
+    }
+
