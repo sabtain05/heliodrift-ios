@@ -180,3 +180,5 @@ final class TimeOfDaySystem {
         state.hour = Int(floor(h)) % 24
         state.minute = Int(floor((h - floor(h)) * 60.0)) % 60
         state.phase = classifyPhase(h)
+
+        state.skyZenith = simd_mix(state.skyZenith, simd_mix(a.skyZenith, b.skyZenith, SIMD3(repeating: t)), SIMD3(repeating: blend))
