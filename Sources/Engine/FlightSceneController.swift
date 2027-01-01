@@ -28,3 +28,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     private let lightHaptic = UIImpactFeedbackGenerator(style: .medium)
     private let heavyHaptic = UIImpactFeedbackGenerator(style: .heavy)
 
+    // Simulation state
+    private var state: GameState = .title
