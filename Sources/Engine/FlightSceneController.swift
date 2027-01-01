@@ -112,3 +112,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         starMat.emission.contents = UIColor(red: 0.91, green: 0.95, blue: 1.0, alpha: 1.0)
         starGeom.materials = [starMat]
 
+        var seed: UInt32 = 420197
+        for _ in 0..<FlightConfig.maxStars {
