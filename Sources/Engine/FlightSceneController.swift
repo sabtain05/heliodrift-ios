@@ -486,3 +486,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
         let burnerPos = playerPos + SIMD3<Float>(0, 0, 2.38)
         let heatMult: Float = boostActive ? 1.48 : 1.0
+        var maxAlert: Float = 0.0
+
