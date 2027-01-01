@@ -200,3 +200,5 @@ struct FlightRootView: View {
             .background(Color.black.opacity(0.72))
             .overlay(RoundedRectangle(cornerRadius: 7).stroke(border.opacity(0.8), lineWidth: 1))
             .cornerRadius(7)
+            .gesture(
+                DragGesture(minimumDistance: 0)
