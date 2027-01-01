@@ -40,3 +40,5 @@ final class CloudSystem {
             red: CGFloat(tod.cloudLitColor.x),
             green: CGFloat(tod.cloudLitColor.y),
             blue: CGFloat(tod.cloudLitColor.z),
+            alpha: 0.78
+        )
