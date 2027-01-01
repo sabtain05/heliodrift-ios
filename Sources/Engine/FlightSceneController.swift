@@ -514,3 +514,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                         flares[m.decoyFlareIndex].active = false
                         flares[m.decoyFlareIndex].node.isHidden = true
                         m.active = false
+                        m.node.isHidden = true
+                        audio.triggerBoom()
