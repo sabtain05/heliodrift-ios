@@ -670,3 +670,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let kmh = Int(displaySpeedKmh + 0.5)
         let alt = 3200 + Int(playerPos.y * 68.0)
         let clock = String(format: "%02d:%02d", tod.hour, tod.minute)
+        let phase = tod.phase.displayName
+        let curState = state
