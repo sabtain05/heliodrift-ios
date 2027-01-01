@@ -156,3 +156,5 @@ final class HimalayanTerrainSystem {
 
     private func buildChunkGeometry(baseWorldZ: Float) -> SCNGeometry {
         let gx = FlightConfig.terrainGridX
+        let gz = FlightConfig.terrainGridZ
+        let vCount = gx * gz
