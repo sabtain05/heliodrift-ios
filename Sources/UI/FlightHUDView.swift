@@ -126,3 +126,5 @@ struct FlightRootView: View {
 
             Spacer()
 
+            HStack(alignment: .bottom) {
+                VStack(spacing: 9) {
