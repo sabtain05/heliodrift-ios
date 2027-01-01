@@ -4,3 +4,5 @@ import SwiftUI
 struct HeliodriftApp: App {
     var body: some Scene {
         WindowGroup {
+            FlightRootView()
+                .statusBarHidden(true)
