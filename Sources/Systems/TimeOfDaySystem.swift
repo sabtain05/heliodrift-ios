@@ -210,3 +210,5 @@ final class TimeOfDaySystem {
             if let gradient = CGGradient(colorsSpace: CGColorSpaceCreateDeviceRGB(), colors: colors, locations: locations) {
                 ctx.cgContext.drawLinearGradient(
                     gradient,
+                    start: CGPoint(x: 0, y: 0),
+                    end: CGPoint(x: 0, y: size.height),
