@@ -98,3 +98,5 @@ final class HimalayanTerrainSystem {
         let c = hash2D(ix, iz &+ 1)
         let d = hash2D(ix &+ 1, iz &+ 1)
 
+        let ab = a + (b - a) * u
+        let cd = c + (d - c) * u
