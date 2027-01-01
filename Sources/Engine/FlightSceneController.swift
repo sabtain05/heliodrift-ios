@@ -422,3 +422,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                 continue
             }
             f.velocity.y -= 9.5 * dt
+            f.position += f.velocity * dt
+            f.position.z += moveZ * 0.08
