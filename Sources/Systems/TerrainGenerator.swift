@@ -84,3 +84,5 @@ final class HimalayanTerrainSystem {
         n = n ^ (n >> 16)
         return Float(n & 0x7fffffff) / 2147483647.0
     }
+
+    private static func valueNoise2D(_ x: Float, _ z: Float) -> Float {
