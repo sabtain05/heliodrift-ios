@@ -130,3 +130,5 @@ final class FlightAudioEngine {
                     boom *= 0.99990
                 }
 
+                let sample = (coreJet + whine + reheat + wind + cockpit) * master + sfx
+                outData[i] = max(-0.95, min(0.95, sample))
