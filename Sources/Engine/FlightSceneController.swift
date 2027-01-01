@@ -36,3 +36,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     private var speedKmh: Float = FlightConfig.speedCruiseKmh
     private var targetSpeedKmh: Float = FlightConfig.speedCruiseKmh
     private var displaySpeedKmh: Float = FlightConfig.speedCruiseKmh
+    private var bankAngle: Float = 0.0
+    private var pitchAngle: Float = 0.0
