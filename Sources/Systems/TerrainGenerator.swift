@@ -68,3 +68,5 @@ final class HimalayanTerrainSystem {
 
         var h: Float = -28.0 + peakHeight
         if distValley < 24.0 {
+            let riverT = min(max(1.0 - distValley / 24.0, 0.0), 1.0)
+            h = h + (-29.5 - h) * (riverT * riverT * 0.88)
