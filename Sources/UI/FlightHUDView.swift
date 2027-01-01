@@ -170,3 +170,5 @@ struct FlightRootView: View {
                         .foregroundColor(telemetry.interceptorReady ? .cyan : .gray)
                 }
                 .padding(.horizontal, 16)
+                .padding(.vertical, 12)
+                .background(Color.black.opacity(0.68))
