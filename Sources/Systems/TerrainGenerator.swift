@@ -202,3 +202,5 @@ final class HimalayanTerrainSystem {
         let cSource = SCNGeometrySource(
             data: colorData,
             semantic: .color,
+            vectorCount: vCount,
+            usesFloatComponents: true,
