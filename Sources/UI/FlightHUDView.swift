@@ -16,3 +16,5 @@ struct SceneKitFlightView: UIViewRepresentable {
         view.allowsCameraControl = false
         view.backgroundColor = .black
         return view
+    }
+
