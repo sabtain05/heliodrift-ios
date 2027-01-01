@@ -150,3 +150,5 @@ final class FlightAudioEngine {
 
     func update(
         state: GameState,
+        speedKmh: Float,
+        boostActive: Bool,
