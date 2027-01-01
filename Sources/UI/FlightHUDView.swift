@@ -46,3 +46,5 @@ struct FlightRootView: View {
                     Color.white
                         .opacity(telemetry.cloudMistAlpha)
                         .ignoresSafeArea()
+                        .allowsHitTesting(false)
+                }
