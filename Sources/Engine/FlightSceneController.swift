@@ -694,3 +694,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             t.missileLockWarning = mWarn
             t.flaresReady = fReady
             t.interceptorReady = iReady
+            t.cloudMistAlpha = mist
+            t.tiltSteeringEnabled = tilt
