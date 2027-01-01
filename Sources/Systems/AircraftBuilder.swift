@@ -120,3 +120,5 @@ enum AircraftBuilder {
             tailStrobeNode: tailStrobe
         )
     }
+
+    static func buildSamMissileNode() -> SCNNode {
