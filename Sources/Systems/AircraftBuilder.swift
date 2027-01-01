@@ -24,3 +24,5 @@ enum AircraftBuilder {
 
         // Main fuselage & dorsal avionics spine
         addBox(to: root, size: (0.76, 0.44, 4.75), pos: (0, 0, 0), mat: hullLight)
+        addBox(to: root, size: (0.34, 0.22, 2.70), pos: (0, 0.28, 0.28), mat: hullMid)
+
