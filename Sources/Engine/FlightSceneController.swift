@@ -264,3 +264,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             let dir: SIMD3<Float> = bestTarget >= 0
                 ? simd_normalize(missiles[bestTarget].position - cm.position)
                 : SIMD3(0, 0, -1)
+            cm.velocity = dir * 225.0
+            cm.node.isHidden = false
