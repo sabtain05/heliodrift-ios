@@ -16,3 +16,5 @@ struct SkyKeyframe {
     let sunIntensity: Float
     let starAlpha: Float
     let navLight: Float
+}
+
