@@ -146,3 +146,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             scene.rootNode.addChildNode(n)
             interceptors.append(CounterMissileEntity(node: n))
         }
+    }
+
