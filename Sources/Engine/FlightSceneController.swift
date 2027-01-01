@@ -102,3 +102,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         buildEntityPools()
         applyAtmosphere(forceSkyTexture: true)
         syncHUD()
+    }
+
