@@ -202,3 +202,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             motionManager.deviceMotionUpdateInterval = 1.0 / 60.0
             motionManager.startDeviceMotionUpdates()
         } else {
+            motionManager.stopDeviceMotionUpdates()
+        }
