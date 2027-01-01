@@ -36,3 +36,5 @@ A native iOS 3D open-world **JF-17 Thunder** flight experience across the Himala
 
 ## Build & Run in Xcode
 
+1. Clone the repository:
+
