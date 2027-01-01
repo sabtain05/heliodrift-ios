@@ -604,3 +604,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         node.runAction(SCNAction.sequence([SCNAction.wait(duration: 1.2), SCNAction.removeFromParentNode()]))
     }
 
+    private func orientNode(_ node: SCNNode, along velocity: SIMD3<Float>) {
+        let len = simd_length(velocity)
