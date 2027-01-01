@@ -120,3 +120,5 @@ final class CloudSystem {
         c.radius = baseRadius * 1.45
     }
 
+    private static func generateBillowyPuffImage(size: Int) -> UIImage {
+        var pixels = [UInt8](repeating: 0, count: size * size * 4)
