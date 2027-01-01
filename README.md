@@ -54,3 +54,5 @@ xcodegen generate
 ## License
 
 MIT
+
+---
