@@ -12,3 +12,5 @@ final class CloudSystem {
         var layer: Int
     }
 
+    let rootNode = SCNNode()
+    private var clusters: [Cluster] = []
