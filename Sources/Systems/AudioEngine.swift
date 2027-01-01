@@ -112,3 +112,5 @@ final class FlightAudioEngine {
                         let f: Float = self.gpwsClock < 0.07 ? 780.0 : 520.0
                         cockpit += sin(twoPi * f * self.gpwsClock) * (0.16 + gpws * 0.12)
                     }
+                } else {
+                    self.gpwsClock = 0.0
