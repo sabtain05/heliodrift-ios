@@ -94,3 +94,5 @@ final class CounterMissileEntity {
         self.node = node
         self.node.isHidden = true
     }
+}
+
