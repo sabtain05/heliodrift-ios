@@ -50,3 +50,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     private var difficulty: Float = 0.0
     private var cloudImmersion: Float = 0.0
     private var terrainWarning: Float = 0.0
+    private var missileAlert: Float = 0.0
+    private var flareCooldown: Float = 0.0
