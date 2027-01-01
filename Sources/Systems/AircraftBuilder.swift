@@ -144,3 +144,5 @@ enum AircraftBuilder {
         return root
     }
 
+    static func buildCounterMissileNode() -> SCNNode {
+        let root = SCNNode()
