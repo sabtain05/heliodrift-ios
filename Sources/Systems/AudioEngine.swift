@@ -102,3 +102,5 @@ final class FlightAudioEngine {
                     }
                 } else {
                     self.rwrClock = 0.0
+                }
+
