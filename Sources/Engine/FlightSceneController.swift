@@ -332,3 +332,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         // Steering: touch drag + optional CoreMotion tilt
         var steerX = touchSteerX
         var steerY = touchSteerY
+        if tiltEnabled, let motion = motionManager.deviceMotion {
+            steerX = min(max(steerX + Float(motion.gravity.y) * 1.85, -1.0), 1.0)
