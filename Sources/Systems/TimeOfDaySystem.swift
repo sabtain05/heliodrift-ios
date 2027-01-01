@@ -166,3 +166,5 @@ final class TimeOfDaySystem {
         for i in 0..<(Self.keyframes.count - 1) {
             if h >= Self.keyframes[i].hour && h <= Self.keyframes[i + 1].hour {
                 idx = i
+                break
+            }
