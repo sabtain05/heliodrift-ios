@@ -134,3 +134,5 @@ final class TimeOfDaySystem {
         let m = Float(comps.minute ?? 0)
         let s = Float(comps.second ?? 0)
         return h + m / 60.0 + s / 3600.0
+    }
+
