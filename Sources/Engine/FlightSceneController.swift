@@ -680,3 +680,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let iReady = interceptorCooldown <= 0.01
         let mist = Double(min(max(cloudImmersion * 0.45, 0.0), 0.45))
         let tilt = tiltEnabled
+
+        DispatchQueue.main.async { [weak self] in
