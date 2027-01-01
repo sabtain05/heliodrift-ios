@@ -26,3 +26,5 @@ enum AircraftBuilder {
         addBox(to: root, size: (0.76, 0.44, 4.75), pos: (0, 0, 0), mat: hullLight)
         addBox(to: root, size: (0.34, 0.22, 2.70), pos: (0, 0.28, 0.28), mat: hullMid)
 
+        // Pointed radome nose cone & pitot needle
+        let nose = SCNCone(topRadius: 0.0, bottomRadius: 0.38, height: 1.72)
