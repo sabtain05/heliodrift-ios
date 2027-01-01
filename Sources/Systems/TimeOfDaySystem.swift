@@ -110,3 +110,5 @@ final class TimeOfDaySystem {
         )
     ]
 
+    private(set) var state = TimeOfDayState()
+
