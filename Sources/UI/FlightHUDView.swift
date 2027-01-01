@@ -140,3 +140,5 @@ struct FlightRootView: View {
 
                 Spacer()
 
+                VStack(alignment: .trailing, spacing: 3) {
+                    Text("AIRSPEED")
