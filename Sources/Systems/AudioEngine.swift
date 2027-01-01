@@ -190,3 +190,5 @@ final class FlightAudioEngine {
         boomEnv = 1.0
         lock.unlock()
     }
+
+    func stop() {
