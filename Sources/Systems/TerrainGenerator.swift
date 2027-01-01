@@ -28,3 +28,5 @@ final class HimalayanTerrainSystem {
             node.position = SCNVector3(0, 0, baseZ)
             rootNode.addChildNode(node)
             chunks.append(Chunk(node: node, baseWorldZ: baseZ))
+        }
+    }
