@@ -18,3 +18,5 @@ struct SceneKitFlightView: UIViewRepresentable {
         return view
     }
 
+    func updateUIView(_ uiView: SCNView, context: Context) {}
+}
