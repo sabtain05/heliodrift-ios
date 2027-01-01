@@ -22,3 +22,5 @@ final class HimalayanTerrainSystem {
         self.sharedMaterial = mat
 
         for i in 0..<FlightConfig.terrainChunks {
+            let baseZ = 94.0 - Float(i) * FlightConfig.terrainChunkLength
+            let geom = buildChunkGeometry(baseWorldZ: baseZ)
