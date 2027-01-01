@@ -278,3 +278,5 @@ struct FlightRootView: View {
         case .paused: return "RESUME"
         case .crashed: return "RELAUNCH"
         default: return "LAUNCH SORTIE"
+        }
+    }
