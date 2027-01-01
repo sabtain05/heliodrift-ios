@@ -216,3 +216,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         var firstFlareIdx = -1
         for k in 0..<3 {
             for (idx, f) in flares.enumerated() where !f.active {
+                let spreadX: Float = k == 0 ? -16.0 : (k == 1 ? 16.0 : Float.random(in: -6...6))
+                f.active = true
