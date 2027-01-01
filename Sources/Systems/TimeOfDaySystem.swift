@@ -14,3 +14,5 @@ struct SkyKeyframe {
     let fogStart: Float
     let fogEnd: Float
     let sunIntensity: Float
+    let starAlpha: Float
+    let navLight: Float
