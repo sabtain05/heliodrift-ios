@@ -80,3 +80,5 @@ final class CounterFlareEntity {
         self.node = node
         self.node.isHidden = true
     }
+}
+
