@@ -24,3 +24,5 @@ final class HimalayanTerrainSystem {
         for i in 0..<FlightConfig.terrainChunks {
             let baseZ = 94.0 - Float(i) * FlightConfig.terrainChunkLength
             let geom = buildChunkGeometry(baseWorldZ: baseZ)
+            let node = SCNNode(geometry: geom)
+            node.position = SCNVector3(0, 0, baseZ)
