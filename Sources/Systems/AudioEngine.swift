@@ -72,3 +72,5 @@ final class FlightAudioEngine {
             let subFreq = 56.0 + spd * 24.0
 
             for i in 0..<Int(frameCount) {
+                self.rngState = self.rngState &* 1664525 &+ 1013904223
+                let noise = (Float(self.rngState & 0xFFFF) / 32768.0) - 1.0
