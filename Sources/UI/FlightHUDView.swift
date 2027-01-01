@@ -108,3 +108,5 @@ struct FlightRootView: View {
                     }
                 }
             }
+            .padding(.horizontal, 16)
+            .padding(.top, 12)
