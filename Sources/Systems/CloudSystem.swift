@@ -126,3 +126,5 @@ final class CloudSystem {
             let ny = (Float(y) / Float(size - 1)) * 2.0 - 1.0
             for x in 0..<size {
                 let nx = (Float(x) / Float(size - 1)) * 2.0 - 1.0
+                let dist = sqrt(nx * nx + ny * ny)
+                let radial = min(max(1.0 - dist, 0.0), 1.0)
