@@ -208,3 +208,5 @@ struct FlightRootView: View {
     }
 
     @ViewBuilder
+    private func modalOverlay(ctrl: FlightSceneController) -> some View {
+        ZStack {
