@@ -14,3 +14,5 @@ final class HimalayanTerrainSystem {
     private let sharedMaterial: SCNMaterial
 
     init() {
+        let mat = SCNMaterial()
+        mat.lightingModel = .blinn
