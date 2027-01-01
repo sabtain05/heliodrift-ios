@@ -162,3 +162,5 @@ final class HimalayanTerrainSystem {
 
         var vertices = [SCNVector3](repeating: SCNVector3Zero, count: vCount)
         var normals = [SCNVector3](repeating: SCNVector3(0, 1, 0), count: vCount)
+        var colors = [SIMD3<Float>](repeating: SIMD3(0.5, 0.5, 0.5), count: vCount)
+        var indices: [UInt32] = []
