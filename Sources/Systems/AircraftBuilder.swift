@@ -110,3 +110,5 @@ enum AircraftBuilder {
         let tailStrobe = makeLightSphere(radius: 0.068, color: UIColor(red: 0.96, green: 0.98, blue: 1.0, alpha: 1.0))
         tailStrobe.position = SCNVector3(0.0, 1.50, 1.92)
         root.addChildNode(tailStrobe)
+
+        return JF17Rig(
