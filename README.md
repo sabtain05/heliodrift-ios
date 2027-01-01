@@ -16,3 +16,5 @@ A native iOS 3D open-world **JF-17 Thunder** flight experience across the Himala
 - **Real Terrain Collision (CFIT) & GPWS:** Authentic mountain/canyon collision detection with live `TERRAIN • PULL UP` cautions and cockpit GPWS warning tones.
 - **44.1 kHz Real-Time Synthesized Audio:** Native `AVAudioEngine` real-time synthesizer for RD-93 style turbofan exhaust, N2 compressor whine, boost reheat roar, canopy wind, RWR heat-seeker lock tones, GPWS alerts, flare pops, interceptor launch whoosh, and mid-air detonation booms.
 - **iOS-First Controls & Haptics:** Touch-drag steering, toggleable CoreMotion gyroscope tilt steering (`TILT ON/OFF`), tactile `INTERCEPT`, `FLARE`, `BOOST`, and `BRAKE` controls, haptic feedback, and a clean cockpit HUD with `KM/H` airspeed and altitude (no score system).
+
+## Controls (iPhone & iPad)
