@@ -2,3 +2,5 @@ name: Heliodrift
 options:
   bundleIdPrefix: com.sabtain05
   deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "16.0"
