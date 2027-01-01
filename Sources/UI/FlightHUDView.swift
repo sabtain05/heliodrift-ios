@@ -224,3 +224,5 @@ struct FlightRootView: View {
                         ctrl.togglePause()
                     } else {
                         ctrl.launchSortie()
+                    }
+                }) {
