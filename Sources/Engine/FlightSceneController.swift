@@ -258,3 +258,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             interceptorWingSide = 1 - interceptorWingSide
             cm.active = true
             cm.age = 0.0
+            cm.targetMissileIndex = bestTarget
+            cm.position = playerPos + SIMD3(wingSign * 1.45, -0.26, 0.35)
