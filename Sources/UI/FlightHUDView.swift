@@ -254,3 +254,5 @@ struct FlightRootView: View {
             return "PAUSED"
         case .crashed:
             return telemetry.crashReason == .missile ? "HEAT-SEEKER IMPACT" : "TERRAIN IMPACT (CFIT)"
+        default:
+            return "JF-17 THUNDER"
