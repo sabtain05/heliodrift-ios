@@ -454,3 +454,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             cm.position += cm.velocity * dt
             cm.node.position = SCNVector3(cm.position.x, cm.position.y, cm.position.z)
             orientNode(cm.node, along: cm.velocity)
+
+            for m in missiles where m.active {
