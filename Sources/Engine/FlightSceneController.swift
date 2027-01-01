@@ -68,3 +68,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     init(telemetry: HUDTelemetry) {
         self.telemetry = telemetry
         self.jf17 = AircraftBuilder.buildJF17()
+        super.init()
+        setupScene()
