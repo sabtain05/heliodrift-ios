@@ -88,3 +88,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         scene.rootNode.addChildNode(sunLightNode)
 
         let ambient = SCNLight()
+        ambient.type = .ambient
+        ambient.intensity = 520
