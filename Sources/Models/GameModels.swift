@@ -58,3 +58,5 @@ final class SamMissileEntity {
     var turnRate: Float = 3.2
     var decoyFlareIndex: Int = -1
     var tracking: Bool = false
+    var decoyed: Bool = false
+    var active: Bool = false
