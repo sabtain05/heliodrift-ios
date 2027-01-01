@@ -214,3 +214,5 @@ struct FlightRootView: View {
             VStack(spacing: 14) {
                 Text(overlayTitle)
                     .font(.system(size: 24, weight: .heavy, design: .monospaced))
+                    .foregroundColor(.cyan)
+                Text(overlayDescription)
