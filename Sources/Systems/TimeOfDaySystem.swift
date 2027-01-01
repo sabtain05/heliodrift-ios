@@ -204,3 +204,5 @@ final class TimeOfDaySystem {
                 UIColor(red: CGFloat(state.skyZenith.x), green: CGFloat(state.skyZenith.y), blue: CGFloat(state.skyZenith.z), alpha: 1.0).cgColor,
                 UIColor(red: CGFloat(state.skyMid.x), green: CGFloat(state.skyMid.y), blue: CGFloat(state.skyMid.z), alpha: 1.0).cgColor,
                 UIColor(red: CGFloat(state.skyHorizon.x), green: CGFloat(state.skyHorizon.y), blue: CGFloat(state.skyHorizon.z), alpha: 1.0).cgColor,
+                UIColor(red: CGFloat(state.fogColor.x), green: CGFloat(state.fogColor.y), blue: CGFloat(state.fogColor.z), alpha: 1.0).cgColor
+            ] as CFArray
