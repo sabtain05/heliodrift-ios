@@ -144,3 +144,5 @@ struct FlightRootView: View {
                     Text("AIRSPEED")
                         .font(.system(size: 10, weight: .bold, design: .monospaced))
                         .foregroundColor(.cyan)
+                    HStack(alignment: .lastTextBaseline, spacing: 4) {
+                        Text("\(telemetry.speedKmh)")
