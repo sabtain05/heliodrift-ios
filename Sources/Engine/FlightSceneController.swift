@@ -60,3 +60,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     // Input state
     private var touchSteerX: Float = 0.0
     private var touchSteerY: Float = 0.0
+    private var throttleInput: Int = 0
+    private var tiltEnabled: Bool = false
