@@ -26,3 +26,5 @@ final class HimalayanTerrainSystem {
             let geom = buildChunkGeometry(baseWorldZ: baseZ)
             let node = SCNNode(geometry: geom)
             node.position = SCNVector3(0, 0, baseZ)
+            rootNode.addChildNode(node)
+            chunks.append(Chunk(node: node, baseWorldZ: baseZ))
