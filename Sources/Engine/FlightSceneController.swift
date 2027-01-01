@@ -562,3 +562,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             m.decoyFlareIndex = -1
             m.age = 0
             m.turnRate = 3.2 + difficulty * 1.15
+            m.position = SIMD3(launchX, launchY, launchZ)
+            let burner = playerPos + SIMD3<Float>(0, 0, 2.38)
