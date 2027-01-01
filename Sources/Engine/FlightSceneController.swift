@@ -232,3 +232,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             if simd_distance(playerPos, m.position) < 320.0 {
                 m.tracking = false
                 m.decoyed = true
+                m.decoyFlareIndex = firstFlareIdx
+            }
