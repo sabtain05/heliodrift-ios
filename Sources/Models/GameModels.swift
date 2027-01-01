@@ -30,3 +30,5 @@ enum TimePhase: Int {
         }
     }
 }
+
+struct TimeOfDayState {
