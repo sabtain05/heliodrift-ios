@@ -152,3 +152,5 @@ final class HimalayanTerrainSystem {
         let rockBlend = min(max((y + 24.0) / 26.0, 0.0), 1.0)
         let base = simd_mix(valleyCol, graniteCol, SIMD3(repeating: rockBlend))
         return simd_mix(base, snowCol, SIMD3(repeating: snowFactor))
+    }
+
