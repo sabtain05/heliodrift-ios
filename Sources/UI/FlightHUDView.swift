@@ -66,3 +66,5 @@ struct FlightRootView: View {
     @ViewBuilder
     private func hudOverlay(ctrl: FlightSceneController) -> some View {
         VStack {
+            HStack(alignment: .top) {
+                HStack(spacing: 6) {
