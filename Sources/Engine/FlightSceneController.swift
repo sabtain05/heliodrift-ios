@@ -344,3 +344,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let baseCruise = FlightConfig.speedCruiseKmh + difficulty * 220.0
 
         if throttleInput > 0 {
+            targetSpeedKmh = FlightConfig.speedMaxKmh
+            boostActive = true
