@@ -536,3 +536,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                 let dist = simd_distance(burnerPos, m.position)
                 let alert = min(max(1.15 - dist / 340.0, 0.30), 1.0)
                 if alert > maxAlert { maxAlert = alert }
+                if dist < 3.45 || simd_distance(playerPos, m.position) < 3.25 {
+                    m.active = false
