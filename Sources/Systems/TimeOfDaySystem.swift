@@ -76,3 +76,5 @@ final class TimeOfDaySystem {
             fogStart: 155.0, fogEnd: 740.0, sunIntensity: 1.18, starAlpha: 0.0, navLight: 0.0
         ),
         SkyKeyframe(
+            hour: 17.4,
+            skyZenith: SIMD3(0.120, 0.210, 0.420),
