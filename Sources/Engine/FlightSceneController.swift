@@ -418,3 +418,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             f.life -= dt
             if f.life <= 0 {
                 f.active = false
+                f.node.isHidden = true
+                continue
