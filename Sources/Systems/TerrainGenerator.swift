@@ -128,3 +128,5 @@ final class HimalayanTerrainSystem {
         let shaped = mag + (mag * mag - mag) * 0.42
         return sign * shaped * (FlightConfig.terrainWidth * 0.5)
     }
+
+    private func vertexColor(worldX: Float, worldZ: Float, y: Float, ny: Float) -> SIMD3<Float> {
