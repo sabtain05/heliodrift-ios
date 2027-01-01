@@ -194,3 +194,5 @@ struct FlightRootView: View {
 
     private func throttleHoldButton(title: String, border: Color, onPress: @escaping () -> Void, onRelease: @escaping () -> Void) -> some View {
         Text(title)
+            .font(.system(size: 11, weight: .heavy, design: .monospaced))
+            .foregroundColor(border)
