@@ -22,3 +22,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
     private var missiles: [SamMissileEntity] = []
     private var flares: [CounterFlareEntity] = []
+    private var interceptors: [CounterMissileEntity] = []
+
