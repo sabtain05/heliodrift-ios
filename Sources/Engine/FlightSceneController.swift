@@ -682,3 +682,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let tilt = tiltEnabled
 
         DispatchQueue.main.async { [weak self] in
+            guard let t = self?.telemetry else { return }
+            t.state = curState
