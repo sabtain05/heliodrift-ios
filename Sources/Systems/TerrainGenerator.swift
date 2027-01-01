@@ -122,3 +122,5 @@ final class HimalayanTerrainSystem {
     }
 
     private func gridColumnX(_ ix: Int) -> Float {
+        let u = (Float(ix) / Float(FlightConfig.terrainGridX - 1)) * 2.0 - 1.0
+        let sign: Float = u < 0 ? -1.0 : 1.0
