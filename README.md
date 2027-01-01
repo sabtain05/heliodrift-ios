@@ -44,3 +44,5 @@ cd heliodrift-ios
 ```
 
 2. Generate the Xcode project:
+
+```bash
