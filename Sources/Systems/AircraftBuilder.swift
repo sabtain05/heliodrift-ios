@@ -138,3 +138,5 @@ enum AircraftBuilder {
         addBox(to: root, size: (1.15, 0.06, 0.65), pos: (0, 0, -1.45), mat: finMat)
         addBox(to: root, size: (0.06, 1.15, 0.65), pos: (0, 0, -1.45), mat: finMat)
 
+        let motor = makeLightSphere(radius: 0.58, color: UIColor(red: 1.0, green: 0.58, blue: 0.14, alpha: 0.95))
+        motor.position = SCNVector3(0, 0, -2.15)
