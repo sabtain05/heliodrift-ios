@@ -424,3 +424,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             f.velocity.y -= 9.5 * dt
             f.position += f.velocity * dt
             f.position.z += moveZ * 0.08
+            f.node.position = SCNVector3(f.position.x, f.position.y, f.position.z)
+            let s = max(0.2, f.life / f.maxLife)
