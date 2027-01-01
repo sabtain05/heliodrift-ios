@@ -10,3 +10,5 @@ A native iOS 3D open-world **JF-17 Thunder** flight experience across the Himala
   - **Morning (05:00–10:59):** Soft golden sunrise, light-blue sky, and warm valley mist.
   - **Noon (11:00–15:59):** Bright cerulean Himalayan sky, crisp daylight, and high visibility.
   - **Evening (16:00–18:59):** Golden-hour amber/orange horizon and dramatic canyon shadows.
+  - **Night (19:00–04:59):** Deep navy sky, moonlight, twinkling 3D starfield, and glowing navigation lights.
+- **Dynamic 3D Volumetric Clouds:** Three altitude layers of procedural billowy clouds that naturally surround and partially obscure the aircraft when flying through them.
