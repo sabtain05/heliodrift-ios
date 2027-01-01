@@ -428,3 +428,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             let s = max(0.2, f.life / f.maxLife)
             f.node.scale = SCNVector3(s, s, s)
         }
+    }
+
