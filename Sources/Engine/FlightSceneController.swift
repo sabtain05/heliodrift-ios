@@ -460,3 +460,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                     let mid = (cm.position + m.position) * 0.5
                     spawnExplosionBurst(at: mid)
                     m.active = false
+                    m.node.isHidden = true
+                    cm.active = false
