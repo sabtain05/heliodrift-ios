@@ -86,3 +86,5 @@ enum AircraftBuilder {
         outerCone.materials = [outerMat]
         let flameOuter = SCNNode(geometry: outerCone)
         flameOuter.position = SCNVector3(0, 0, 3.0)
+        flameOuter.eulerAngles.x = .pi * 0.5
+        root.addChildNode(flameOuter)
