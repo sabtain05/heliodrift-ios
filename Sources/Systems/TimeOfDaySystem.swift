@@ -198,3 +198,5 @@ final class TimeOfDaySystem {
     }
 
     func makeSkyGradientImage(size: CGSize = CGSize(width: 64, height: 256)) -> UIImage {
+        let renderer = UIGraphicsImageRenderer(size: size)
+        return renderer.image { ctx in
