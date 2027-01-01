@@ -108,3 +108,5 @@ final class HimalayanTerrainSystem {
         var amp: Float = 0.56
         var freq: Float = 1.0
         var weight: Float = 1.0
+
+        for _ in 0..<4 {
