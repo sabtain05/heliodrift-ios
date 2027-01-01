@@ -72,3 +72,5 @@ enum AircraftBuilder {
         addBox(to: root, size: (0.09, 1.38, 1.28), pos: (0, 0.80, 1.72), mat: hullMid)
         addBox(to: root, size: (0.105, 0.28, 0.44), pos: (0, 1.08, 1.78), mat: pafGreen)
 
+        // RD-93 exhaust nozzle
+        let nozzle = SCNCone(topRadius: 0.24, bottomRadius: 0.34, height: 0.42)
