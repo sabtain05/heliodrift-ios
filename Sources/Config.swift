@@ -26,3 +26,4 @@ enum FlightConfig {
 
     static let flareCooldown: Float = 2.6
     static let interceptorCooldown: Float = 2.2
+}
