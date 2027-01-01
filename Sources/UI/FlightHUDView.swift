@@ -98,3 +98,5 @@ struct FlightRootView: View {
 
                     Button(action: { ctrl.togglePause() }) {
                         Text("PAUSE")
+                            .font(.system(size: 12, weight: .bold, design: .monospaced))
+                            .foregroundColor(.cyan)
