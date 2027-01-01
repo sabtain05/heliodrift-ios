@@ -628,3 +628,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         ambientLightNode.light?.color = UIColor(red: CGFloat(tod.ambientColor.x), green: CGFloat(tod.ambientColor.y), blue: CGFloat(tod.ambientColor.z), alpha: 1.0)
         ambientLightNode.light?.intensity = 620
 
+        starRootNode.position = cameraNode.position
+        starRootNode.isHidden = tod.starAlpha < 0.03
