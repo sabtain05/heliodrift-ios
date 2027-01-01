@@ -160,3 +160,5 @@ enum AircraftBuilder {
         let plume = makeLightSphere(radius: 0.42, color: UIColor(red: 0.22, green: 0.74, blue: 0.97, alpha: 0.95))
         plume.position = SCNVector3(0, 0, -1.45)
         root.addChildNode(plume)
+        return root
+    }
