@@ -106,3 +106,5 @@ final class HimalayanTerrainSystem {
     private static func ridgedFBM(_ x: Float, _ z: Float) -> Float {
         var sum: Float = 0.0
         var amp: Float = 0.56
+        var freq: Float = 1.0
+        var weight: Float = 1.0
