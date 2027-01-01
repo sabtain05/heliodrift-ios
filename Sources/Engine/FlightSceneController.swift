@@ -466,3 +466,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                     shakeTimer = max(shakeTimer, 0.24)
                     audio.triggerBoom()
                     lightHaptic.impactOccurred()
+                    break
+                }
