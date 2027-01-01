@@ -100,3 +100,5 @@ final class HimalayanTerrainSystem {
 
         let ab = a + (b - a) * u
         let cd = c + (d - c) * u
+        return ab + (cd - ab) * v
+    }
