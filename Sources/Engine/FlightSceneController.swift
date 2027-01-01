@@ -664,3 +664,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let speedNorm = min(max((speedKmh - FlightConfig.speedMinKmh) / (FlightConfig.speedMaxKmh - FlightConfig.speedMinKmh), 0.0), 1.0)
         cameraNode.camera?.fieldOfView = CGFloat(62.0 + speedNorm * 15.0 + (boostActive ? 5.0 : 0.0))
     }
+
+    private func syncHUD() {
