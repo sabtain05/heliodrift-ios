@@ -76,3 +76,5 @@ final class HimalayanTerrainSystem {
 
     private static func valleyCenterX(_ worldZ: Float) -> Float {
         sin(worldZ * 0.0052) * 34.0 + cos(worldZ * 0.0021) * 18.0
+    }
+
