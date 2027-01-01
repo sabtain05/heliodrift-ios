@@ -672,3 +672,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let clock = String(format: "%02d:%02d", tod.hour, tod.minute)
         let phase = tod.phase.displayName
         let curState = state
+        let curCrash = crashReason
+        let curBoost = boostActive
