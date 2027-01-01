@@ -156,3 +156,5 @@ final class CloudSystem {
                 provider: provider,
                 decode: nil,
                 shouldInterpolate: true,
+                intent: .defaultIntent
+              ) else {
