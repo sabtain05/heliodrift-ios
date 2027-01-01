@@ -130,3 +130,5 @@ final class TimeOfDaySystem {
             calendar.timeZone = pkt
         }
         let comps = calendar.dateComponents([.hour, .minute, .second], from: now)
+        let h = Float(comps.hour ?? 12)
+        let m = Float(comps.minute ?? 0)
