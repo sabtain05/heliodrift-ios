@@ -300,3 +300,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         var moveZ = speedKmh * FlightConfig.speedToWorld * dt
         if state == .crashed { moveZ *= 0.14 }
 
+        worldOffsetZ += moveZ
+        terrainSystem.update(worldOffsetZ: worldOffsetZ)
