@@ -686,3 +686,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             t.state = curState
             t.crashReason = curCrash
             t.speedKmh = kmh
+            t.altitudeMeters = alt
+            t.boostActive = curBoost
