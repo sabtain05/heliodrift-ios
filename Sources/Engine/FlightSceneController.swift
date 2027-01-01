@@ -78,3 +78,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         camera.zNear = 0.5
         camera.zFar = 900.0
         cameraNode.camera = camera
+        cameraNode.position = SCNVector3(camPos.x, camPos.y, camPos.z)
+        scene.rootNode.addChildNode(cameraNode)
