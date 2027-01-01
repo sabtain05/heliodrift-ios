@@ -86,3 +86,5 @@ final class FlightAudioEngine {
                 self.subPhase += twoPi * subFreq * invSr
                 if self.subPhase > twoPi { self.subPhase -= twoPi }
 
+                let coreJet = (self.lp3 * 0.90 + self.lp2 * 0.44 + sin(self.fanPhase) * 0.09) * (0.32 + spd * 0.34)
+                let whine = sin(self.turbinePhase) * (0.045 + spd * 0.065)
