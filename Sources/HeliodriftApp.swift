@@ -6,3 +6,5 @@ struct HeliodriftApp: App {
         WindowGroup {
             FlightRootView()
                 .statusBarHidden(true)
+                .persistentSystemOverlays(.hidden)
+                .preferredColorScheme(.dark)
