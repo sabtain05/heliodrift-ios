@@ -8,3 +8,5 @@ struct SkyKeyframe {
     let skyMid: SIMD3<Float>
     let skyHorizon: SIMD3<Float>
     let sunColor: SIMD3<Float>
+    let ambient: SIMD3<Float>
+    let fog: SIMD3<Float>
