@@ -152,3 +152,5 @@ final class TimeOfDaySystem {
         }
         let nightH = h >= 19.0 ? (h - 19.0) : (h + 5.0)
         let nightT = nightH / 10.0
+        let elev = sin(nightT * .pi) * 0.62 + 0.16
+        let azim = 0.65 - 1.30 * nightT
