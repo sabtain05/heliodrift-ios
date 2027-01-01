@@ -172,3 +172,5 @@ final class FlightAudioEngine {
         gpwsAlert = state == .playing ? terrainWarning : 0.0
         lock.unlock()
     }
+
+    func triggerFlare() {
