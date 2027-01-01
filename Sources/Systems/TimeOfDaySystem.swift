@@ -178,3 +178,5 @@ final class TimeOfDaySystem {
 
         state.localHours = h
         state.hour = Int(floor(h)) % 24
+        state.minute = Int(floor((h - floor(h)) * 60.0)) % 60
+        state.phase = classifyPhase(h)
