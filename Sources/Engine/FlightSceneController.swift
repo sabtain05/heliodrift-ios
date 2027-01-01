@@ -478,3 +478,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     }
 
     private func updateHeatSeekingMissiles(dt: Float, moveZ: Float) {
+        missileSpawnTimer -= dt
+        if missileSpawnTimer <= 0 {
