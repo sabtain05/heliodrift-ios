@@ -692,3 +692,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             t.clockText = clock
             t.terrainWarning = tWarn
             t.missileLockWarning = mWarn
+            t.flaresReady = fReady
+            t.interceptorReady = iReady
