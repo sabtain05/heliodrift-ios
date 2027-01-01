@@ -126,3 +126,5 @@ final class TimeOfDaySystem {
         let now = Date()
         var calendar = Calendar.current
         if TimeZone.current.identifier == "Asia/Karachi",
+           let pkt = TimeZone(identifier: "Asia/Karachi") {
+            calendar.timeZone = pkt
