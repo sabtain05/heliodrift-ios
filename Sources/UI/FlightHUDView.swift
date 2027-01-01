@@ -210,3 +210,5 @@ struct FlightRootView: View {
     @ViewBuilder
     private func modalOverlay(ctrl: FlightSceneController) -> some View {
         ZStack {
+            Color.black.opacity(0.52).ignoresSafeArea()
+            VStack(spacing: 14) {
