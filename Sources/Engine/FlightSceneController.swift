@@ -638,3 +638,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         jf17.rootNode.position = SCNVector3(playerPos.x, playerPos.y + vib, playerPos.z)
         jf17.rootNode.eulerAngles = SCNVector3(pitchAngle, yawAngle, bankAngle)
 
+        let pulse: Float = 0.88 + sin(elapsed * 54.0) * 0.12
+        let flameLen: Float = boostActive ? (2.55 * pulse) : (0.85 * pulse)
