@@ -28,3 +28,5 @@ final class FlightAudioEngine {
     private var fanPhase: Float = 0.0
     private var turbinePhase: Float = 0.0
     private var subPhase: Float = 0.0
+    private var rwrClock: Float = 0.0
+    private var gpwsClock: Float = 0.0
