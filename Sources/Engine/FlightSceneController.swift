@@ -572,3 +572,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     }
 
     private func triggerCrash(_ reason: CrashReason) {
+        state = .crashed
+        crashReason = reason
