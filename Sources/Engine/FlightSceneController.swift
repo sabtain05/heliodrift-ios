@@ -114,3 +114,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
         var seed: UInt32 = 420197
         for _ in 0..<FlightConfig.maxStars {
+            seed = seed &* 1664525 &+ 1013904223
+            let u = Float(seed & 0xFFFF) / 65535.0
