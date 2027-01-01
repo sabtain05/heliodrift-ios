@@ -158,3 +158,5 @@ final class CloudSystem {
                 shouldInterpolate: true,
                 intent: .defaultIntent
               ) else {
+            return UIImage()
+        }
