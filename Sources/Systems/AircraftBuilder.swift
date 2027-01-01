@@ -146,3 +146,5 @@ enum AircraftBuilder {
 
     static func buildCounterMissileNode() -> SCNNode {
         let root = SCNNode()
+        let bodyMat = material(UIColor(red: 0.91, green: 0.94, blue: 0.97, alpha: 1.0), metalness: 0.25, roughness: 0.35)
+        let noseMat = emissiveMaterial(UIColor(red: 0.13, green: 0.83, blue: 0.93, alpha: 1.0))
