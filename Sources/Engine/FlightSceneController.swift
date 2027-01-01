@@ -642,3 +642,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let flameLen: Float = boostActive ? (2.55 * pulse) : (0.85 * pulse)
         jf17.flameOuterNode.scale = SCNVector3(1.0, flameLen, 1.0)
         jf17.flameOuterNode.geometry?.firstMaterial?.emission.contents = boostActive
+            ? UIColor(red: 1.0, green: 0.58, blue: 0.14, alpha: 0.90)
+            : UIColor(red: 0.36, green: 0.74, blue: 1.0, alpha: 0.75)
