@@ -318,3 +318,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             syncHUD()
             return
         }
+
+        if state == .crashed {
