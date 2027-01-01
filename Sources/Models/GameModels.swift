@@ -88,3 +88,5 @@ final class CounterMissileEntity {
     var age: Float = 0.0
     var targetMissileIndex: Int = -1
     var active: Bool = false
+    let node: SCNNode
+
