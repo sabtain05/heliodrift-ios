@@ -30,3 +30,5 @@ final class FlightAudioEngine {
     private var subPhase: Float = 0.0
     private var rwrClock: Float = 0.0
     private var gpwsClock: Float = 0.0
+    private var started = false
+
