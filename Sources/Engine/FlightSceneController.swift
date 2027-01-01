@@ -20,3 +20,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     private let starRootNode = SCNNode()
     private var starNodes: [SCNNode] = []
 
+    private var missiles: [SamMissileEntity] = []
+    private var flares: [CounterFlareEntity] = []
