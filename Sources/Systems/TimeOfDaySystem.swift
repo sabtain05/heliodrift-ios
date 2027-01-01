@@ -12,3 +12,5 @@ struct SkyKeyframe {
     let fog: SIMD3<Float>
     let cloudLit: SIMD3<Float>
     let fogStart: Float
+    let fogEnd: Float
+    let sunIntensity: Float
