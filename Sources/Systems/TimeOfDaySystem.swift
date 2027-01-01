@@ -176,3 +176,5 @@ final class TimeOfDaySystem {
         let rawT = min(max((h - a.hour) / span, 0.0), 1.0)
         let t = rawT * rawT * (3.0 - 2.0 * rawT)
 
+        state.localHours = h
+        state.hour = Int(floor(h)) % 24
