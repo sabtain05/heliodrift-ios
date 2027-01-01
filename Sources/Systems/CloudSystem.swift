@@ -28,3 +28,5 @@ final class CloudSystem {
         self.cloudMaterial = mat
 
         for i in 0..<FlightConfig.maxCloudClusters {
+            let layer = i % 3
+            let cluster = createCluster(z: -Float.random(in: 20...640), layer: layer)
