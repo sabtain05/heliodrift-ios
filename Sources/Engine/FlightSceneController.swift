@@ -598,3 +598,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         burst.blendMode = .additive
 
         let node = SCNNode()
+        node.position = SCNVector3(pos.x, pos.y, pos.z)
+        node.addParticleSystem(burst)
