@@ -18,3 +18,5 @@ A native iOS 3D open-world **JF-17 Thunder** flight experience across the Himala
 - **iOS-First Controls & Haptics:** Touch-drag steering, toggleable CoreMotion gyroscope tilt steering (`TILT ON/OFF`), tactile `INTERCEPT`, `FLARE`, `BOOST`, and `BRAKE` controls, haptic feedback, and a clean cockpit HUD with `KM/H` airspeed and altitude (no score system).
 
 ## Controls (iPhone & iPad)
+
+| Action | iOS Control |
