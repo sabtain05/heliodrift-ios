@@ -8,3 +8,5 @@ struct SceneKitFlightView: UIViewRepresentable {
         let view = SCNView(frame: .zero)
         view.scene = controller.scene
         view.delegate = controller
+        view.isPlaying = true
+        view.loops = true
