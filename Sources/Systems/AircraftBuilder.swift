@@ -8,3 +8,5 @@ struct JF17Rig {
     let flameCoreNode: SCNNode
     let portNavNode: SCNNode
     let stbdNavNode: SCNNode
+    let tailStrobeNode: SCNNode
+}
