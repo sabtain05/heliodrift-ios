@@ -24,3 +24,5 @@ targets:
         CURRENT_PROJECT_VERSION: "1"
     dependencies:
       - sdk: SceneKit.framework
+      - sdk: AVFoundation.framework
+      - sdk: CoreMotion.framework
