@@ -262,3 +262,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             cm.position = playerPos + SIMD3(wingSign * 1.45, -0.26, 0.35)
 
             let dir: SIMD3<Float> = bestTarget >= 0
+                ? simd_normalize(missiles[bestTarget].position - cm.position)
+                : SIMD3(0, 0, -1)
