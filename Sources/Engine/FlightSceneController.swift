@@ -96,3 +96,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         scene.rootNode.addChildNode(terrainSystem.rootNode)
         scene.rootNode.addChildNode(cloudSystem.rootNode)
         scene.rootNode.addChildNode(jf17.rootNode)
+        scene.rootNode.addChildNode(starRootNode)
+
