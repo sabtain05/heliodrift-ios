@@ -602,3 +602,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         node.addParticleSystem(burst)
         scene.rootNode.addChildNode(node)
         node.runAction(SCNAction.sequence([SCNAction.wait(duration: 1.2), SCNAction.removeFromParentNode()]))
+    }
+
