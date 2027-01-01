@@ -570,3 +570,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             return
         }
     }
+
+    private func triggerCrash(_ reason: CrashReason) {
