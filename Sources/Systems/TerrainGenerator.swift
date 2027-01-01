@@ -126,3 +126,5 @@ final class HimalayanTerrainSystem {
         let sign: Float = u < 0 ? -1.0 : 1.0
         let mag = abs(u)
         let shaped = mag + (mag * mag - mag) * 0.42
+        return sign * shaped * (FlightConfig.terrainWidth * 0.5)
+    }
