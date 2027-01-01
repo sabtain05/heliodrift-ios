@@ -618,3 +618,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         }
         scene.fogColor = UIColor(red: CGFloat(tod.fogColor.x), green: CGFloat(tod.fogColor.y), blue: CGFloat(tod.fogColor.z), alpha: 1.0)
         scene.fogStartDistance = CGFloat(tod.fogStart)
+        scene.fogEndDistance = CGFloat(tod.fogEnd)
+        scene.fogDensityExponent = 1.6
