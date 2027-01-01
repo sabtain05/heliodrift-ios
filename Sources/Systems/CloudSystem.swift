@@ -150,3 +150,5 @@ final class CloudSystem {
                 height: size,
                 bitsPerComponent: 8,
                 bitsPerPixel: 32,
+                bytesPerRow: size * 4,
+                space: colorSpace,
