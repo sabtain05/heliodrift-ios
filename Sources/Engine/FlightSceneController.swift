@@ -400,3 +400,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
         audio.update(
             state: state,
+            speedKmh: speedKmh,
+            boostActive: boostActive,
