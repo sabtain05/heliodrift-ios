@@ -22,3 +22,5 @@ final class TimeOfDaySystem {
     private static let keyframes: [SkyKeyframe] = [
         SkyKeyframe(
             hour: 0.0,
+            skyZenith: SIMD3(0.015, 0.030, 0.078),
+            skyMid: SIMD3(0.035, 0.065, 0.145),
