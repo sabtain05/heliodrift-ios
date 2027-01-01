@@ -74,3 +74,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
     private func setupScene() {
         let camera = SCNCamera()
+        camera.fieldOfView = 64.0
+        camera.zNear = 0.5
