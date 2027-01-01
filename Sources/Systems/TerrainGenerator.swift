@@ -60,3 +60,5 @@ final class HimalayanTerrainSystem {
         let majorRidge = ridgedFBM((worldX + warpX) * 0.0068, (worldZ + warpZ) * 0.0068)
         let detailRidge = ridgedFBM(worldX * 0.022 + 5.1, worldZ * 0.022 - 3.4)
 
+        var corridor = min(max((distValley - 36.0) / 145.0, 0.0), 1.0)
+        corridor = corridor * corridor * (3.0 - 2.0 * corridor)
