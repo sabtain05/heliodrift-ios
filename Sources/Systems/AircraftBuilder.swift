@@ -186,3 +186,5 @@ enum AircraftBuilder {
         m.diffuse.contents = color
         m.metalness.contents = metalness
         m.roughness.contents = roughness
+        return m
+    }
