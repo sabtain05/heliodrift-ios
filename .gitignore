@@ -6,3 +6,5 @@ build/
 *.xccheckout
 *.moved-aside
 *.hmap
+*.ipa
+*.dSYM.zip
