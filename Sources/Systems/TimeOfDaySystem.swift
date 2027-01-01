@@ -116,3 +116,5 @@ final class TimeOfDaySystem {
         update(dt: 1.0, immediate: true)
     }
 
+    func update(dt: Float, immediate: Bool = false) {
+        let localHours = currentDeviceLocalHours()
