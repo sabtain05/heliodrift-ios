@@ -684,3 +684,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         DispatchQueue.main.async { [weak self] in
             guard let t = self?.telemetry else { return }
             t.state = curState
+            t.crashReason = curCrash
+            t.speedKmh = kmh
