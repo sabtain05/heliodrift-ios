@@ -112,3 +112,5 @@ enum AircraftBuilder {
         root.addChildNode(tailStrobe)
 
         return JF17Rig(
+            rootNode: root,
+            flameOuterNode: flameOuter,
