@@ -56,3 +56,5 @@ final class TimeOfDaySystem {
         SkyKeyframe(
             hour: 9.0,
             skyZenith: SIMD3(0.125, 0.380, 0.740),
+            skyMid: SIMD3(0.400, 0.680, 0.920),
+            skyHorizon: SIMD3(0.860, 0.880, 0.860),
