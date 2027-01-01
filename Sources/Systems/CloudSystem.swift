@@ -16,3 +16,5 @@ final class CloudSystem {
     private var clusters: [Cluster] = []
     private let puffTexture: UIImage
     private let cloudMaterial: SCNMaterial
+
+    init() {
