@@ -38,3 +38,5 @@ enum AircraftBuilder {
         // Teardrop bubble canopy
         let canopy = SCNSphere(radius: 1.0)
         canopy.materials = [canopyMat]
+        let canopyNode = SCNNode(geometry: canopy)
+        canopyNode.scale = SCNVector3(0.30, 0.26, 0.98)
