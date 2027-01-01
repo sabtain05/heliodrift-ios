@@ -170,3 +170,5 @@ final class FlightAudioEngine {
         self.cloudImmersion = cloudImmersion
         rwrAlert = state == .playing ? missileAlert : 0.0
         gpwsAlert = state == .playing ? terrainWarning : 0.0
+        lock.unlock()
+    }
