@@ -20,3 +20,5 @@ final class CloudSystem {
     init() {
         self.puffTexture = Self.generateBillowyPuffImage(size: 128)
         let mat = SCNMaterial()
+        mat.diffuse.contents = puffTexture
+        mat.lightingModel = .constant
