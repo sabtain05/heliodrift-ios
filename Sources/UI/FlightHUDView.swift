@@ -36,3 +36,5 @@ struct FlightRootView: View {
                                 let sx = Float(max(-1, min(1, value.translation.width / 85.0)))
                                 let sy = Float(max(-1, min(1, -value.translation.height / 85.0)))
                                 ctrl.setTouchSteer(x: sx, y: sy)
+                            }
+                            .onEnded { _ in
