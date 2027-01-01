@@ -278,3 +278,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             return
         }
         let dt = Float(min(max(time - lastUpdateTime, 0.001), 0.05))
+        lastUpdateTime = time
+        stepSimulation(dt: dt)
