@@ -134,3 +134,5 @@ struct FlightRootView: View {
                     combatTapButton(title: "FLARE", border: .green, ready: telemetry.flaresReady) {
                         ctrl.deployFlares()
                     }
+                    throttleHoldButton(title: "BOOST", border: .orange, onPress: { ctrl.setThrottle(1) }, onRelease: { ctrl.setThrottle(0) })
+                    throttleHoldButton(title: "BRAKE", border: .cyan, onPress: { ctrl.setThrottle(-1) }, onRelease: { ctrl.setThrottle(0) })
