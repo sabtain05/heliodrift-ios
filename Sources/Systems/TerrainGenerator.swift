@@ -80,3 +80,5 @@ final class HimalayanTerrainSystem {
 
     private static func hash2D(_ ix: Int32, _ iz: Int32) -> Float {
         var n = ix &* 374761393 &+ iz &* 668265263
+        n = (n ^ (n >> 13)) &* 1274126177
+        n = n ^ (n >> 16)
