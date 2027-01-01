@@ -118,3 +118,5 @@ final class FlightAudioEngine {
 
                 var sfx: Float = 0.0
                 if flare > 0.001 {
+                    sfx += (noise * 0.45 + sin(self.fanPhase * 1.4) * 0.35) * flare * 0.48
+                    flare *= 0.99965
