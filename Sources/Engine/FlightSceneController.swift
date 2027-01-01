@@ -396,3 +396,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
         updateFlares(dt: dt, moveZ: moveZ)
         updateInterceptors(dt: dt)
+        updateHeatSeekingMissiles(dt: dt, moveZ: moveZ)
+
