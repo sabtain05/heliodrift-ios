@@ -46,3 +46,5 @@ final class CloudSystem {
         var maxImmersion: Float = 0.0
         for i in 0..<clusters.count {
             let speedScale: Float = clusters[i].layer == 0 ? 0.96 : (clusters[i].layer == 1 ? 0.90 : 0.72)
+            clusters[i].position.z += moveZ * speedScale + clusters[i].drift.z * dt
+            clusters[i].position.x += clusters[i].drift.x * dt
