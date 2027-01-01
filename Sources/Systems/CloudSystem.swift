@@ -116,3 +116,5 @@ final class CloudSystem {
         }
 
         c.position = SIMD3(x, y, z)
+        c.drift = SIMD3(Float.random(in: -3.0...3.0), Float.random(in: -0.2...0.2), Float.random(in: -1.2...1.2))
+        c.radius = baseRadius * 1.45
