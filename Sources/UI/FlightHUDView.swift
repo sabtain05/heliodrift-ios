@@ -118,3 +118,5 @@ struct FlightRootView: View {
                     .foregroundColor(isMissile ? Color(red: 1.0, green: 0.80, blue: 0.80) : Color(red: 1.0, green: 0.94, blue: 0.56))
                     .padding(.horizontal, 16)
                     .padding(.vertical, 8)
+                    .background((isMissile ? Color.red : Color.orange).opacity(0.75))
+                    .overlay(RoundedRectangle(cornerRadius: 6).stroke(isMissile ? Color.red : Color.yellow, lineWidth: 1))
