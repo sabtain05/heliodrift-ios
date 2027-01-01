@@ -622,3 +622,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         scene.fogDensityExponent = 1.6
 
         sunLightNode.light?.color = UIColor(red: CGFloat(tod.sunColor.x), green: CGFloat(tod.sunColor.y), blue: CGFloat(tod.sunColor.z), alpha: 1.0)
+        sunLightNode.light?.intensity = CGFloat(tod.sunIntensity * 1100.0)
+        sunLightNode.look(at: SCNVector3(-tod.sunDir.x, -tod.sunDir.y, -tod.sunDir.z))
