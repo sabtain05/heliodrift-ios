@@ -188,3 +188,5 @@ final class TimeOfDaySystem {
         state.ambientColor = simd_mix(state.ambientColor, simd_mix(a.ambient, b.ambient, SIMD3(repeating: t)), SIMD3(repeating: blend))
         state.fogColor = simd_mix(state.fogColor, simd_mix(a.fog, b.fog, SIMD3(repeating: t)), SIMD3(repeating: blend))
         state.cloudLitColor = simd_mix(state.cloudLitColor, simd_mix(a.cloudLit, b.cloudLit, SIMD3(repeating: t)), SIMD3(repeating: blend))
+        state.sunDir = simd_normalize(simd_mix(state.sunDir, celestialDirection(h), SIMD3(repeating: blend)))
+
