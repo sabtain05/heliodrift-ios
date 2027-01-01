@@ -56,3 +56,5 @@ final class HimalayanTerrainSystem {
 
         let warpX = (valueNoise2D(worldX * 0.006 + 11.3, worldZ * 0.006 - 4.7) - 0.5) * 38.0
         let warpZ = (valueNoise2D(worldX * 0.006 - 8.1, worldZ * 0.006 + 19.2) - 0.5) * 38.0
+
+        let majorRidge = ridgedFBM((worldX + warpX) * 0.0068, (worldZ + warpZ) * 0.0068)
