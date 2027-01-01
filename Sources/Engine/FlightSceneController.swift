@@ -180,3 +180,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         for cm in interceptors { cm.active = false; cm.node.isHidden = true }
         syncHUD()
     }
+
+    func togglePause() {
