@@ -156,3 +156,5 @@ final class FlightAudioEngine {
         cloudImmersion: Float,
         missileAlert: Float,
         terrainWarning: Float,
+        dt: Float
+    ) {
