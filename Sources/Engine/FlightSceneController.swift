@@ -610,3 +610,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let d = velocity / len
         node.eulerAngles = SCNVector3(-asin(min(max(d.y, -0.99), 0.99)), atan2(d.x, d.z), 0)
     }
+
+    private func applyAtmosphere(forceSkyTexture: Bool) {
