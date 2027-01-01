@@ -68,3 +68,5 @@ final class CloudSystem {
         }
         return maxImmersion
     }
+
+    private func createCluster(z: Float, layer: Int) -> Cluster {
