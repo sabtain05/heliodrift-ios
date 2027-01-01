@@ -316,3 +316,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             camRoll += (bankAngle * 0.22 - camRoll) * min(max(dt * 4.0, 0.0), 1.0)
             updateVisualNodes()
             syncHUD()
+            return
+        }
