@@ -62,3 +62,5 @@ final class SamMissileEntity {
     var active: Bool = false
     let node: SCNNode
 
+    init(node: SCNNode) {
+        self.node = node
