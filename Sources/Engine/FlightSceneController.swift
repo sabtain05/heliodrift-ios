@@ -62,3 +62,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     private var touchSteerY: Float = 0.0
     private var throttleInput: Int = 0
     private var tiltEnabled: Bool = false
+    private var lastUpdateTime: TimeInterval = 0
+    private var lastSkyUpdateTime: Float = -10.0
