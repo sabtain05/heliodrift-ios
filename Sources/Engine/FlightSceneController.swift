@@ -348,3 +348,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             boostActive = true
         } else if throttleInput < 0 {
             targetSpeedKmh = FlightConfig.speedMinKmh
+            boostActive = false
+        } else {
