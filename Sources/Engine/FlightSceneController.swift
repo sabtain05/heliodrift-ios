@@ -386,3 +386,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let clearanceNow = playerPos.y - max(hCenter, max(hLeft, hRight))
         let minClearance = min(clearanceNow, playerPos.y - hAhead)
 
+        if clearanceNow <= 1.35 {
+            triggerCrash(.terrain)
