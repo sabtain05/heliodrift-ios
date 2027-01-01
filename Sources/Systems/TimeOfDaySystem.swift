@@ -154,3 +154,5 @@ final class TimeOfDaySystem {
         let nightT = nightH / 10.0
         let elev = sin(nightT * .pi) * 0.62 + 0.16
         let azim = 0.65 - 1.30 * nightT
+        return simd_normalize(SIMD3(azim, elev, -0.88))
+    }
