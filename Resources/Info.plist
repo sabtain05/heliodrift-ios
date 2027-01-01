@@ -26,3 +26,5 @@
     <dict>
         <key>UIApplicationSupportsMultipleScenes</key>
         <false/>
+    </dict>
+    <key>UILaunchScreen</key>
