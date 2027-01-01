@@ -186,3 +186,5 @@ final class HimalayanTerrainSystem {
             }
         }
 
+        for iz in 0..<(gz - 1) {
+            for ix in 0..<(gx - 1) {
