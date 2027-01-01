@@ -340,3 +340,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         flareCooldown = max(0, flareCooldown - dt)
         interceptorCooldown = max(0, interceptorCooldown - dt)
 
+        difficulty = min(max(distance / 9000.0, 0.0), 1.0)
+        let baseCruise = FlightConfig.speedCruiseKmh + difficulty * 220.0
