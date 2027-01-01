@@ -194,3 +194,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
     func setThrottle(_ value: Int) {
         throttleInput = value
+    }
+
