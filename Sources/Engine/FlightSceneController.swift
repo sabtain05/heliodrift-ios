@@ -646,3 +646,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             : UIColor(red: 0.36, green: 0.74, blue: 1.0, alpha: 0.75)
         jf17.flameCoreNode.isHidden = !boostActive
 
+        let nav = todSystem.state.navLightIntensity
+        let showNav = nav > 0.05
