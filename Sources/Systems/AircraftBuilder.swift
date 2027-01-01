@@ -50,3 +50,5 @@ enum AircraftBuilder {
         // Cropped-delta main wings (inner + outer sweep)
         addBox(to: root, size: (3.15, 0.08, 1.95), pos: (0, -0.04, 0.35), mat: hullLight)
         addBox(to: root, size: (5.15, 0.065, 1.02), pos: (0, -0.04, 0.88), mat: hullLight)
+
+        // Centerline drop tank & twin ventral stability strakes
