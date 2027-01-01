@@ -72,3 +72,5 @@ final class CounterFlareEntity {
     var position: SIMD3<Float> = .zero
     var velocity: SIMD3<Float> = .zero
     var life: Float = 0.0
+    var maxLife: Float = 2.2
+    var active: Bool = false
