@@ -142,3 +142,5 @@ final class FlightAudioEngine {
             return noErr
         }
 
+        self.sourceNode = node
+        engine.attach(node)
