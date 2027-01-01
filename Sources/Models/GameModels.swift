@@ -56,3 +56,5 @@ final class SamMissileEntity {
     var velocity: SIMD3<Float> = .zero
     var age: Float = 0.0
     var turnRate: Float = 3.2
+    var decoyFlareIndex: Int = -1
+    var tracking: Bool = false
