@@ -8,3 +8,5 @@ build/
 *.hmap
 *.ipa
 *.dSYM.zip
+*.dSYM
+Heliodrift.xcodeproj/xcuserdata/
