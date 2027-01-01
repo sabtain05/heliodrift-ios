@@ -154,3 +154,5 @@ final class HimalayanTerrainSystem {
         return simd_mix(base, snowCol, SIMD3(repeating: snowFactor))
     }
 
+    private func buildChunkGeometry(baseWorldZ: Float) -> SCNGeometry {
+        let gx = FlightConfig.terrainGridX
