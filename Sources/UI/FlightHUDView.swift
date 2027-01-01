@@ -110,3 +110,5 @@ struct FlightRootView: View {
             }
             .padding(.horizontal, 16)
             .padding(.top, 12)
+
+            if telemetry.state == .playing && (telemetry.missileLockWarning || telemetry.terrainWarning) {
