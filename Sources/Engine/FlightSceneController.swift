@@ -358,3 +358,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         speedKmh += (targetSpeedKmh - speedKmh) * min(max(dt * accelRate, 0.0), 1.0)
         displaySpeedKmh += (speedKmh - displaySpeedKmh) * min(max(dt * 8.0, 0.0), 1.0)
         distance += moveZ
+
+        let latSpeed = 42.0 + difficulty * 10.0
