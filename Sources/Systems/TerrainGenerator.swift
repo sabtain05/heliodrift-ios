@@ -142,3 +142,5 @@ final class HimalayanTerrainSystem {
         let snowHeight = 14.0 + (nVar - 0.5) * 18.0
         let slopeSnow = min(max((ny - 0.56) / 0.26, 0.0), 1.0)
         let altSnow = min(max((y - snowHeight) / 28.0, 0.0), 1.0)
+        let glacier = min(max((ny - 0.80) * 4.0, 0.0), 1.0) * min(max((y + 4.0) / 20.0, 0.0), 1.0)
+        let snowFactor = min(max(altSnow * slopeSnow + glacier * 0.85, 0.0), 1.0)
