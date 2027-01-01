@@ -398,3 +398,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         updateInterceptors(dt: dt)
         updateHeatSeekingMissiles(dt: dt, moveZ: moveZ)
 
+        audio.update(
+            state: state,
