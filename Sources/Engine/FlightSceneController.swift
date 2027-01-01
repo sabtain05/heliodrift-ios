@@ -244,3 +244,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         lightHaptic.impactOccurred()
 
         var bestTarget = -1
+        var bestDist: Float = 1e9
+        for (i, m) in missiles.enumerated() where m.active && m.tracking {
