@@ -186,3 +186,5 @@ final class FlightAudioEngine {
     }
 
     func triggerBoom() {
+        lock.lock()
+        boomEnv = 1.0
