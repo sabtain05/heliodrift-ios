@@ -216,3 +216,5 @@ struct FlightRootView: View {
                     .font(.system(size: 24, weight: .heavy, design: .monospaced))
                     .foregroundColor(.cyan)
                 Text(overlayDescription)
+                    .font(.system(size: 14, weight: .regular))
+                    .foregroundColor(Color(white: 0.85))
