@@ -100,3 +100,5 @@ struct FlightRootView: View {
                         Text("PAUSE")
                             .font(.system(size: 12, weight: .bold, design: .monospaced))
                             .foregroundColor(.cyan)
+                            .padding(.horizontal, 12)
+                            .padding(.vertical, 8)
