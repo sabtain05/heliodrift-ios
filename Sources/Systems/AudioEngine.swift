@@ -60,3 +60,5 @@ final class FlightAudioEngine {
             let cloud = self.cloudImmersion
             let rwr = self.rwrAlert
             let gpws = self.gpwsAlert
+            var flare = self.flareEnv
+            var launch = self.launchEnv
