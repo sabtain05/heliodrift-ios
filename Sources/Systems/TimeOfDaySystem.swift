@@ -156,3 +156,5 @@ final class TimeOfDaySystem {
         let azim = 0.65 - 1.30 * nightT
         return simd_normalize(SIMD3(azim, elev, -0.88))
     }
+
+    private func sample(hours rawH: Float, blend: Float) {
