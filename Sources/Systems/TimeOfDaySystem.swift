@@ -64,3 +64,5 @@ final class TimeOfDaySystem {
             cloudLit: SIMD3(0.99, 0.98, 0.96),
             fogStart: 120.0, fogEnd: 650.0, sunIntensity: 1.05, starAlpha: 0.0, navLight: 0.05
         ),
+        SkyKeyframe(
+            hour: 12.5,
