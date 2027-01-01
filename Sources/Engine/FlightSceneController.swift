@@ -206,3 +206,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         }
         syncHUD()
     }
+
+    func deployFlares() {
