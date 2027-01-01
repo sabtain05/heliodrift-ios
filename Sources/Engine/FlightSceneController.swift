@@ -480,3 +480,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     private func updateHeatSeekingMissiles(dt: Float, moveZ: Float) {
         missileSpawnTimer -= dt
         if missileSpawnTimer <= 0 {
+            spawnSamMissile()
+            missileSpawnTimer = (4.4 - 2.1 * difficulty) + Float.random(in: 0...1.1)
