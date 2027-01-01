@@ -146,3 +146,5 @@ final class TimeOfDaySystem {
     private func celestialDirection(_ h: Float) -> SIMD3<Float> {
         if h >= 5.0 && h <= 19.0 {
             let dayT = (h - 5.0) / 14.0
+            let elev = sin(dayT * .pi) * 0.82 + 0.08
+            let azim = -0.85 + 1.70 * dayT
