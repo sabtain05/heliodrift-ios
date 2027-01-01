@@ -136,3 +136,5 @@ final class CloudSystem {
                 let idx = (y * size + x) * 4
                 let s = UInt8(shade * 255.0)
                 pixels[idx + 0] = s
+                pixels[idx + 1] = s
+                pixels[idx + 2] = s
