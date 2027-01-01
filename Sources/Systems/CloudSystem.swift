@@ -38,3 +38,5 @@ final class CloudSystem {
     func update(moveZ: Float, dt: Float, playerPos: SIMD3<Float>, tod: TimeOfDayState) -> Float {
         cloudMaterial.multiply.contents = UIColor(
             red: CGFloat(tod.cloudLitColor.x),
+            green: CGFloat(tod.cloudLitColor.y),
+            blue: CGFloat(tod.cloudLitColor.z),
