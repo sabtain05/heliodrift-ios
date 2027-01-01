@@ -20,3 +20,5 @@ enum TimePhase: Int {
     case noon = 1
     case evening = 2
     case night = 3
+
+    var displayName: String {
