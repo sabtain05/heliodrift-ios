@@ -20,3 +20,5 @@ A native iOS 3D open-world **JF-17 Thunder** flight experience across the Himala
 ## Controls (iPhone & iPad)
 
 | Action | iOS Control |
+| :--- | :--- |
+| Pitch & Bank (Steer) | Drag Anywhere on Screen or Enable `TILT ON` |
