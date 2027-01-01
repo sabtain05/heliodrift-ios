@@ -136,3 +136,5 @@ final class HimalayanTerrainSystem {
         if y < -27.2 && distValley < 22.0 {
             return SIMD3(0.14, 0.39, 0.51)
         }
+
+        let nVar = Self.valueNoise2D(worldX * 0.045, worldZ * 0.045)
