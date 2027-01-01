@@ -160,3 +160,5 @@ struct FlightRootView: View {
                                 .foregroundColor(.orange)
                         }
                     }
+                    .font(.system(size: 11, weight: .bold, design: .monospaced))
+
