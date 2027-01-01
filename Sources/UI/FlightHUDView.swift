@@ -274,3 +274,5 @@ struct FlightRootView: View {
     }
 
     private var overlayButtonTitle: String {
+        switch telemetry.state {
+        case .paused: return "RESUME"
