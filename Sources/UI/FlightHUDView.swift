@@ -84,3 +84,5 @@ struct FlightRootView: View {
 
                 Spacer()
 
+                HStack(spacing: 8) {
+                    Button(action: { ctrl.toggleTiltSteering() }) {
