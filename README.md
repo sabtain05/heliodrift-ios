@@ -38,3 +38,5 @@ A native iOS 3D open-world **JF-17 Thunder** flight experience across the Himala
 
 1. Clone the repository:
 
+```bash
+git clone https://github.com/sabtain05/heliodrift-ios.git
