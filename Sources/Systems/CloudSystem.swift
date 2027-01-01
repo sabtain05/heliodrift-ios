@@ -22,3 +22,5 @@ final class CloudSystem {
         let mat = SCNMaterial()
         mat.diffuse.contents = puffTexture
         mat.lightingModel = .constant
+        mat.writesToDepthBuffer = false
+        mat.isDoubleSided = true
