@@ -74,3 +74,5 @@ struct FlightRootView: View {
                         .foregroundColor(.gray)
                     Text(telemetry.clockText)
                         .foregroundColor(.white)
+                }
+                .font(.system(size: 12, weight: .bold, design: .monospaced))
