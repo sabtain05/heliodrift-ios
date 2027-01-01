@@ -172,3 +172,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         flareCooldown = 0
         interceptorCooldown = 0
         missileSpawnTimer = 2.6
+        boostActive = false
+        jf17.rootNode.isHidden = false
