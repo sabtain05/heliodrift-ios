@@ -162,3 +162,5 @@ enum AircraftBuilder {
         root.addChildNode(plume)
         return root
     }
+
+    static func buildFlareNode() -> SCNNode {
