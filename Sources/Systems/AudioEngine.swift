@@ -194,3 +194,5 @@ final class FlightAudioEngine {
     func stop() {
         engine.stop()
         started = false
+    }
+}
