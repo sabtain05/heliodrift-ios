@@ -142,3 +142,5 @@ struct FlightRootView: View {
 
                 VStack(alignment: .trailing, spacing: 3) {
                     Text("AIRSPEED")
+                        .font(.system(size: 10, weight: .bold, design: .monospaced))
+                        .foregroundColor(.cyan)
