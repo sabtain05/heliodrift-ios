@@ -482,3 +482,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         if missileSpawnTimer <= 0 {
             spawnSamMissile()
             missileSpawnTimer = (4.4 - 2.1 * difficulty) + Float.random(in: 0...1.1)
+        }
+
