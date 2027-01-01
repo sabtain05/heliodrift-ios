@@ -42,3 +42,5 @@ struct TimeOfDayState {
     var sunDir: SIMD3<Float> = SIMD3(0.15, 0.65, -0.74)
     var sunColor: SIMD3<Float> = SIMD3(1.0, 0.98, 0.93)
     var ambientColor: SIMD3<Float> = SIMD3(0.56, 0.64, 0.74)
+    var fogColor: SIMD3<Float> = SIMD3(0.71, 0.83, 0.94)
+    var cloudLitColor: SIMD3<Float> = SIMD3(1.0, 1.0, 1.0)
