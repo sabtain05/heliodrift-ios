@@ -50,3 +50,5 @@ struct FlightRootView: View {
                 }
 
                 hudOverlay(ctrl: ctrl)
+
+                if telemetry.state != .playing {
