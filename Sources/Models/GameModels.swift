@@ -68,3 +68,5 @@ final class SamMissileEntity {
     }
 }
 
+final class CounterFlareEntity {
+    var position: SIMD3<Float> = .zero
