@@ -8,3 +8,5 @@ A native iOS 3D open-world **JF-17 Thunder** flight experience across the Himala
 - **Streaming 3D Himalayan Terrain:** Endless procedural mountain ranges generated with 4-octave ridged multifractal FBM, domain warping, snow-covered peaks, glacial basins, and a winding valley river—with zero static background images.
 - **Real-Time Local Sky & Lighting:** Automatically matches your iPhone or iPad's local clock (`Asia/Karachi` / UTC+05:00 aware) with smooth transitions across:
   - **Morning (05:00–10:59):** Soft golden sunrise, light-blue sky, and warm valley mist.
+  - **Noon (11:00–15:59):** Bright cerulean Himalayan sky, crisp daylight, and high visibility.
+  - **Evening (16:00–18:59):** Golden-hour amber/orange horizon and dramatic canyon shadows.
