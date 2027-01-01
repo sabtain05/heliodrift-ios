@@ -26,3 +26,5 @@ A native iOS 3D open-world **JF-17 Thunder** flight experience across the Himala
 | Airbrake | Hold `BRAKE` Button |
 | Deploy Countermeasure Flares | Tap `FLARE` Button |
 | Fire Anti-Missile Interceptor | Tap `INTERCEPT` Button |
+| Pause / Resume | Tap `PAUSE` Button |
+
