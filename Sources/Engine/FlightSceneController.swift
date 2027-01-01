@@ -174,3 +174,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         missileSpawnTimer = 2.6
         boostActive = false
         jf17.rootNode.isHidden = false
+
+        for m in missiles { m.active = false; m.node.isHidden = true }
