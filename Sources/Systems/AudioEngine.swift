@@ -126,3 +126,5 @@ final class FlightAudioEngine {
                     launch *= 0.99978
                 }
                 if boom > 0.001 {
+                    sfx += (self.lp3 * 1.45 + sin(self.subPhase * 0.8) * 0.55) * boom * 0.82
+                    boom *= 0.99990
