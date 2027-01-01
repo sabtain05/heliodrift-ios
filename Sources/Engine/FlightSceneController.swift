@@ -378,3 +378,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         camRoll += (bankAngle * 0.24 - camRoll) * min(max(dt * 5.5, 0.0), 1.0)
 
         // Real Himalayan Terrain Collision (CFIT) & GPWS Proximity Warning
+        let wz = -worldOffsetZ
+        let hCenter = HimalayanTerrainSystem.sampleHeight(worldX: playerPos.x, worldZ: wz)
