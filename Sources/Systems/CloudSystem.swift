@@ -100,3 +100,5 @@ final class CloudSystem {
 
     private func resetCluster(_ c: inout Cluster, z: Float) {
         var x = Float.random(in: -250...250)
+        var y: Float = 26.0
+        var baseRadius: Float = 20.0
