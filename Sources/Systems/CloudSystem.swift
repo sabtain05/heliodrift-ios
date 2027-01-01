@@ -148,3 +148,5 @@ final class CloudSystem {
               let cgImage = CGImage(
                 width: size,
                 height: size,
+                bitsPerComponent: 8,
+                bitsPerPixel: 32,
