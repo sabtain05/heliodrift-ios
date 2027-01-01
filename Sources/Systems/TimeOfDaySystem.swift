@@ -170,3 +170,5 @@ final class TimeOfDaySystem {
             }
         }
 
+        let a = Self.keyframes[idx]
+        let b = Self.keyframes[idx + 1]
