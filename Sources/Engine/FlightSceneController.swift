@@ -234,3 +234,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                 m.decoyed = true
                 m.decoyFlareIndex = firstFlareIdx
             }
+        }
+    }
