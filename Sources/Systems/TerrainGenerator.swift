@@ -204,3 +204,5 @@ final class HimalayanTerrainSystem {
             semantic: .color,
             vectorCount: vCount,
             usesFloatComponents: true,
+            componentsPerVector: 3,
+            bytesPerComponent: MemoryLayout<Float>.size,
