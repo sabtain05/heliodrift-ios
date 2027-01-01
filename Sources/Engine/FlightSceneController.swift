@@ -272,3 +272,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
     // MARK: - SceneKit Frame Loop
 
+    func renderer(_ renderer: SCNSceneRenderer, updateAtTime time: TimeInterval) {
+        if lastUpdateTime == 0 {
