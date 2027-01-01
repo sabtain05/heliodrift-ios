@@ -96,3 +96,5 @@ final class CounterMissileEntity {
     }
 }
 
+final class HUDTelemetry: ObservableObject {
+    @Published var state: GameState = .title
