@@ -20,3 +20,5 @@ struct SkyKeyframe {
 
 final class TimeOfDaySystem {
     private static let keyframes: [SkyKeyframe] = [
+        SkyKeyframe(
+            hour: 0.0,
