@@ -116,3 +116,5 @@ enum AircraftBuilder {
             flameOuterNode: flameOuter,
             flameCoreNode: flameCore,
             portNavNode: portNav,
+            stbdNavNode: stbdNav,
+            tailStrobeNode: tailStrobe
