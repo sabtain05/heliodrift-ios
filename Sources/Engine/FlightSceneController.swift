@@ -410,3 +410,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         )
 
         updateVisualNodes()
+        syncHUD()
+    }
