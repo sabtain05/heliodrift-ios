@@ -56,3 +56,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     private var missileSpawnTimer: Float = 2.8
     private var interceptorWingSide: Int = 0
     private var boostActive: Bool = false
+
+    // Input state
