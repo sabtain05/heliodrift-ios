@@ -104,3 +104,5 @@ final class HUDTelemetry: ObservableObject {
     @Published var boostActive: Bool = false
     @Published var phaseName: String = "NOON"
     @Published var clockText: String = "12:00"
+    @Published var terrainWarning: Bool = false
+    @Published var missileLockWarning: Bool = false
