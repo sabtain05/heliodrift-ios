@@ -1,2 +1,4 @@
 name: iOS Build Verification
 
+on:
+  push:
