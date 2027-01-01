@@ -30,3 +30,5 @@ enum AircraftBuilder {
         let nose = SCNCone(topRadius: 0.0, bottomRadius: 0.38, height: 1.72)
         nose.materials = [darkGrey]
         let noseNode = SCNNode(geometry: nose)
+        noseNode.position = SCNVector3(0, 0, -3.20)
+        noseNode.eulerAngles.x = -.pi * 0.5
