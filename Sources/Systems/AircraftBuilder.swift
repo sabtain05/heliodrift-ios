@@ -102,3 +102,5 @@ enum AircraftBuilder {
         let portNav = makeLightSphere(radius: 0.075, color: UIColor(red: 1.0, green: 0.20, blue: 0.20, alpha: 1.0))
         portNav.position = SCNVector3(-2.62, -0.02, 0.82)
         root.addChildNode(portNav)
+
+        let stbdNav = makeLightSphere(radius: 0.075, color: UIColor(red: 0.20, green: 1.0, blue: 0.46, alpha: 1.0))
