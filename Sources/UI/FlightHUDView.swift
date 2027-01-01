@@ -112,3 +112,5 @@ struct FlightRootView: View {
             .padding(.top, 12)
 
             if telemetry.state == .playing && (telemetry.missileLockWarning || telemetry.terrainWarning) {
+                let isMissile = telemetry.missileLockWarning
+                Text(isMissile ? "HEAT-SEEKER LOCK • FLARE / INTERCEPT" : "TERRAIN • PULL UP")
