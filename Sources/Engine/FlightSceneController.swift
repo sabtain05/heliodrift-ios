@@ -512,3 +512,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                     if simd_distance(m.position, fPos) < 4.5 {
                         spawnExplosionBurst(at: m.position)
                         flares[m.decoyFlareIndex].active = false
+                        flares[m.decoyFlareIndex].node.isHidden = true
+                        m.active = false
