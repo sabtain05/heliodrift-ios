@@ -408,3 +408,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             terrainWarning: terrainWarning,
             dt: dt
         )
+
+        updateVisualNodes()
