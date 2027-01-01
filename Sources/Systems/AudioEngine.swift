@@ -140,3 +140,5 @@ final class FlightAudioEngine {
             self.boomEnv = boom
             self.lock.unlock()
             return noErr
+        }
+
