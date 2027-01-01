@@ -162,3 +162,4 @@ final class CloudSystem {
         }
         return UIImage(cgImage: cgImage)
     }
+}
