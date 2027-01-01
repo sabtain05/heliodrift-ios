@@ -376,3 +376,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         camPos = simd_mix(camPos, desiredCam, SIMD3(repeating: min(max(dt * 6.8, 0.0), 1.0)))
         camTarget = simd_mix(camTarget, desiredTgt, SIMD3(repeating: min(max(dt * 7.8, 0.0), 1.0)))
         camRoll += (bankAngle * 0.24 - camRoll) * min(max(dt * 5.5, 0.0), 1.0)
+
+        // Real Himalayan Terrain Collision (CFIT) & GPWS Proximity Warning
