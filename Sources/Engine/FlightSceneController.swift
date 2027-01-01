@@ -184,3 +184,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     func togglePause() {
         if state == .playing { state = .paused }
         else if state == .paused { state = .playing }
+        syncHUD()
+    }
