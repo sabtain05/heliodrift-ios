@@ -92,3 +92,5 @@ final class FlightAudioEngine {
                 let wind = (noise - self.lp1) * (0.06 + spd * 0.14 + bank * 0.05 + cloud * 0.08)
 
                 var cockpit: Float = 0.0
+                if rwr > 0.25 {
+                    self.rwrClock += invSr
