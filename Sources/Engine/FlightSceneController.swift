@@ -26,3 +26,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
     private let motionManager = CMMotionManager()
     private let lightHaptic = UIImpactFeedbackGenerator(style: .medium)
+    private let heavyHaptic = UIImpactFeedbackGenerator(style: .heavy)
+
