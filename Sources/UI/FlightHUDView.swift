@@ -62,3 +62,5 @@ struct FlightRootView: View {
             }
         }
     }
+
+    @ViewBuilder
