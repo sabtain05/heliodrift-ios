@@ -102,3 +102,5 @@ final class CloudSystem {
         var x = Float.random(in: -250...250)
         var y: Float = 26.0
         var baseRadius: Float = 20.0
+
+        if c.layer == 0 {
