@@ -84,3 +84,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let sunLight = SCNLight()
         sunLight.type = .directional
         sunLight.intensity = 1200
+        sunLightNode.light = sunLight
+        scene.rootNode.addChildNode(sunLightNode)
