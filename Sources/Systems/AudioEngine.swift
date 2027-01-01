@@ -64,3 +64,5 @@ final class FlightAudioEngine {
             var launch = self.launchEnv
             var boom = self.boomEnv
             self.lock.unlock()
+
+            let invSr = Float(1.0 / sampleRate)
