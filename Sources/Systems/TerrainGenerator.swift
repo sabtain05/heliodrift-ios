@@ -38,3 +38,5 @@ final class HimalayanTerrainSystem {
             minBaseZ = c.baseWorldZ
         }
 
+        for i in 0..<chunks.count {
+            var renderZ = chunks[i].baseWorldZ + worldOffsetZ
