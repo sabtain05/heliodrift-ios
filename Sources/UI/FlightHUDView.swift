@@ -42,3 +42,5 @@ struct FlightRootView: View {
                             }
                     )
 
+                if telemetry.cloudMistAlpha > 0.02 {
+                    Color.white
