@@ -66,3 +66,5 @@ final class HimalayanTerrainSystem {
         let outerRange = min(max((distValley - 115.0) / 210.0, 0.0), 1.0)
         let peakHeight = (majorRidge * 128.0 + detailRidge * 26.0) * (0.14 + corridor * 1.18 + outerRange * 0.65)
 
+        var h: Float = -28.0 + peakHeight
+        if distValley < 24.0 {
