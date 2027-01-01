@@ -24,3 +24,5 @@ A native iOS 3D open-world **JF-17 Thunder** flight experience across the Himala
 | Pitch & Bank (Steer) | Drag Anywhere on Screen or Enable `TILT ON` |
 | Engine Boost | Hold `BOOST` Button |
 | Airbrake | Hold `BRAKE` Button |
+| Deploy Countermeasure Flares | Tap `FLARE` Button |
+| Fire Anti-Missile Interceptor | Tap `INTERCEPT` Button |
