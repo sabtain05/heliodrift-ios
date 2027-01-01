@@ -26,3 +26,5 @@ struct FlightRootView: View {
     @State private var controller: FlightSceneController?
 
     var body: some View {
+        ZStack {
+            if let ctrl = controller {
