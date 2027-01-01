@@ -50,3 +50,5 @@ struct TimeOfDayState {
     var starAlpha: Float = 0.0
     var navLightIntensity: Float = 0.0
 }
+
+final class SamMissileEntity {
