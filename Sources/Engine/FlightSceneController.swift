@@ -698,3 +698,4 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             t.tiltSteeringEnabled = tilt
         }
     }
+}
