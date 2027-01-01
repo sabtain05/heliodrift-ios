@@ -564,3 +564,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             m.turnRate = 3.2 + difficulty * 1.15
             m.position = SIMD3(launchX, launchY, launchZ)
             let burner = playerPos + SIMD3<Float>(0, 0, 2.38)
+            m.velocity = simd_normalize(burner - m.position) * (96.0 + difficulty * 26.0)
+            m.node.position = SCNVector3(m.position.x, m.position.y, m.position.z)
