@@ -232,3 +232,5 @@ struct FlightRootView: View {
                         .frame(maxWidth: .infinity)
                         .padding(.vertical, 13)
                         .background(Color(red: 0.03, green: 0.57, blue: 0.70))
+                        .cornerRadius(6)
+                }
