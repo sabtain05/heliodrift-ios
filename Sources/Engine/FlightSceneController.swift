@@ -254,3 +254,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         }
 
         for cm in interceptors where !cm.active {
+            let wingSign: Float = interceptorWingSide == 0 ? -1.0 : 1.0
+            interceptorWingSide = 1 - interceptorWingSide
