@@ -68,3 +68,5 @@ struct FlightRootView: View {
         VStack {
             HStack(alignment: .top) {
                 HStack(spacing: 6) {
+                    Text(telemetry.phaseName)
+                        .foregroundColor(.cyan)
