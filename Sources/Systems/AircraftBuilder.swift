@@ -84,3 +84,5 @@ enum AircraftBuilder {
         let outerCone = SCNCone(topRadius: 0.0, bottomRadius: 0.26, height: 1.0)
         let outerMat = emissiveMaterial(UIColor(red: 0.36, green: 0.74, blue: 1.0, alpha: 0.82))
         outerCone.materials = [outerMat]
+        let flameOuter = SCNNode(geometry: outerCone)
+        flameOuter.position = SCNVector3(0, 0, 3.0)
