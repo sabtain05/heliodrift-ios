@@ -36,3 +36,5 @@ struct TimeOfDayState {
     var hour: Int = 12
     var minute: Int = 0
     var phase: TimePhase = .noon
+    var skyZenith: SIMD3<Float> = SIMD3(0.085, 0.360, 0.760)
+    var skyMid: SIMD3<Float> = SIMD3(0.280, 0.620, 0.920)
