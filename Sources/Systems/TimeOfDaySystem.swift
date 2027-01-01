@@ -208,3 +208,5 @@ final class TimeOfDaySystem {
             ] as CFArray
             let locations: [CGFloat] = [0.0, 0.38, 0.68, 1.0]
             if let gradient = CGGradient(colorsSpace: CGColorSpaceCreateDeviceRGB(), colors: colors, locations: locations) {
+                ctx.cgContext.drawLinearGradient(
+                    gradient,
