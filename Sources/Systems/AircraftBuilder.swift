@@ -172,3 +172,5 @@ enum AircraftBuilder {
         return root
     }
 
+    private static func addBox(to parent: SCNNode, size: (CGFloat, CGFloat, CGFloat), pos: (Float, Float, Float), mat: SCNMaterial) {
+        let box = SCNBox(width: size.0, height: size.1, length: size.2, chamferRadius: 0.02)
