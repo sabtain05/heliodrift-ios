@@ -192,3 +192,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         touchSteerY = min(max(y, -1.0), 1.0)
     }
 
+    func setThrottle(_ value: Int) {
+        throttleInput = value
