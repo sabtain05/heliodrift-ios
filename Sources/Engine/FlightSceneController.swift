@@ -496,3 +496,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                 var speed = simd_length(m.velocity)
                 let targetSpeed = (108.0 + difficulty * 26.0) * (boostActive ? 1.14 : 1.0)
                 speed += (targetSpeed - speed) * min(max(dt * 1.8, 0.0), 1.0)
+                let curDir = simd_normalize(m.velocity)
+                let nextDir = simd_normalize(simd_mix(curDir, desired, SIMD3(repeating: min(max(dt * m.turnRate * heatMult, 0.0), 1.0))))
