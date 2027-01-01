@@ -162,3 +162,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         bankAngle = 0
         pitchAngle = 0
         yawAngle = 0
+        camRoll = 0
+        distance = 0
