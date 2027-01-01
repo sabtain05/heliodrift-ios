@@ -178,3 +178,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         for m in missiles { m.active = false; m.node.isHidden = true }
         for f in flares { f.active = false; f.node.isHidden = true }
         for cm in interceptors { cm.active = false; cm.node.isHidden = true }
+        syncHUD()
+    }
