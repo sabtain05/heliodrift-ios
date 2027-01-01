@@ -34,3 +34,5 @@ final class FlightAudioEngine {
 
     func startIfNeeded() {
         guard !started else { return }
+        started = true
+
