@@ -64,3 +64,5 @@ final class SamMissileEntity {
 
     init(node: SCNNode) {
         self.node = node
+        self.node.isHidden = true
+    }
