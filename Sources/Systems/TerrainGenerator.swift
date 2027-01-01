@@ -64,3 +64,5 @@ final class HimalayanTerrainSystem {
         corridor = corridor * corridor * (3.0 - 2.0 * corridor)
 
         let outerRange = min(max((distValley - 115.0) / 210.0, 0.0), 1.0)
+        let peakHeight = (majorRidge * 128.0 + detailRidge * 26.0) * (0.14 + corridor * 1.18 + outerRange * 0.65)
+
