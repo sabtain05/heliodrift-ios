@@ -518,3 +518,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                         audio.triggerBoom()
                         continue
                     }
+                } else {
+                    m.position += m.velocity * dt
