@@ -102,3 +102,5 @@ final class HimalayanTerrainSystem {
         let cd = c + (d - c) * u
         return ab + (cd - ab) * v
     }
+
+    private static func ridgedFBM(_ x: Float, _ z: Float) -> Float {
