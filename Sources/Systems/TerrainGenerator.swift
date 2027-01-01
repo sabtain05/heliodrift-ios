@@ -118,3 +118,5 @@ final class HimalayanTerrainSystem {
             freq *= 2.12
             amp *= 0.48
         }
+        return sum
+    }
