@@ -152,3 +152,5 @@ enum AircraftBuilder {
         addBox(to: root, size: (0.22, 0.22, 2.60), pos: (0, 0, 0), mat: bodyMat)
         let nose = SCNCone(topRadius: 0.0, bottomRadius: 0.16, height: 0.68)
         nose.materials = [noseMat]
+        let noseNode = SCNNode(geometry: nose)
+        noseNode.position = SCNVector3(0, 0, 1.65)
