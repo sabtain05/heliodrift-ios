@@ -220,3 +220,5 @@ struct FlightRootView: View {
                     .foregroundColor(Color(white: 0.85))
                     .multilineTextAlignment(.center)
                 Button(action: {
+                    if telemetry.state == .paused {
+                        ctrl.togglePause()
