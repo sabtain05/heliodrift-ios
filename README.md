@@ -6,3 +6,5 @@ A native iOS 3D open-world **JF-17 Thunder** flight experience across the Himala
 
 - **Playable 3D JF-17 Thunder:** Multi-part procedural PAF gunmetal-grey airframe with pointed radome and pitot probe, bubble canopy, DSI intakes, cropped-delta wings, centerline drop tank, twin ventral strakes, twin underwing anti-missile pods, PAF tail crest, dynamic boost plume, and dusk/night aviation navigation lights.
 - **Streaming 3D Himalayan Terrain:** Endless procedural mountain ranges generated with 4-octave ridged multifractal FBM, domain warping, snow-covered peaks, glacial basins, and a winding valley river—with zero static background images.
+- **Real-Time Local Sky & Lighting:** Automatically matches your iPhone or iPad's local clock (`Asia/Karachi` / UTC+05:00 aware) with smooth transitions across:
+  - **Morning (05:00–10:59):** Soft golden sunrise, light-blue sky, and warm valley mist.
