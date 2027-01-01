@@ -64,3 +64,5 @@ final class CloudSystem {
             if dist < clusters[i].radius * 1.15 {
                 let imm = min(max(1.0 - dist / (clusters[i].radius * 1.15), 0.0), 1.0)
                 if imm > maxImmersion { maxImmersion = imm }
+            }
+        }
