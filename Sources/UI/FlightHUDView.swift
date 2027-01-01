@@ -262,3 +262,5 @@ struct FlightRootView: View {
     private var overlayDescription: String {
         switch telemetry.state {
         case .paused:
+            return "Tap Resume to continue your Himalayan sortie."
+        case .crashed:
