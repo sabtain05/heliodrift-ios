@@ -190,3 +190,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     func setTouchSteer(x: Float, y: Float) {
         touchSteerX = min(max(x, -1.0), 1.0)
         touchSteerY = min(max(y, -1.0), 1.0)
+    }
+
