@@ -202,3 +202,5 @@ enum AircraftBuilder {
         let s = SCNSphere(radius: radius)
         s.materials = [emissiveMaterial(color)]
         return SCNNode(geometry: s)
+    }
+}
