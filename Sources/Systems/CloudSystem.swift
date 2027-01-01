@@ -84,3 +84,5 @@ final class CloudSystem {
             plane.materials = [cloudMaterial]
             let puffNode = SCNNode(geometry: plane)
             puffNode.position = SCNVector3(
+                cos(angle) * spread * 1.35,
+                Float.random(in: -0.22...0.38) * baseRadius * 0.5,
