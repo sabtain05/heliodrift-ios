@@ -150,3 +150,5 @@ enum AircraftBuilder {
         let noseMat = emissiveMaterial(UIColor(red: 0.13, green: 0.83, blue: 0.93, alpha: 1.0))
 
         addBox(to: root, size: (0.22, 0.22, 2.60), pos: (0, 0, 0), mat: bodyMat)
+        let nose = SCNCone(topRadius: 0.0, bottomRadius: 0.16, height: 0.68)
+        nose.materials = [noseMat]
