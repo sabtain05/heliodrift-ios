@@ -60,3 +60,5 @@ final class SamMissileEntity {
     var tracking: Bool = false
     var decoyed: Bool = false
     var active: Bool = false
+    let node: SCNNode
+
