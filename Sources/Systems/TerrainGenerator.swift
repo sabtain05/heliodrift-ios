@@ -176,3 +176,5 @@ final class HimalayanTerrainSystem {
 
                 let hL = Self.sampleHeight(worldX: x - 3.5, worldZ: worldZ)
                 let hR = Self.sampleHeight(worldX: x + 3.5, worldZ: worldZ)
+                let hD = Self.sampleHeight(worldX: x, worldZ: worldZ - 3.5)
+                let hU = Self.sampleHeight(worldX: x, worldZ: worldZ + 3.5)
