@@ -82,3 +82,5 @@ final class CloudSystem {
 
             let plane = SCNPlane(width: puffSize, height: puffSize)
             plane.materials = [cloudMaterial]
+            let puffNode = SCNNode(geometry: plane)
+            puffNode.position = SCNVector3(
