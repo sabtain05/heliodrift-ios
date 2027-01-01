@@ -42,3 +42,5 @@ enum AircraftBuilder {
         canopyNode.scale = SCNVector3(0.30, 0.26, 0.98)
         canopyNode.position = SCNVector3(0, 0.30, -1.12)
         root.addChildNode(canopyNode)
+
+        // DSI side air intakes & LERX strakes
