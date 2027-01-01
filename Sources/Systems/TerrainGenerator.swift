@@ -6,3 +6,5 @@ import simd
 final class HimalayanTerrainSystem {
     private struct Chunk {
         let node: SCNNode
+        var baseWorldZ: Float
+    }
