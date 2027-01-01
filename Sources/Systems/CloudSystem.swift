@@ -24,3 +24,5 @@ final class CloudSystem {
         mat.lightingModel = .constant
         mat.writesToDepthBuffer = false
         mat.isDoubleSided = true
+        mat.blendMode = .alpha
+        self.cloudMaterial = mat
