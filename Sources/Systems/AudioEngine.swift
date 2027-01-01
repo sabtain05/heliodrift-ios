@@ -68,3 +68,5 @@ final class FlightAudioEngine {
             let invSr = Float(1.0 / sampleRate)
             let twoPi = Float.pi * 2.0
             let fanFreq = 135.0 + spd * 115.0
+            let turbineFreq = 1150.0 + spd * 1280.0
+            let subFreq = 56.0 + spd * 24.0
