@@ -24,3 +24,5 @@ enum TimePhase: Int {
     var displayName: String {
         switch self {
         case .morning: return "MORNING"
+        case .noon: return "NOON"
+        case .evening: return "EVENING"
