@@ -156,3 +156,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         crashReason = .none
         playerPos = SIMD3(0, 28, 0)
         playerVel = .zero
+        speedKmh = FlightConfig.speedCruiseKmh
+        targetSpeedKmh = FlightConfig.speedCruiseKmh
