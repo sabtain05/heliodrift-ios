@@ -164,3 +164,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         yawAngle = 0
         camRoll = 0
         distance = 0
+        difficulty = 0
+        shakeTimer = 0
