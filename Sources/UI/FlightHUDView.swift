@@ -212,3 +212,5 @@ struct FlightRootView: View {
         ZStack {
             Color.black.opacity(0.52).ignoresSafeArea()
             VStack(spacing: 14) {
+                Text(overlayTitle)
+                    .font(.system(size: 24, weight: .heavy, design: .monospaced))
