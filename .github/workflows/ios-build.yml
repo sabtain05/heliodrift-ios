@@ -10,3 +10,5 @@ jobs:
   build-ios:
     runs-on: macos-15
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
