@@ -100,3 +100,5 @@ final class HUDTelemetry: ObservableObject {
     @Published var state: GameState = .title
     @Published var crashReason: CrashReason = .none
     @Published var speedKmh: Int = 840
+    @Published var altitudeMeters: Int = 5100
+    @Published var boostActive: Bool = false
