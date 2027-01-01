@@ -40,3 +40,5 @@ final class FlightAudioEngine {
             let session = AVAudioSession.sharedInstance()
             try session.setCategory(.ambient, mode: .default, options: [.mixWithOthers])
             try session.setActive(true)
+        } catch {
+            // Audio session activation is best-effort on Simulator
