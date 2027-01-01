@@ -48,3 +48,5 @@ final class CloudSystem {
             let speedScale: Float = clusters[i].layer == 0 ? 0.96 : (clusters[i].layer == 1 ? 0.90 : 0.72)
             clusters[i].position.z += moveZ * speedScale + clusters[i].drift.z * dt
             clusters[i].position.x += clusters[i].drift.x * dt
+            clusters[i].position.y += clusters[i].drift.y * dt
+
