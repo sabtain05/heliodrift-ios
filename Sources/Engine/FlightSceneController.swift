@@ -654,3 +654,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
         var shake = SIMD3<Float>.zero
         if shakeTimer > 0 {
+            let mag = shakeTimer * 0.65
+            shake = SIMD3(Float.random(in: -mag...mag), Float.random(in: -mag...mag), 0)
