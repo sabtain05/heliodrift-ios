@@ -294,3 +294,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
         guard state != .paused else {
             audio.update(state: state, speedKmh: speedKmh, boostActive: false, bankAngle: bankAngle, cloudImmersion: cloudImmersion, missileAlert: 0, terrainWarning: 0, dt: dt)
+            return
+        }
