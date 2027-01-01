@@ -86,3 +86,5 @@ final class CloudSystem {
             puffNode.position = SCNVector3(
                 cos(angle) * spread * 1.35,
                 Float.random(in: -0.22...0.38) * baseRadius * 0.5,
+                sin(angle) * spread * 0.85
+            )
