@@ -138,3 +138,5 @@ final class HimalayanTerrainSystem {
         }
 
         let nVar = Self.valueNoise2D(worldX * 0.045, worldZ * 0.045)
+        let strata = Self.valueNoise2D(worldX * 0.14, worldZ * 0.14 + y * 0.08)
+        let snowHeight = 14.0 + (nVar - 0.5) * 18.0
