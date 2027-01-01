@@ -196,3 +196,5 @@ enum AircraftBuilder {
         m.emission.contents = color
         m.writesToDepthBuffer = false
         return m
+    }
+
