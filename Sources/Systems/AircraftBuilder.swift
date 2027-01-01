@@ -78,3 +78,5 @@ enum AircraftBuilder {
         let nozzleNode = SCNNode(geometry: nozzle)
         nozzleNode.position = SCNVector3(0, 0, 2.38)
         nozzleNode.eulerAngles.x = .pi * 0.5
+        root.addChildNode(nozzleNode)
+
