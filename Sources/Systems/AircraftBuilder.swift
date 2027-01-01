@@ -80,3 +80,5 @@ enum AircraftBuilder {
         nozzleNode.eulerAngles.x = .pi * 0.5
         root.addChildNode(nozzleNode)
 
+        // Afterburner exhaust plumes
+        let outerCone = SCNCone(topRadius: 0.0, bottomRadius: 0.26, height: 1.0)
