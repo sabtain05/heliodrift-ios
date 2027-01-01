@@ -58,3 +58,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     private var boostActive: Bool = false
 
     // Input state
+    private var touchSteerX: Float = 0.0
+    private var touchSteerY: Float = 0.0
