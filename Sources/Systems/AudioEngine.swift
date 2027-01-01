@@ -6,3 +6,5 @@ final class FlightAudioEngine {
     private var sourceNode: AVAudioSourceNode?
     private let lock = NSLock()
 
+    // Shared synthesis parameters
+    private var masterFade: Float = 0.0
