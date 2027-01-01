@@ -366,3 +366,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
         playerPos.x = min(max(playerPos.x + playerVel.x * dt, -FlightConfig.worldMaxX), FlightConfig.worldMaxX)
         playerPos.y = min(max(playerPos.y + playerVel.y * dt, FlightConfig.worldMinY), FlightConfig.worldMaxY)
+
+        bankAngle += (-steerX * 0.68 - bankAngle) * min(max(dt * 6.2, 0.0), 1.0)
