@@ -464,3 +464,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                     cm.active = false
                     cm.node.isHidden = true
                     shakeTimer = max(shakeTimer, 0.24)
+                    audio.triggerBoom()
+                    lightHaptic.impactOccurred()
