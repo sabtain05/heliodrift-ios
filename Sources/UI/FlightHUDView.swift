@@ -272,3 +272,5 @@ struct FlightRootView: View {
             return "Native iOS 3D flight across the Himalayas synced to your real-time local sky. Evade relentless heat-seeking SAMs using Flares and Anti-Missile Interceptors."
         }
     }
+
+    private var overlayButtonTitle: String {
