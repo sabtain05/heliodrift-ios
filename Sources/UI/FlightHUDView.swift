@@ -152,3 +152,5 @@ struct FlightRootView: View {
                             .font(.system(size: 12, weight: .semibold, design: .monospaced))
                             .foregroundColor(.gray)
                     }
+                    HStack(spacing: 4) {
+                        Text("ALT \(telemetry.altitudeMeters) M")
