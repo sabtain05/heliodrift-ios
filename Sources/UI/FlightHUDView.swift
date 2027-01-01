@@ -32,3 +32,5 @@ struct FlightRootView: View {
                     .ignoresSafeArea()
                     .gesture(
                         DragGesture(minimumDistance: 0)
+                            .onChanged { value in
+                                let sx = Float(max(-1, min(1, value.translation.width / 85.0)))
