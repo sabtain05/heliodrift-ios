@@ -140,3 +140,5 @@ enum AircraftBuilder {
 
         let motor = makeLightSphere(radius: 0.58, color: UIColor(red: 1.0, green: 0.58, blue: 0.14, alpha: 0.95))
         motor.position = SCNVector3(0, 0, -2.15)
+        root.addChildNode(motor)
+        return root
