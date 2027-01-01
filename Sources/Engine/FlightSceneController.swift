@@ -4,3 +4,5 @@ import SceneKit
 import UIKit
 import simd
 
+final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
+    let scene = SCNScene()
