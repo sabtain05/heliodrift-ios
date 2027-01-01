@@ -152,3 +152,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
     func launchSortie() {
         audio.startIfNeeded()
+        state = .playing
+        crashReason = .none
