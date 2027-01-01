@@ -58,3 +58,5 @@ enum AircraftBuilder {
         tankNode.scale = SCNVector3(0.18, 0.16, 1.15)
         tankNode.position = SCNVector3(0, -0.30, 0.15)
         root.addChildNode(tankNode)
+        addBox(to: root, size: (0.05, 0.24, 0.82), pos: (-0.34, -0.24, 1.55), mat: darkGrey)
+        addBox(to: root, size: (0.05, 0.24, 0.82), pos: (0.34, -0.24, 1.55), mat: darkGrey)
