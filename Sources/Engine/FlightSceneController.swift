@@ -80,3 +80,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         cameraNode.camera = camera
         cameraNode.position = SCNVector3(camPos.x, camPos.y, camPos.z)
         scene.rootNode.addChildNode(cameraNode)
+
+        let sunLight = SCNLight()
