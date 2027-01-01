@@ -160,3 +160,5 @@ final class HimalayanTerrainSystem {
         let vCount = gx * gz
         let stepZ = FlightConfig.terrainChunkLength / Float(gz - 1)
 
+        var vertices = [SCNVector3](repeating: SCNVector3Zero, count: vCount)
+        var normals = [SCNVector3](repeating: SCNVector3(0, 1, 0), count: vCount)
