@@ -516,3 +516,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                         m.active = false
                         m.node.isHidden = true
                         audio.triggerBoom()
+                        continue
+                    }
