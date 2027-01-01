@@ -228,3 +228,5 @@ struct FlightRootView: View {
                 }) {
                     Text(overlayButtonTitle)
                         .font(.system(size: 14, weight: .heavy, design: .monospaced))
+                        .foregroundColor(.white)
+                        .frame(maxWidth: .infinity)
