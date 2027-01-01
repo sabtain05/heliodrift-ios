@@ -170,3 +170,5 @@ enum AircraftBuilder {
         root.addChildNode(halo)
         root.addChildNode(core)
         return root
+    }
+
