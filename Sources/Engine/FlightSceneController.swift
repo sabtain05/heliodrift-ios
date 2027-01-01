@@ -666,3 +666,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     }
 
     private func syncHUD() {
+        let tod = todSystem.state
+        let kmh = Int(displaySpeedKmh + 0.5)
