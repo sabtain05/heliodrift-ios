@@ -124,3 +124,5 @@ final class TimeOfDaySystem {
 
     private func currentDeviceLocalHours() -> Float {
         let now = Date()
+        var calendar = Calendar.current
+        if TimeZone.current.identifier == "Asia/Karachi",
