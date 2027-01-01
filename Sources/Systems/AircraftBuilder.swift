@@ -180,3 +180,5 @@ enum AircraftBuilder {
         parent.addChildNode(node)
     }
 
+    private static func material(_ color: UIColor, metalness: CGFloat, roughness: CGFloat) -> SCNMaterial {
+        let m = SCNMaterial()
