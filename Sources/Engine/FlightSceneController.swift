@@ -474,3 +474,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                 cm.active = false
                 cm.node.isHidden = true
             }
+        }
+    }
