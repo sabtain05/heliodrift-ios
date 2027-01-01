@@ -168,3 +168,5 @@ struct FlightRootView: View {
                     Text(telemetry.interceptorReady ? "ANTI-MISSILE READY" : "ANTI-MISSILE RELOADING")
                         .font(.system(size: 10, weight: .bold, design: .monospaced))
                         .foregroundColor(telemetry.interceptorReady ? .cyan : .gray)
+                }
+                .padding(.horizontal, 16)
