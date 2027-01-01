@@ -196,3 +196,5 @@ final class TimeOfDaySystem {
         state.starAlpha += ((a.starAlpha + (b.starAlpha - a.starAlpha) * t) - state.starAlpha) * blend
         state.navLightIntensity += ((a.navLight + (b.navLight - a.navLight) * t) - state.navLightIntensity) * blend
     }
+
+    func makeSkyGradientImage(size: CGSize = CGSize(width: 64, height: 256)) -> UIImage {
