@@ -322,3 +322,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         if state == .crashed {
             shakeTimer = max(0, shakeTimer - dt)
             speedKmh += (0 - speedKmh) * min(max(dt * 2.2, 0.0), 1.0)
+            displaySpeedKmh += (speedKmh - displaySpeedKmh) * min(max(dt * 6.0, 0.0), 1.0)
+            audio.update(state: state, speedKmh: speedKmh, boostActive: false, bankAngle: bankAngle, cloudImmersion: cloudImmersion, missileAlert: 0, terrainWarning: 0, dt: dt)
