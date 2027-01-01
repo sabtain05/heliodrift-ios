@@ -128,3 +128,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             starRootNode.addChildNode(node)
             starNodes.append(node)
         }
+    }
+
