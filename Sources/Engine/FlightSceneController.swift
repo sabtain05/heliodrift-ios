@@ -554,3 +554,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             let launchX = min(max(playerPos.x + side * Float.random(in: 34...82), -98.0), 98.0)
             let launchZ = -Float.random(in: 320...410)
             let ridgeY = HimalayanTerrainSystem.sampleHeight(worldX: launchX, worldZ: -worldOffsetZ + launchZ)
+            let launchY = max(ridgeY + 4.5, Float.random(in: 8...34))
+
