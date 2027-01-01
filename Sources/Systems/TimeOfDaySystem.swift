@@ -172,3 +172,5 @@ final class TimeOfDaySystem {
 
         let a = Self.keyframes[idx]
         let b = Self.keyframes[idx + 1]
+        let span = max(b.hour - a.hour, 0.0001)
+        let rawT = min(max((h - a.hour) / span, 0.0), 1.0)
