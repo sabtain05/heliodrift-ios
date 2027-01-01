@@ -36,3 +36,5 @@ final class HimalayanTerrainSystem {
         var minBaseZ = chunks[0].baseWorldZ
         for c in chunks where c.baseWorldZ < minBaseZ {
             minBaseZ = c.baseWorldZ
+        }
+
