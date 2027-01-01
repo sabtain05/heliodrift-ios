@@ -330,3 +330,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         }
 
         // Steering: touch drag + optional CoreMotion tilt
+        var steerX = touchSteerX
+        var steerY = touchSteerY
