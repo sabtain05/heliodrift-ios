@@ -78,3 +78,5 @@ final class CounterFlareEntity {
 
     init(node: SCNNode) {
         self.node = node
+        self.node.isHidden = true
+    }
