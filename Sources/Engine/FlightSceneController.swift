@@ -434,3 +434,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         for cm in interceptors where cm.active {
             cm.age += dt
             if cm.targetMissileIndex < 0 || !missiles[cm.targetMissileIndex].active {
+                var nextIdx = -1
+                var bestD: Float = 1e9
