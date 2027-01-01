@@ -106,3 +106,5 @@ final class HUDTelemetry: ObservableObject {
     @Published var clockText: String = "12:00"
     @Published var terrainWarning: Bool = false
     @Published var missileLockWarning: Bool = false
+    @Published var flaresReady: Bool = true
+    @Published var interceptorReady: Bool = true
