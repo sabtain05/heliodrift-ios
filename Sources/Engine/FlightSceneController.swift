@@ -104,3 +104,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         syncHUD()
     }
 
+    private func buildStarfield() {
+        let starGeom = SCNSphere(radius: 1.1)
