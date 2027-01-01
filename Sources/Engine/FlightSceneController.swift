@@ -578,3 +578,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         terrainWarning = 0
         missileAlert = 0
         jf17.rootNode.isHidden = true
+        spawnExplosionBurst(at: playerPos)
+        audio.triggerBoom()
