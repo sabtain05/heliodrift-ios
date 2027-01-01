@@ -34,3 +34,5 @@ A native iOS 3D open-world **JF-17 Thunder** flight experience across the Himala
 - **Xcode 15.0+** on macOS
 - **XcodeGen** (`brew install xcodegen`)
 
+## Build & Run in Xcode
+
