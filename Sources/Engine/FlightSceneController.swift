@@ -534,3 +534,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
             if m.tracking {
                 let dist = simd_distance(burnerPos, m.position)
+                let alert = min(max(1.15 - dist / 340.0, 0.30), 1.0)
+                if alert > maxAlert { maxAlert = alert }
