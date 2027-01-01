@@ -42,3 +42,5 @@ final class HimalayanTerrainSystem {
             var renderZ = chunks[i].baseWorldZ + worldOffsetZ
             if renderZ - FlightConfig.terrainChunkLength > 96.0 {
                 minBaseZ -= FlightConfig.terrainChunkLength
+                chunks[i].baseWorldZ = minBaseZ
+                chunks[i].node.geometry = buildChunkGeometry(baseWorldZ: minBaseZ)
