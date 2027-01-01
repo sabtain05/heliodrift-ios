@@ -90,3 +90,5 @@ final class HimalayanTerrainSystem {
         let iz = Int32(floor(z))
         let fx = x - Float(ix)
         let fz = z - Float(iz)
+        let u = fx * fx * (3.0 - 2.0 * fx)
+        let v = fz * fz * (3.0 - 2.0 * fz)
