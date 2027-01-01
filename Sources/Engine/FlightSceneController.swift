@@ -328,3 +328,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             syncHUD()
             return
         }
+
+        // Steering: touch drag + optional CoreMotion tilt
