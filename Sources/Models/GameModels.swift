@@ -90,3 +90,5 @@ final class CounterMissileEntity {
     var active: Bool = false
     let node: SCNNode
 
+    init(node: SCNNode) {
+        self.node = node
