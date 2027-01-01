@@ -110,3 +110,4 @@ final class HUDTelemetry: ObservableObject {
     @Published var interceptorReady: Bool = true
     @Published var cloudMistAlpha: Double = 0.0
     @Published var tiltSteeringEnabled: Bool = false
+}
