@@ -128,3 +128,5 @@ enum AircraftBuilder {
         let finMat = material(UIColor(red: 0.25, green: 0.28, blue: 0.33, alpha: 1.0), metalness: 0.4, roughness: 0.5)
 
         addBox(to: root, size: (0.32, 0.32, 3.80), pos: (0, 0, 0), mat: bodyMat)
+        let nose = SCNCone(topRadius: 0.0, bottomRadius: 0.24, height: 0.95)
+        nose.materials = [noseMat]
