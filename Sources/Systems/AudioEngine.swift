@@ -46,3 +46,5 @@ final class FlightAudioEngine {
 
         let sampleRate = 44100.0
         guard let format = AVAudioFormat(standardFormatWithSampleRate: sampleRate, channels: 1) else { return }
+
+        let node = AVAudioSourceNode(format: format) { [weak self] _, _, frameCount, audioBufferList -> OSStatus in
