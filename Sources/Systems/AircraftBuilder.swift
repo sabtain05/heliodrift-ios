@@ -106,3 +106,5 @@ enum AircraftBuilder {
         let stbdNav = makeLightSphere(radius: 0.075, color: UIColor(red: 0.20, green: 1.0, blue: 0.46, alpha: 1.0))
         stbdNav.position = SCNVector3(2.62, -0.02, 0.82)
         root.addChildNode(stbdNav)
+
+        let tailStrobe = makeLightSphere(radius: 0.068, color: UIColor(red: 0.96, green: 0.98, blue: 1.0, alpha: 1.0))
