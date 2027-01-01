@@ -252,3 +252,5 @@ struct FlightRootView: View {
         switch telemetry.state {
         case .paused:
             return "PAUSED"
+        case .crashed:
+            return telemetry.crashReason == .missile ? "HEAT-SEEKER IMPACT" : "TERRAIN IMPACT (CFIT)"
