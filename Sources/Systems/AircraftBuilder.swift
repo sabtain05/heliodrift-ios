@@ -28,3 +28,5 @@ enum AircraftBuilder {
 
         // Pointed radome nose cone & pitot needle
         let nose = SCNCone(topRadius: 0.0, bottomRadius: 0.38, height: 1.72)
+        nose.materials = [darkGrey]
+        let noseNode = SCNNode(geometry: nose)
