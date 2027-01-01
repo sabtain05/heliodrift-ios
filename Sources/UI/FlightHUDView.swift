@@ -182,3 +182,5 @@ struct FlightRootView: View {
 
     private func combatTapButton(title: String, border: Color, ready: Bool, action: @escaping () -> Void) -> some View {
         Button(action: action) {
+            Text(title)
+                .font(.system(size: 11, weight: .heavy, design: .monospaced))
