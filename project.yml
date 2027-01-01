@@ -6,3 +6,5 @@ options:
   xcodeVersion: "16.0"
 
 targets:
+  Heliodrift:
+    type: application
