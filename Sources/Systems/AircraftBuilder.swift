@@ -94,3 +94,5 @@ enum AircraftBuilder {
         coreCone.materials = [coreMat]
         let flameCore = SCNNode(geometry: coreCone)
         flameCore.position = SCNVector3(0, 0, 2.85)
+        flameCore.eulerAngles.x = .pi * 0.5
+        flameCore.isHidden = true
