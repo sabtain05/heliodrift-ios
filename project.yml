@@ -4,3 +4,5 @@ options:
   deploymentTarget:
     iOS: "16.0"
   xcodeVersion: "16.0"
+
+targets:
