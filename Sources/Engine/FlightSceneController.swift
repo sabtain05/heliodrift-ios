@@ -640,3 +640,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
         let pulse: Float = 0.88 + sin(elapsed * 54.0) * 0.12
         let flameLen: Float = boostActive ? (2.55 * pulse) : (0.85 * pulse)
+        jf17.flameOuterNode.scale = SCNVector3(1.0, flameLen, 1.0)
+        jf17.flameOuterNode.geometry?.firstMaterial?.emission.contents = boostActive
