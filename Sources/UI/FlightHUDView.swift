@@ -270,3 +270,5 @@ struct FlightRootView: View {
             return "Controlled flight into Himalayan terrain. Pull up on GPWS warnings and follow the canyon valley."
         default:
             return "Native iOS 3D flight across the Himalayas synced to your real-time local sky. Evade relentless heat-seeking SAMs using Flares and Anti-Missile Interceptors."
+        }
+    }
