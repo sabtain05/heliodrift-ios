@@ -652,3 +652,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         jf17.stbdNavNode.isHidden = !showNav
         jf17.tailStrobeNode.isHidden = !showNav || sin(elapsed * 8.5) <= 0.55
 
+        var shake = SIMD3<Float>.zero
+        if shakeTimer > 0 {
