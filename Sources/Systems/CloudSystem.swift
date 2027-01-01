@@ -122,3 +122,5 @@ final class CloudSystem {
 
     private static func generateBillowyPuffImage(size: Int) -> UIImage {
         var pixels = [UInt8](repeating: 0, count: size * size * 4)
+        for y in 0..<size {
+            let ny = (Float(y) / Float(size - 1)) * 2.0 - 1.0
