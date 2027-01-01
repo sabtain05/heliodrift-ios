@@ -58,3 +58,5 @@ final class FlightAudioEngine {
             let ab = self.boostFade
             let bank = self.bankLoad
             let cloud = self.cloudImmersion
+            let rwr = self.rwrAlert
+            let gpws = self.gpwsAlert
