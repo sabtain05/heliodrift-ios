@@ -134,3 +134,5 @@ enum AircraftBuilder {
         noseNode.position = SCNVector3(0, 0, 2.35)
         noseNode.eulerAngles.x = .pi * 0.5
         root.addChildNode(noseNode)
+
+        addBox(to: root, size: (1.15, 0.06, 0.65), pos: (0, 0, -1.45), mat: finMat)
