@@ -432,3 +432,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
     private func updateInterceptors(dt: Float) {
         for cm in interceptors where cm.active {
+            cm.age += dt
+            if cm.targetMissileIndex < 0 || !missiles[cm.targetMissileIndex].active {
