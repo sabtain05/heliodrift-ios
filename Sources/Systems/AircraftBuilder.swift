@@ -44,3 +44,5 @@ enum AircraftBuilder {
         root.addChildNode(canopyNode)
 
         // DSI side air intakes & LERX strakes
+        addBox(to: root, size: (0.30, 0.32, 1.75), pos: (-0.48, -0.02, -0.52), mat: hullMid)
+        addBox(to: root, size: (0.30, 0.32, 1.75), pos: (0.48, -0.02, -0.52), mat: hullMid)
