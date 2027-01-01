@@ -44,3 +44,5 @@ final class FlightAudioEngine {
             // Audio session activation is best-effort on Simulator
         }
 
+        let sampleRate = 44100.0
+        guard let format = AVAudioFormat(standardFormatWithSampleRate: sampleRate, channels: 1) else { return }
