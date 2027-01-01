@@ -584,3 +584,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         syncHUD()
     }
 
+    private func spawnExplosionBurst(at pos: SIMD3<Float>) {
+        let burst = SCNParticleSystem()
