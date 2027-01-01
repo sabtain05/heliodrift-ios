@@ -78,3 +78,5 @@ final class FlightAudioEngine {
                 self.lp1 += (noise - self.lp1) * 0.16
                 self.lp2 += (self.lp1 - self.lp2) * 0.055
                 self.lp3 += (self.lp2 - self.lp3) * 0.022
+
+                self.fanPhase += twoPi * fanFreq * invSr
