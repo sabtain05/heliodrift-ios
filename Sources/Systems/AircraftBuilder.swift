@@ -132,3 +132,5 @@ enum AircraftBuilder {
         nose.materials = [noseMat]
         let noseNode = SCNNode(geometry: nose)
         noseNode.position = SCNVector3(0, 0, 2.35)
+        noseNode.eulerAngles.x = .pi * 0.5
+        root.addChildNode(noseNode)
