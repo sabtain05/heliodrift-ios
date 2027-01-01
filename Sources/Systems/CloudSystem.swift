@@ -26,3 +26,5 @@ final class CloudSystem {
         mat.isDoubleSided = true
         mat.blendMode = .alpha
         self.cloudMaterial = mat
+
+        for i in 0..<FlightConfig.maxCloudClusters {
