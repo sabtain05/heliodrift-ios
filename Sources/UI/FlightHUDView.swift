@@ -6,3 +6,5 @@ struct SceneKitFlightView: UIViewRepresentable {
 
     func makeUIView(context: Context) -> SCNView {
         let view = SCNView(frame: .zero)
+        view.scene = controller.scene
+        view.delegate = controller
