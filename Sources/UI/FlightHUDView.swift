@@ -246,3 +246,5 @@ struct FlightRootView: View {
             .cornerRadius(10)
             .padding(.horizontal, 20)
         }
+    }
+
