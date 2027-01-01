@@ -476,3 +476,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             }
         }
     }
+
+    private func updateHeatSeekingMissiles(dt: Float, moveZ: Float) {
