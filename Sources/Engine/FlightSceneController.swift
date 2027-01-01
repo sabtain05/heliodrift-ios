@@ -336,3 +336,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             steerX = min(max(steerX + Float(motion.gravity.y) * 1.85, -1.0), 1.0)
             steerY = min(max(steerY + Float(-motion.gravity.z - 0.35) * 1.65, -1.0), 1.0)
         }
+
+        flareCooldown = max(0, flareCooldown - dt)
