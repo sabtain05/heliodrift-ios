@@ -18,3 +18,5 @@ jobs:
 
       - name: Generate Xcode project
         run: xcodegen generate
+
+      - name: Build Heliodrift for iOS Simulator
