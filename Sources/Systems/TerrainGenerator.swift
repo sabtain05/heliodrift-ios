@@ -158,3 +158,5 @@ final class HimalayanTerrainSystem {
         let gx = FlightConfig.terrainGridX
         let gz = FlightConfig.terrainGridZ
         let vCount = gx * gz
+        let stepZ = FlightConfig.terrainChunkLength / Float(gz - 1)
+
