@@ -126,3 +126,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             let node = SCNNode(geometry: starGeom)
             node.position = SCNVector3(dir.x * 740.0, dir.y * 740.0, dir.z * 740.0)
             starRootNode.addChildNode(node)
+            starNodes.append(node)
+        }
