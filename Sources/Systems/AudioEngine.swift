@@ -114,3 +114,5 @@ final class FlightAudioEngine {
                     }
                 } else {
                     self.gpwsClock = 0.0
+                }
+
