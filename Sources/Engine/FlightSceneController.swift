@@ -320,3 +320,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         }
 
         if state == .crashed {
+            shakeTimer = max(0, shakeTimer - dt)
+            speedKmh += (0 - speedKmh) * min(max(dt * 2.2, 0.0), 1.0)
