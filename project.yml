@@ -1,2 +1,4 @@
 name: Heliodrift
 options:
+  bundleIdPrefix: com.sabtain05
+  deploymentTarget:
