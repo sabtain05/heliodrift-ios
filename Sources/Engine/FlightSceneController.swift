@@ -284,3 +284,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
     private func stepSimulation(dt: Float) {
         elapsed += dt
+        todSystem.update(dt: dt)
+        if elapsed - lastSkyUpdateTime > 1.0 {
