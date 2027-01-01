@@ -250,3 +250,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             if d < bestDist {
                 bestDist = d
                 bestTarget = i
+            }
+        }
