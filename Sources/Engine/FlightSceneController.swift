@@ -66,3 +66,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     private var lastSkyUpdateTime: Float = -10.0
 
     init(telemetry: HUDTelemetry) {
+        self.telemetry = telemetry
+        self.jf17 = AircraftBuilder.buildJF17()
