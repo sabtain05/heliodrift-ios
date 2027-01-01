@@ -142,3 +142,5 @@ enum AircraftBuilder {
         motor.position = SCNVector3(0, 0, -2.15)
         root.addChildNode(motor)
         return root
+    }
+
