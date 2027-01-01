@@ -94,3 +94,5 @@ final class FlightAudioEngine {
                 var cockpit: Float = 0.0
                 if rwr > 0.25 {
                     self.rwrClock += invSr
+                    let period = 0.46 - (0.31 * rwr)
+                    if self.rwrClock >= period { self.rwrClock -= period }
