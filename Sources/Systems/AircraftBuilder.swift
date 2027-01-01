@@ -188,3 +188,5 @@ enum AircraftBuilder {
         m.roughness.contents = roughness
         return m
     }
+
+    private static func emissiveMaterial(_ color: UIColor) -> SCNMaterial {
