@@ -162,3 +162,5 @@ final class FlightAudioEngine {
         let spd = min(max((speedKmh - FlightConfig.speedMinKmh) / (FlightConfig.speedMaxKmh - FlightConfig.speedMinKmh), 0.0), 1.0)
         let bank = min(max(abs(bankAngle) / 0.68, 0.0), 1.0)
 
+        lock.lock()
+        masterFade += (targetFade - masterFade) * min(max(dt * 3.2, 0.0), 1.0)
