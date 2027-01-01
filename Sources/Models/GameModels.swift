@@ -14,3 +14,5 @@ enum CrashReason: Int {
     case terrain = 1
     case missile = 2
 }
+
+enum TimePhase: Int {
