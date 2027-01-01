@@ -30,3 +30,5 @@
     <key>UILaunchScreen</key>
     <dict>
         <key>UIColorName</key>
+        <string></string>
+    </dict>
