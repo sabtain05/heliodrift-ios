@@ -442,3 +442,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                 }
                 cm.targetMissileIndex = nextIdx
             }
+
+            if cm.targetMissileIndex >= 0 && missiles[cm.targetMissileIndex].active {
