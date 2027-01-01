@@ -108,3 +108,5 @@ final class FlightAudioEngine {
                     self.gpwsClock += invSr
                     let period = 0.55 - (0.33 * gpws)
                     if self.gpwsClock >= period { self.gpwsClock -= period }
+                    if self.gpwsClock < 0.14 {
+                        let f: Float = self.gpwsClock < 0.07 ? 780.0 : 520.0
