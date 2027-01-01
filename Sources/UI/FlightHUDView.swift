@@ -218,3 +218,5 @@ struct FlightRootView: View {
                 Text(overlayDescription)
                     .font(.system(size: 14, weight: .regular))
                     .foregroundColor(Color(white: 0.85))
+                    .multilineTextAlignment(.center)
+                Button(action: {
