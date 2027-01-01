@@ -56,3 +56,5 @@ enum AircraftBuilder {
         tank.materials = [hullMid]
         let tankNode = SCNNode(geometry: tank)
         tankNode.scale = SCNVector3(0.18, 0.16, 1.15)
+        tankNode.position = SCNVector3(0, -0.30, 0.15)
+        root.addChildNode(tankNode)
