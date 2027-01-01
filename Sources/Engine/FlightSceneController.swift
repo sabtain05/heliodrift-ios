@@ -222,3 +222,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                 f.velocity = SIMD3(spreadX, Float.random(in: -7.5 ... -3.5), Float.random(in: 4.0...9.5))
                 f.maxLife = Float.random(in: 2.1...2.7)
                 f.life = f.maxLife
+                f.node.isHidden = false
+                if firstFlareIdx < 0 { firstFlareIdx = idx }
