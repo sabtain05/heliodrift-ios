@@ -566,3 +566,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             let burner = playerPos + SIMD3<Float>(0, 0, 2.38)
             m.velocity = simd_normalize(burner - m.position) * (96.0 + difficulty * 26.0)
             m.node.position = SCNVector3(m.position.x, m.position.y, m.position.z)
+            m.node.isHidden = false
+            return
