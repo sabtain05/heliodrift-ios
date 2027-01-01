@@ -194,3 +194,5 @@ final class TimeOfDaySystem {
         state.fogEnd += ((a.fogEnd + (b.fogEnd - a.fogEnd) * t) - state.fogEnd) * blend
         state.sunIntensity += ((a.sunIntensity + (b.sunIntensity - a.sunIntensity) * t) - state.sunIntensity) * blend
         state.starAlpha += ((a.starAlpha + (b.starAlpha - a.starAlpha) * t) - state.starAlpha) * blend
+        state.navLightIntensity += ((a.navLight + (b.navLight - a.navLight) * t) - state.navLightIntensity) * blend
+    }
