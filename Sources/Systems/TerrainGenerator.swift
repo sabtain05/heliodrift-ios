@@ -132,3 +132,5 @@ final class HimalayanTerrainSystem {
     private func vertexColor(worldX: Float, worldZ: Float, y: Float, ny: Float) -> SIMD3<Float> {
         let vx = Self.valleyCenterX(worldZ)
         let distValley = abs(worldX - vx)
+
+        if y < -27.2 && distValley < 22.0 {
