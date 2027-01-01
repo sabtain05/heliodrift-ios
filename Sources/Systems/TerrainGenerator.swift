@@ -174,3 +174,5 @@ final class HimalayanTerrainSystem {
                 let x = gridColumnX(ix)
                 let y = Self.sampleHeight(worldX: x, worldZ: worldZ)
 
+                let hL = Self.sampleHeight(worldX: x - 3.5, worldZ: worldZ)
+                let hR = Self.sampleHeight(worldX: x + 3.5, worldZ: worldZ)
