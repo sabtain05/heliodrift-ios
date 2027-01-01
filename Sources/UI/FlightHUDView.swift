@@ -76,3 +76,5 @@ struct FlightRootView: View {
                         .foregroundColor(.white)
                 }
                 .font(.system(size: 12, weight: .bold, design: .monospaced))
+                .padding(.horizontal, 12)
+                .padding(.vertical, 8)
