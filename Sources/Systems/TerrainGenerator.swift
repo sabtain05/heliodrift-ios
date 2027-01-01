@@ -30,3 +30,5 @@ final class HimalayanTerrainSystem {
             chunks.append(Chunk(node: node, baseWorldZ: baseZ))
         }
     }
+
+    func update(worldOffsetZ: Float) {
