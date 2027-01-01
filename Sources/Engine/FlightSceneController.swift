@@ -118,3 +118,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             let u = Float(seed & 0xFFFF) / 65535.0
             seed = seed &* 1664525 &+ 1013904223
             let v = Float(seed & 0xFFFF) / 65535.0
+
+            let azim = u * 2.0 * .pi
