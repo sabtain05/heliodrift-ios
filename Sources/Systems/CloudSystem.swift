@@ -66,3 +66,5 @@ final class CloudSystem {
                 if imm > maxImmersion { maxImmersion = imm }
             }
         }
+        return maxImmersion
+    }
