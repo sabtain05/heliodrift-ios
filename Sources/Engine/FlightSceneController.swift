@@ -394,3 +394,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let targetWarn: Float = minClearance < 12.0 ? min(max(1.0 - (minClearance - 1.35) / 10.65, 0.0), 1.0) : 0.0
         terrainWarning += (targetWarn - terrainWarning) * min(max(dt * 9.0, 0.0), 1.0)
 
+        updateFlares(dt: dt, moveZ: moveZ)
+        updateInterceptors(dt: dt)
