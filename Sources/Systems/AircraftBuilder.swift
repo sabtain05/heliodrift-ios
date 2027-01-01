@@ -156,3 +156,5 @@ enum AircraftBuilder {
         noseNode.position = SCNVector3(0, 0, 1.65)
         noseNode.eulerAngles.x = .pi * 0.5
         root.addChildNode(noseNode)
+
+        let plume = makeLightSphere(radius: 0.42, color: UIColor(red: 0.22, green: 0.74, blue: 0.97, alpha: 0.95))
