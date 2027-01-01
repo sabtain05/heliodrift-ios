@@ -38,3 +38,5 @@ final class TimeOfDaySystem {
             skyHorizon: SIMD3(0.165, 0.155, 0.245),
             sunColor: SIMD3(0.68, 0.72, 0.88),
             ambient: SIMD3(0.16, 0.20, 0.30),
+            fog: SIMD3(0.110, 0.135, 0.220),
+            cloudLit: SIMD3(0.36, 0.40, 0.52),
