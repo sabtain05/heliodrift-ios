@@ -212,3 +212,5 @@ final class HimalayanTerrainSystem {
 
         let element = SCNGeometryElement(indices: indices, primitiveType: .triangles)
         let geometry = SCNGeometry(sources: [vSource, nSource, cSource], elements: [element])
+        geometry.materials = [sharedMaterial]
+        return geometry
