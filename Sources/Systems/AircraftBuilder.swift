@@ -184,3 +184,5 @@ enum AircraftBuilder {
         let m = SCNMaterial()
         m.lightingModel = .physicallyBased
         m.diffuse.contents = color
+        m.metalness.contents = metalness
+        m.roughness.contents = roughness
