@@ -12,3 +12,5 @@ final class HimalayanTerrainSystem {
     let rootNode = SCNNode()
     private var chunks: [Chunk] = []
     private let sharedMaterial: SCNMaterial
+
+    init() {
