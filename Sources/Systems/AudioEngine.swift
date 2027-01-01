@@ -38,3 +38,5 @@ final class FlightAudioEngine {
 
         do {
             let session = AVAudioSession.sharedInstance()
+            try session.setCategory(.ambient, mode: .default, options: [.mixWithOthers])
+            try session.setActive(true)
