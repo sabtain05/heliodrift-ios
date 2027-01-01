@@ -490,3 +490,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
         for m in missiles where m.active {
             m.age += dt
+            if m.tracking {
+                // Relentless IR heat-seeker locked onto the JF-17's burner heat
