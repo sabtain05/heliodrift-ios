@@ -276,3 +276,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         if lastUpdateTime == 0 {
             lastUpdateTime = time
             return
+        }
+        let dt = Float(min(max(time - lastUpdateTime, 0.001), 0.05))
