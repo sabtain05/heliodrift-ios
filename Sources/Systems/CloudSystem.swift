@@ -32,3 +32,5 @@ final class CloudSystem {
             let cluster = createCluster(z: -Float.random(in: 20...640), layer: layer)
             rootNode.addChildNode(cluster.node)
             clusters.append(cluster)
+        }
+    }
