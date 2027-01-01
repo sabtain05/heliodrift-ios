@@ -204,3 +204,5 @@ struct FlightRootView: View {
                 DragGesture(minimumDistance: 0)
                     .onChanged { _ in onPress() }
                     .onEnded { _ in onRelease() }
+            )
+    }
