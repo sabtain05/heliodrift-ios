@@ -54,3 +54,5 @@ struct FlightRootView: View {
                 if telemetry.state != .playing {
                     modalOverlay(ctrl: ctrl)
                 }
+            }
+        }
