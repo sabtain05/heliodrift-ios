@@ -148,3 +148,5 @@ final class FlightAudioEngine {
         try? engine.start()
     }
 
+    func update(
+        state: GameState,
