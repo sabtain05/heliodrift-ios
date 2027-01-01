@@ -242,3 +242,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         interceptorCooldown = FlightConfig.interceptorCooldown
         audio.triggerInterceptorLaunch()
         lightHaptic.impactOccurred()
+
+        var bestTarget = -1
