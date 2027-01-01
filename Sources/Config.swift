@@ -12,3 +12,5 @@ enum FlightConfig {
     static let speedToWorld: Float = 0.088
 
     static let maxMissiles: Int = 6
+    static let maxFlares: Int = 18
+    static let maxInterceptors: Int = 8
