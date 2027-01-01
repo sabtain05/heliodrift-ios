@@ -224,3 +224,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                 f.life = f.maxLife
                 f.node.isHidden = false
                 if firstFlareIdx < 0 { firstFlareIdx = idx }
+                break
+            }
