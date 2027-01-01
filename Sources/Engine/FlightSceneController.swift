@@ -290,3 +290,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             applyAtmosphere(forceSkyTexture: true)
         } else {
             applyAtmosphere(forceSkyTexture: false)
+        }
+
