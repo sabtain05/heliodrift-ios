@@ -520,3 +520,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                     }
                 } else {
                     m.position += m.velocity * dt
+                    m.position.z += moveZ * 0.35
+                    if m.position.z > 65.0 || m.age > 10.0 {
