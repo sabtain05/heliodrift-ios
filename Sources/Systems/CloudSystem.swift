@@ -6,3 +6,5 @@ import simd
 final class CloudSystem {
     private struct Cluster {
         let node: SCNNode
+        var position: SIMD3<Float>
+        var drift: SIMD3<Float>
