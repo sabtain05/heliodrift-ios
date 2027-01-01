@@ -56,3 +56,5 @@ final class FlightAudioEngine {
             let master = self.masterFade
             let spd = self.speedNorm
             let ab = self.boostFade
+            let bank = self.bankLoad
+            let cloud = self.cloudImmersion
