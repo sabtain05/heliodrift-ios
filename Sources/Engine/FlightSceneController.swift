@@ -72,3 +72,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         setupScene()
     }
 
+    private func setupScene() {
+        let camera = SCNCamera()
