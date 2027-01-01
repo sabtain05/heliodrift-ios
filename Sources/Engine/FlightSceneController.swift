@@ -124,3 +124,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             let cosE = cos(elev * .pi * 0.5)
             let dir = simd_normalize(SIMD3<Float>(cos(azim) * cosE, sin(elev * .pi * 0.5), sin(azim) * cosE))
             let node = SCNNode(geometry: starGeom)
+            node.position = SCNVector3(dir.x * 740.0, dir.y * 740.0, dir.z * 740.0)
+            starRootNode.addChildNode(node)
