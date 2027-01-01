@@ -82,3 +82,5 @@ final class HimalayanTerrainSystem {
         var n = ix &* 374761393 &+ iz &* 668265263
         n = (n ^ (n >> 13)) &* 1274126177
         n = n ^ (n >> 16)
+        return Float(n & 0x7fffffff) / 2147483647.0
+    }
