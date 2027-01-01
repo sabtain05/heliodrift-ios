@@ -524,3 +524,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                     if m.position.z > 65.0 || m.age > 10.0 {
                         m.active = false
                         m.node.isHidden = true
+                        continue
+                    }
