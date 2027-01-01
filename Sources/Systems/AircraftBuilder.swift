@@ -136,3 +136,5 @@ enum AircraftBuilder {
         root.addChildNode(noseNode)
 
         addBox(to: root, size: (1.15, 0.06, 0.65), pos: (0, 0, -1.45), mat: finMat)
+        addBox(to: root, size: (0.06, 1.15, 0.65), pos: (0, 0, -1.45), mat: finMat)
+
