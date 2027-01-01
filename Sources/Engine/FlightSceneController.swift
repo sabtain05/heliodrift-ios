@@ -380,3 +380,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         // Real Himalayan Terrain Collision (CFIT) & GPWS Proximity Warning
         let wz = -worldOffsetZ
         let hCenter = HimalayanTerrainSystem.sampleHeight(worldX: playerPos.x, worldZ: wz)
+        let hLeft = HimalayanTerrainSystem.sampleHeight(worldX: playerPos.x - 2.4, worldZ: wz)
+        let hRight = HimalayanTerrainSystem.sampleHeight(worldX: playerPos.x + 2.4, worldZ: wz)
