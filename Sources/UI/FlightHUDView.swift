@@ -240,3 +240,5 @@ struct FlightRootView: View {
                     .multilineTextAlignment(.center)
             }
             .padding(24)
+            .frame(maxWidth: 400)
+            .background(Color(red: 0.03, green: 0.08, blue: 0.14).opacity(0.92))
