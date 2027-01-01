@@ -122,3 +122,5 @@ struct FlightRootView: View {
                     .overlay(RoundedRectangle(cornerRadius: 6).stroke(isMissile ? Color.red : Color.yellow, lineWidth: 1))
                     .cornerRadius(6)
                     .padding(.top, 6)
+            }
+
