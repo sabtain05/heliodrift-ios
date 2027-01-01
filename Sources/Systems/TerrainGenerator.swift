@@ -120,3 +120,5 @@ final class HimalayanTerrainSystem {
         }
         return sum
     }
+
+    private func gridColumnX(_ ix: Int) -> Float {
