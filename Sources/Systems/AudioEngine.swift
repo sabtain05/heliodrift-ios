@@ -152,3 +152,5 @@ final class FlightAudioEngine {
         state: GameState,
         speedKmh: Float,
         boostActive: Bool,
+        bankAngle: Float,
+        cloudImmersion: Float,
