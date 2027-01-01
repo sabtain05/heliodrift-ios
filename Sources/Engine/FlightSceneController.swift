@@ -634,3 +634,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     }
 
     private func updateVisualNodes() {
+        let vib: Float = (boostActive ? 0.055 : 0.018) * sin(elapsed * 58.0)
+        jf17.rootNode.position = SCNVector3(playerPos.x, playerPos.y + vib, playerPos.z)
