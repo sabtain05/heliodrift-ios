@@ -574,3 +574,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     private func triggerCrash(_ reason: CrashReason) {
         state = .crashed
         crashReason = reason
+        shakeTimer = 0.78
+        terrainWarning = 0
