@@ -74,3 +74,5 @@ final class CloudSystem {
         var cluster = Cluster(node: holder, position: .zero, drift: .zero, radius: 22.0, layer: layer)
         resetCluster(&cluster, z: z)
 
+        let baseRadius = cluster.radius / 1.45
+        for p in 0..<FlightConfig.puffsPerCluster {
