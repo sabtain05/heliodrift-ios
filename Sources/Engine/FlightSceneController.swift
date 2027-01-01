@@ -196,3 +196,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         throttleInput = value
     }
 
+    func toggleTiltSteering() {
+        tiltEnabled.toggle()
