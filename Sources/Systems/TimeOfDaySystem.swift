@@ -114,3 +114,5 @@ final class TimeOfDaySystem {
 
     init() {
         update(dt: 1.0, immediate: true)
+    }
+
