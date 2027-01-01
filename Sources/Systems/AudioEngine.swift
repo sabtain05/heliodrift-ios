@@ -20,3 +20,5 @@ final class FlightAudioEngine {
     private var launchEnv: Float = 0.0
     private var boomEnv: Float = 0.0
 
+    // Continuous oscillator & filter states
+    private var rngState: UInt32 = 135791
