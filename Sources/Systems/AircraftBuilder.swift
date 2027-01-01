@@ -178,3 +178,5 @@ enum AircraftBuilder {
         let node = SCNNode(geometry: box)
         node.position = SCNVector3(pos.0, pos.1, pos.2)
         parent.addChildNode(node)
+    }
+
