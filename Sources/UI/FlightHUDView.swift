@@ -128,3 +128,5 @@ struct FlightRootView: View {
 
             HStack(alignment: .bottom) {
                 VStack(spacing: 9) {
+                    combatTapButton(title: "INTERCEPT", border: .cyan, ready: telemetry.interceptorReady) {
+                        ctrl.fireAntiMissile()
