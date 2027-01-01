@@ -228,3 +228,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             }
         }
 
+        for m in missiles where m.active && m.tracking {
+            if simd_distance(playerPos, m.position) < 320.0 {
