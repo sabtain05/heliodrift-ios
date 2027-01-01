@@ -50,3 +50,5 @@ final class FlightAudioEngine {
         let node = AVAudioSourceNode(format: format) { [weak self] _, _, frameCount, audioBufferList -> OSStatus in
             guard let self = self else { return noErr }
             let ablPointer = UnsafeMutableAudioBufferListPointer(audioBufferList)
+            guard let outData = ablPointer[0].mData?.assumingMemoryBound(to: Float.self) else { return noErr }
+
