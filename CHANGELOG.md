@@ -6,3 +6,5 @@ All notable changes to **HELIODRIFT for iOS** are documented in this file.
 
 ### Added
 - **Native iOS 3D Flight Engine (`Sources/Engine/FlightSceneController.swift`):** 60 FPS SceneKit + Metal 3D flight simulation built specifically for iPhone and iPad (iOS 16+) with zero third-party dependencies.
+- **Playable Procedural 3D JF-17 Thunder (`Sources/Systems/AircraftBuilder.swift`):** Detailed PAF gunmetal-grey airframe with radome nose, pitot probe, bubble canopy, DSI side intakes, cropped-delta wings, centerline drop tank, twin ventral strakes, twin underwing anti-missile pods, PAF tail crest, pulsing boost plume, and dusk/night navigation strobes.
+- **Streaming 3D Himalayan Terrain (`Sources/Systems/TerrainGenerator.swift`):** 4-octave ridged multifractal FBM mountain ranges, domain-warped alpine peaks, glacial basins, granite strata coloring, and a winding valley river with seamless chunk recycling.
