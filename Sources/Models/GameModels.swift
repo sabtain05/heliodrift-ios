@@ -32,3 +32,5 @@ enum TimePhase: Int {
 }
 
 struct TimeOfDayState {
+    var localHours: Float = 12.0
+    var hour: Int = 12
