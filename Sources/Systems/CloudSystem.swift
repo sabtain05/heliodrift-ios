@@ -80,3 +80,5 @@ final class CloudSystem {
             let spread = p == 0 ? 0.0 : Float.random(in: 0.45...1.15) * baseRadius
             let puffSize = CGFloat(baseRadius * Float.random(in: 1.45...2.35))
 
+            let plane = SCNPlane(width: puffSize, height: puffSize)
+            plane.materials = [cloudMaterial]
