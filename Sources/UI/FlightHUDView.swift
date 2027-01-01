@@ -226,3 +226,5 @@ struct FlightRootView: View {
                         ctrl.launchSortie()
                     }
                 }) {
+                    Text(overlayButtonTitle)
+                        .font(.system(size: 14, weight: .heavy, design: .monospaced))
