@@ -120,3 +120,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             let v = Float(seed & 0xFFFF) / 65535.0
 
             let azim = u * 2.0 * .pi
+            let elev = 0.08 + v * 0.88
+            let cosE = cos(elev * .pi * 0.5)
