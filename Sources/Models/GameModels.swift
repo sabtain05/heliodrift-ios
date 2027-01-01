@@ -98,3 +98,5 @@ final class CounterMissileEntity {
 
 final class HUDTelemetry: ObservableObject {
     @Published var state: GameState = .title
+    @Published var crashReason: CrashReason = .none
+    @Published var speedKmh: Int = 840
