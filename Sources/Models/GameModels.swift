@@ -74,3 +74,5 @@ final class CounterFlareEntity {
     var life: Float = 0.0
     var maxLife: Float = 2.2
     var active: Bool = false
+    let node: SCNNode
+
