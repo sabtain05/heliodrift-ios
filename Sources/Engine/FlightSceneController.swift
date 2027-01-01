@@ -696,3 +696,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             t.interceptorReady = iReady
             t.cloudMistAlpha = mist
             t.tiltSteeringEnabled = tilt
+        }
+    }
