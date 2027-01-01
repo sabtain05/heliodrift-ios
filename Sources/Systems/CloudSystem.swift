@@ -140,3 +140,5 @@ final class CloudSystem {
                 pixels[idx + 2] = s
                 pixels[idx + 3] = UInt8(min(max(alpha, 0.0), 1.0) * 215.0)
             }
+        }
+
