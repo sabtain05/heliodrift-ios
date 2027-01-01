@@ -580,3 +580,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         jf17.rootNode.isHidden = true
         spawnExplosionBurst(at: playerPos)
         audio.triggerBoom()
+        heavyHaptic.impactOccurred()
+        syncHUD()
