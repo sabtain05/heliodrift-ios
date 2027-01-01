@@ -32,3 +32,5 @@
         <key>UIColorName</key>
         <string></string>
     </dict>
+    <key>UIStatusBarHidden</key>
+    <true/>
