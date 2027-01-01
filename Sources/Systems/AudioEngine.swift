@@ -52,3 +52,5 @@ final class FlightAudioEngine {
             let ablPointer = UnsafeMutableAudioBufferListPointer(audioBufferList)
             guard let outData = ablPointer[0].mData?.assumingMemoryBound(to: Float.self) else { return noErr }
 
+            self.lock.lock()
+            let master = self.masterFade
