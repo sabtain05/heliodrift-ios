@@ -146,3 +146,5 @@ final class CloudSystem {
         let bitmapInfo = CGBitmapInfo(rawValue: CGImageAlphaInfo.premultipliedLast.rawValue)
         guard let provider = CGDataProvider(data: Data(pixels) as CFData),
               let cgImage = CGImage(
+                width: size,
+                height: size,
