@@ -130,3 +130,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         }
     }
 
+    private func buildEntityPools() {
+        for _ in 0..<FlightConfig.maxMissiles {
