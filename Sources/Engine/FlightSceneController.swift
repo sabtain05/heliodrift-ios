@@ -484,3 +484,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             missileSpawnTimer = (4.4 - 2.1 * difficulty) + Float.random(in: 0...1.1)
         }
 
+        let burnerPos = playerPos + SIMD3<Float>(0, 0, 2.38)
+        let heatMult: Float = boostActive ? 1.48 : 1.0
