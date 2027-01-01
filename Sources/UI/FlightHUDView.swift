@@ -184,3 +184,5 @@ struct FlightRootView: View {
         Button(action: action) {
             Text(title)
                 .font(.system(size: 11, weight: .heavy, design: .monospaced))
+                .foregroundColor(ready ? border : .gray)
+                .frame(width: 92, height: 42)
