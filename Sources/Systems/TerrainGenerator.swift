@@ -208,3 +208,5 @@ final class HimalayanTerrainSystem {
             bytesPerComponent: MemoryLayout<Float>.size,
             dataOffset: 0,
             dataStride: MemoryLayout<SIMD3<Float>>.stride
+        )
+
