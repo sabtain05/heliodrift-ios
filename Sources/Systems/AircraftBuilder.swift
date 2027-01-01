@@ -34,3 +34,5 @@ enum AircraftBuilder {
         noseNode.eulerAngles.x = -.pi * 0.5
         root.addChildNode(noseNode)
         addBox(to: root, size: (0.03, 0.03, 0.55), pos: (0, 0, -4.18), mat: hullLight)
+
+        // Teardrop bubble canopy
