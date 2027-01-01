@@ -10,3 +10,5 @@ final class CloudSystem {
         var drift: SIMD3<Float>
         var radius: Float
         var layer: Int
+    }
+
