@@ -24,3 +24,5 @@ final class FlightAudioEngine {
     private var rngState: UInt32 = 135791
     private var lp1: Float = 0.0
     private var lp2: Float = 0.0
+    private var lp3: Float = 0.0
+    private var fanPhase: Float = 0.0
