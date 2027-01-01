@@ -6,3 +6,5 @@
     <string>en</string>
     <key>CFBundleDisplayName</key>
     <string>HELIODRIFT</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
