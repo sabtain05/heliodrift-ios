@@ -540,3 +540,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                     m.active = false
                     m.node.isHidden = true
                     triggerCrash(.missile)
+                    return
+                }
