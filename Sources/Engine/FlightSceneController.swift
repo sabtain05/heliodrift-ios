@@ -30,3 +30,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
     // Simulation state
     private var state: GameState = .title
+    private var crashReason: CrashReason = .none
+    private var playerPos = SIMD3<Float>(0, 28, 0)
