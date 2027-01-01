@@ -214,3 +214,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         lightHaptic.impactOccurred()
 
         var firstFlareIdx = -1
+        for k in 0..<3 {
+            for (idx, f) in flares.enumerated() where !f.active {
