@@ -90,3 +90,5 @@ struct FlightRootView: View {
                             .font(.system(size: 11, weight: .bold, design: .monospaced))
                             .foregroundColor(telemetry.tiltSteeringEnabled ? .green : .gray)
                             .padding(.horizontal, 10)
+                            .padding(.vertical, 8)
+                            .background(Color.black.opacity(0.62))
