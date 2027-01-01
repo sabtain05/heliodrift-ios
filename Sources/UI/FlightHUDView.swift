@@ -24,3 +24,5 @@ struct SceneKitFlightView: UIViewRepresentable {
 struct FlightRootView: View {
     @StateObject private var telemetry = HUDTelemetry()
     @State private var controller: FlightSceneController?
+
+    var body: some View {
