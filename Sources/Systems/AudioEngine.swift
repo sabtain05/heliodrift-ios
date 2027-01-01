@@ -32,3 +32,5 @@ final class FlightAudioEngine {
     private var gpwsClock: Float = 0.0
     private var started = false
 
+    func startIfNeeded() {
+        guard !started else { return }
