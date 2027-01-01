@@ -180,3 +180,5 @@ final class HimalayanTerrainSystem {
                 let hU = Self.sampleHeight(worldX: x, worldZ: worldZ + 3.5)
                 let n = simd_normalize(SIMD3<Float>(hL - hR, 7.0, hD - hU))
 
+                vertices[idx] = SCNVector3(x, y, localZ)
+                normals[idx] = SCNVector3(n.x, n.y, n.z)
