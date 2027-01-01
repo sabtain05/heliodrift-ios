@@ -116,3 +116,5 @@ struct FlightRootView: View {
                 Text(isMissile ? "HEAT-SEEKER LOCK • FLARE / INTERCEPT" : "TERRAIN • PULL UP")
                     .font(.system(size: 12, weight: .heavy, design: .monospaced))
                     .foregroundColor(isMissile ? Color(red: 1.0, green: 0.80, blue: 0.80) : Color(red: 1.0, green: 0.94, blue: 0.56))
+                    .padding(.horizontal, 16)
+                    .padding(.vertical, 8)
