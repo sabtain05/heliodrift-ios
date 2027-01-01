@@ -102,3 +102,5 @@ final class HUDTelemetry: ObservableObject {
     @Published var speedKmh: Int = 840
     @Published var altitudeMeters: Int = 5100
     @Published var boostActive: Bool = false
+    @Published var phaseName: String = "NOON"
+    @Published var clockText: String = "12:00"
