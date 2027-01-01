@@ -504,3 +504,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                 if m.decoyFlareIndex >= 0 && m.decoyFlareIndex < flares.count && flares[m.decoyFlareIndex].active {
                     let fPos = flares[m.decoyFlareIndex].position
                     let desired = simd_normalize(fPos - m.position)
+                    let speed = simd_length(m.velocity)
+                    let curDir = simd_normalize(m.velocity)
