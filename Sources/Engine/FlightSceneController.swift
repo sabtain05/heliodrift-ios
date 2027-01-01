@@ -676,3 +676,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let curBoost = boostActive
         let tWarn = terrainWarning > 0.30
         let mWarn = missileAlert > 0.25
+        let fReady = flareCooldown <= 0.01
+        let iReady = interceptorCooldown <= 0.01
