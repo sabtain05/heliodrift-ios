@@ -186,3 +186,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         else if state == .paused { state = .playing }
         syncHUD()
     }
+
+    func setTouchSteer(x: Float, y: Float) {
