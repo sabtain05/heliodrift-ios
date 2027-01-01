@@ -166,3 +166,5 @@ final class HimalayanTerrainSystem {
         var indices: [UInt32] = []
         indices.reserveCapacity((gx - 1) * (gz - 1) * 6)
 
+        for iz in 0..<gz {
+            let localZ = -Float(iz) * stepZ
