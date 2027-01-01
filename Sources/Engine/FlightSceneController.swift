@@ -350,3 +350,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             targetSpeedKmh = FlightConfig.speedMinKmh
             boostActive = false
         } else {
+            targetSpeedKmh = baseCruise
+            boostActive = false
