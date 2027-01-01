@@ -266,3 +266,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                 : SIMD3(0, 0, -1)
             cm.velocity = dir * 225.0
             cm.node.isHidden = false
+            return
+        }
