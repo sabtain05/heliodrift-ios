@@ -122,3 +122,5 @@ enum AircraftBuilder {
     }
 
     static func buildSamMissileNode() -> SCNNode {
+        let root = SCNNode()
+        let bodyMat = material(UIColor(red: 0.85, green: 0.87, blue: 0.90, alpha: 1.0), metalness: 0.2, roughness: 0.45)
