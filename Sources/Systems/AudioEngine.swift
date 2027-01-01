@@ -36,3 +36,5 @@ final class FlightAudioEngine {
         guard !started else { return }
         started = true
 
+        do {
+            let session = AVAudioSession.sharedInstance()
