@@ -100,3 +100,5 @@ enum AircraftBuilder {
 
         // Compact dusk/night aviation navigation lights
         let portNav = makeLightSphere(radius: 0.075, color: UIColor(red: 1.0, green: 0.20, blue: 0.20, alpha: 1.0))
+        portNav.position = SCNVector3(-2.62, -0.02, 0.82)
+        root.addChildNode(portNav)
