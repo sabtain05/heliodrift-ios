@@ -8,3 +8,5 @@ final class HimalayanTerrainSystem {
         let node: SCNNode
         var baseWorldZ: Float
     }
+
+    let rootNode = SCNNode()
