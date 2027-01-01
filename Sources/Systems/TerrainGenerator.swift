@@ -112,3 +112,5 @@ final class HimalayanTerrainSystem {
         for _ in 0..<4 {
             let n = valueNoise2D(x * freq, z * freq)
             var ridge = 1.0 - abs(n * 2.0 - 1.0)
+            ridge = ridge * ridge * weight
+            weight = min(max(ridge * 1.85, 0.2), 1.0)
