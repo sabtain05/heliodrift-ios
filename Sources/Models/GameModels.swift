@@ -46,3 +46,5 @@ struct TimeOfDayState {
     var cloudLitColor: SIMD3<Float> = SIMD3(1.0, 1.0, 1.0)
     var fogStart: Float = 140.0
     var fogEnd: Float = 720.0
+    var sunIntensity: Float = 1.15
+    var starAlpha: Float = 0.0
