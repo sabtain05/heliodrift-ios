@@ -560,3 +560,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             m.tracking = true
             m.decoyed = false
             m.decoyFlareIndex = -1
+            m.age = 0
+            m.turnRate = 3.2 + difficulty * 1.15
