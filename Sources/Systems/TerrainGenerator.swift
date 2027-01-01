@@ -78,3 +78,5 @@ final class HimalayanTerrainSystem {
         sin(worldZ * 0.0052) * 34.0 + cos(worldZ * 0.0021) * 18.0
     }
 
+    private static func hash2D(_ ix: Int32, _ iz: Int32) -> Float {
+        var n = ix &* 374761393 &+ iz &* 668265263
