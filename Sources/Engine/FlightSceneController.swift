@@ -282,3 +282,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         stepSimulation(dt: dt)
     }
 
+    private func stepSimulation(dt: Float) {
+        elapsed += dt
