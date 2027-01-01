@@ -630,3 +630,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
         starRootNode.position = cameraNode.position
         starRootNode.isHidden = tod.starAlpha < 0.03
+        starRootNode.opacity = CGFloat(tod.starAlpha)
+    }
