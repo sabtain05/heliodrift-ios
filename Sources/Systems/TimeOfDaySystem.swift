@@ -18,3 +18,5 @@ struct SkyKeyframe {
     let navLight: Float
 }
 
+final class TimeOfDaySystem {
+    private static let keyframes: [SkyKeyframe] = [
