@@ -16,3 +16,5 @@ targets:
       path: Resources/Info.plist
     settings:
       base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sabtain05.heliodrift.ios
+        SWIFT_VERSION: "5.9"
