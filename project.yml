@@ -12,3 +12,5 @@ targets:
     deploymentTarget: "16.0"
     sources:
       - path: Sources
+    info:
+      path: Resources/Info.plist
