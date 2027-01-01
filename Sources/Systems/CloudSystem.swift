@@ -56,3 +56,5 @@ final class CloudSystem {
 
             clusters[i].node.position = SCNVector3(
                 clusters[i].position.x,
+                clusters[i].position.y,
+                clusters[i].position.z
