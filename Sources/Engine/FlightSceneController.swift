@@ -14,3 +14,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     private let cloudSystem = CloudSystem()
     private let jf17: JF17Rig
 
+    private let cameraNode = SCNNode()
+    private let sunLightNode = SCNNode()
