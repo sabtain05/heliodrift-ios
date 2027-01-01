@@ -404,3 +404,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             boostActive: boostActive,
             bankAngle: bankAngle,
             cloudImmersion: cloudImmersion,
+            missileAlert: missileAlert,
+            terrainWarning: terrainWarning,
