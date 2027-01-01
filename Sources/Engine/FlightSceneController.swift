@@ -38,3 +38,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     private var displaySpeedKmh: Float = FlightConfig.speedCruiseKmh
     private var bankAngle: Float = 0.0
     private var pitchAngle: Float = 0.0
+    private var yawAngle: Float = 0.0
+    private var camPos = SIMD3<Float>(0, 32, 14.5)
