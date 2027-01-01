@@ -586,3 +586,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
     private func spawnExplosionBurst(at pos: SIMD3<Float>) {
         let burst = SCNParticleSystem()
+        burst.birthRate = 280
+        burst.emissionDuration = 0.14
