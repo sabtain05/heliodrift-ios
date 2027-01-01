@@ -658,3 +658,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             shake = SIMD3(Float.random(in: -mag...mag), Float.random(in: -mag...mag), 0)
         }
         let cp = camPos + shake
+        cameraNode.position = SCNVector3(cp.x, cp.y, cp.z)
+        cameraNode.look(at: SCNVector3(camTarget.x, camTarget.y, camTarget.z), up: SCNVector3(sin(camRoll), cos(camRoll), 0), localFront: SCNVector3(0, 0, -1))
