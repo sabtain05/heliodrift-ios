@@ -158,3 +158,5 @@ final class FlightAudioEngine {
         terrainWarning: Float,
         dt: Float
     ) {
+        let targetFade: Float = state == .playing ? 1.0 : (state == .paused ? 0.14 : 0.0)
+        let spd = min(max((speedKmh - FlightConfig.speedMinKmh) / (FlightConfig.speedMaxKmh - FlightConfig.speedMinKmh), 0.0), 1.0)
