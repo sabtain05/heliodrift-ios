@@ -32,3 +32,5 @@ final class HimalayanTerrainSystem {
     }
 
     func update(worldOffsetZ: Float) {
+        guard !chunks.isEmpty else { return }
+        var minBaseZ = chunks[0].baseWorldZ
