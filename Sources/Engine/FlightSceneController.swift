@@ -312,3 +312,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             playerPos.x = sin(elapsed * 0.36) * 14.0
             playerPos.y = 30.0 + sin(elapsed * 0.65) * 3.0
             camPos = SIMD3(playerPos.x * 0.78 - bankAngle * 3.0, playerPos.y + 3.8, 13.8)
+            camTarget = SIMD3(playerPos.x, playerPos.y + 0.6, -52.0)
+            camRoll += (bankAngle * 0.22 - camRoll) * min(max(dt * 4.0, 0.0), 1.0)
