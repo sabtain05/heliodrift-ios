@@ -24,3 +24,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     private var flares: [CounterFlareEntity] = []
     private var interceptors: [CounterMissileEntity] = []
 
+    private let motionManager = CMMotionManager()
+    private let lightHaptic = UIImpactFeedbackGenerator(style: .medium)
