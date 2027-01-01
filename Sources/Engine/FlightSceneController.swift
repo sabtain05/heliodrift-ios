@@ -508,3 +508,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                     let curDir = simd_normalize(m.velocity)
                     let nextDir = simd_normalize(simd_mix(curDir, desired, SIMD3(repeating: min(max(dt * 6.0, 0.0), 1.0))))
                     m.velocity = nextDir * speed
+                    m.position += m.velocity * dt
+                    if simd_distance(m.position, fPos) < 4.5 {
