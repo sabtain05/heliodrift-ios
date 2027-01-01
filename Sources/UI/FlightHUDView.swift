@@ -14,3 +14,5 @@ struct SceneKitFlightView: UIViewRepresentable {
         view.antialiasingMode = .multisampling4X
         view.autoenablesDefaultLighting = false
         view.allowsCameraControl = false
+        view.backgroundColor = .black
+        return view
