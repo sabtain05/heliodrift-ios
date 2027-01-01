@@ -110,3 +110,5 @@ final class CloudSystem {
             x = Float.random(in: -150...150)
             y = Float.random(in: 18...56)
             baseRadius = Float.random(in: 16...26)
+        } else {
+            y = Float.random(in: 68...112)
