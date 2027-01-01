@@ -86,3 +86,5 @@ struct FlightRootView: View {
 
                 HStack(spacing: 8) {
                     Button(action: { ctrl.toggleTiltSteering() }) {
+                        Text(telemetry.tiltSteeringEnabled ? "TILT ON" : "TILT OFF")
+                            .font(.system(size: 11, weight: .bold, design: .monospaced))
