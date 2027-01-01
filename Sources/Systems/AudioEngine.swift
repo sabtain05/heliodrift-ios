@@ -70,3 +70,5 @@ final class FlightAudioEngine {
             let fanFreq = 135.0 + spd * 115.0
             let turbineFreq = 1150.0 + spd * 1280.0
             let subFreq = 56.0 + spd * 24.0
+
+            for i in 0..<Int(frameCount) {
