@@ -462,3 +462,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                     m.active = false
                     m.node.isHidden = true
                     cm.active = false
+                    cm.node.isHidden = true
+                    shakeTimer = max(shakeTimer, 0.24)
