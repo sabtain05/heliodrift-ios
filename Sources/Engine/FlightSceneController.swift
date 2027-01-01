@@ -40,3 +40,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     private var pitchAngle: Float = 0.0
     private var yawAngle: Float = 0.0
     private var camPos = SIMD3<Float>(0, 32, 14.5)
+    private var camTarget = SIMD3<Float>(0, 28, -45)
+    private var camRoll: Float = 0.0
