@@ -166,3 +166,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         distance = 0
         difficulty = 0
         shakeTimer = 0
+        cloudImmersion = 0
+        terrainWarning = 0
