@@ -132,3 +132,5 @@ struct FlightRootView: View {
                         ctrl.fireAntiMissile()
                     }
                     combatTapButton(title: "FLARE", border: .green, ready: telemetry.flaresReady) {
+                        ctrl.deployFlares()
+                    }
