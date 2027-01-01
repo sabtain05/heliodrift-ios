@@ -220,3 +220,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                 f.active = true
                 f.position = SIMD3(playerPos.x, playerPos.y - 0.5, playerPos.z + 1.8)
                 f.velocity = SIMD3(spreadX, Float.random(in: -7.5 ... -3.5), Float.random(in: 4.0...9.5))
+                f.maxLife = Float.random(in: 2.1...2.7)
+                f.life = f.maxLife
