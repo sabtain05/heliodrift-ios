@@ -28,3 +28,5 @@ A native iOS 3D open-world **JF-17 Thunder** flight experience across the Himala
 | Fire Anti-Missile Interceptor | Tap `INTERCEPT` Button |
 | Pause / Resume | Tap `PAUSE` Button |
 
+## Requirements
+
