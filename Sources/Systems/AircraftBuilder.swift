@@ -114,3 +114,5 @@ enum AircraftBuilder {
         return JF17Rig(
             rootNode: root,
             flameOuterNode: flameOuter,
+            flameCoreNode: flameCore,
+            portNavNode: portNav,
