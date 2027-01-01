@@ -690,3 +690,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             t.boostActive = curBoost
             t.phaseName = phase
             t.clockText = clock
+            t.terrainWarning = tWarn
+            t.missileLockWarning = mWarn
