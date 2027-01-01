@@ -168,3 +168,5 @@ final class HimalayanTerrainSystem {
 
         for iz in 0..<gz {
             let localZ = -Float(iz) * stepZ
+            let worldZ = baseWorldZ + localZ
+            for ix in 0..<gx {
