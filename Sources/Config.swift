@@ -18,3 +18,5 @@ enum FlightConfig {
     static let puffsPerCluster: Int = 5
     static let maxStars: Int = 160
 
+    static let terrainChunks: Int = 8
+    static let terrainGridX: Int = 46
