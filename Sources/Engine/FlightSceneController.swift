@@ -356,3 +356,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
         let accelRate: Float = targetSpeedKmh > speedKmh ? 2.4 : 1.9
         speedKmh += (targetSpeedKmh - speedKmh) * min(max(dt * accelRate, 0.0), 1.0)
+        displaySpeedKmh += (speedKmh - displaySpeedKmh) * min(max(dt * 8.0, 0.0), 1.0)
+        distance += moveZ
