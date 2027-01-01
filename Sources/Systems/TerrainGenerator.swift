@@ -48,3 +48,5 @@ final class HimalayanTerrainSystem {
             }
             chunks[i].node.position.z = renderZ
         }
+    }
+
