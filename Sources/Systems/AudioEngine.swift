@@ -8,3 +8,5 @@ final class FlightAudioEngine {
 
     // Shared synthesis parameters
     private var masterFade: Float = 0.0
+    private var speedNorm: Float = 0.35
+    private var boostFade: Float = 0.0
