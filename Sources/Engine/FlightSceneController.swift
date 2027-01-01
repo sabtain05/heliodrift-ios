@@ -106,3 +106,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
     private func buildStarfield() {
         let starGeom = SCNSphere(radius: 1.1)
+        let starMat = SCNMaterial()
+        starMat.lightingModel = .constant
