@@ -152,3 +152,5 @@ final class CloudSystem {
                 bitsPerPixel: 32,
                 bytesPerRow: size * 4,
                 space: colorSpace,
+                bitmapInfo: bitmapInfo,
+                provider: provider,
