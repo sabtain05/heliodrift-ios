@@ -164,3 +164,5 @@ final class FlightAudioEngine {
 
         lock.lock()
         masterFade += (targetFade - masterFade) * min(max(dt * 3.2, 0.0), 1.0)
+        boostFade += ((boostActive ? 1.0 : 0.0) - boostFade) * min(max(dt * 4.5, 0.0), 1.0)
+        speedNorm = spd
