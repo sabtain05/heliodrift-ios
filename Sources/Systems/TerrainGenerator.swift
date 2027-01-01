@@ -184,3 +184,5 @@ final class HimalayanTerrainSystem {
                 normals[idx] = SCNVector3(n.x, n.y, n.z)
                 colors[idx] = vertexColor(worldX: x, worldZ: worldZ, y: y, ny: n.y)
             }
+        }
+
