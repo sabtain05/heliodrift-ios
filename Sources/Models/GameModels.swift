@@ -16,3 +16,5 @@ enum CrashReason: Int {
 }
 
 enum TimePhase: Int {
+    case morning = 0
+    case noon = 1
