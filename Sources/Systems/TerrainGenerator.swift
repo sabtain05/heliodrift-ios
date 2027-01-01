@@ -134,3 +134,5 @@ final class HimalayanTerrainSystem {
         let distValley = abs(worldX - vx)
 
         if y < -27.2 && distValley < 22.0 {
+            return SIMD3(0.14, 0.39, 0.51)
+        }
