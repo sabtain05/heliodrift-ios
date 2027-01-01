@@ -8,3 +8,5 @@ enum GameState: Int {
     case paused = 2
     case crashed = 3
 }
+
+enum CrashReason: Int {
