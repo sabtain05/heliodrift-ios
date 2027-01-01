@@ -154,3 +154,5 @@ final class CloudSystem {
                 space: colorSpace,
                 bitmapInfo: bitmapInfo,
                 provider: provider,
+                decode: nil,
+                shouldInterpolate: true,
