@@ -162,3 +162,5 @@ final class TimeOfDaySystem {
         while h < 0 { h += 24 }
         while h >= 24 { h -= 24 }
 
+        var idx = 0
+        for i in 0..<(Self.keyframes.count - 1) {
