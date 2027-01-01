@@ -86,3 +86,5 @@ final class CounterMissileEntity {
     var position: SIMD3<Float> = .zero
     var velocity: SIMD3<Float> = .zero
     var age: Float = 0.0
+    var targetMissileIndex: Int = -1
+    var active: Bool = false
