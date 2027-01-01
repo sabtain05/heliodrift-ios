@@ -74,3 +74,5 @@ enum AircraftBuilder {
 
         // RD-93 exhaust nozzle
         let nozzle = SCNCone(topRadius: 0.24, bottomRadius: 0.34, height: 0.42)
+        nozzle.materials = [darkGrey]
+        let nozzleNode = SCNNode(geometry: nozzle)
