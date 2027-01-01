@@ -124,3 +124,5 @@ struct FlightRootView: View {
                     .padding(.top, 6)
             }
 
+            Spacer()
+
