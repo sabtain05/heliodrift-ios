@@ -406,3 +406,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             cloudImmersion: cloudImmersion,
             missileAlert: missileAlert,
             terrainWarning: terrainWarning,
+            dt: dt
+        )
