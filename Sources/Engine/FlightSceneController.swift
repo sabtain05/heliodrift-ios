@@ -456,3 +456,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             orientNode(cm.node, along: cm.velocity)
 
             for m in missiles where m.active {
+                if simd_distance(cm.position, m.position) < 5.8 {
+                    let mid = (cm.position + m.position) * 0.5
