@@ -364,3 +364,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         playerVel.x += (steerX * latSpeed - playerVel.x) * min(max(dt * 6.8, 0.0), 1.0)
         playerVel.y += (steerY * vertSpeed - playerVel.y) * min(max(dt * 6.8, 0.0), 1.0)
 
+        playerPos.x = min(max(playerPos.x + playerVel.x * dt, -FlightConfig.worldMaxX), FlightConfig.worldMaxX)
+        playerPos.y = min(max(playerPos.y + playerVel.y * dt, FlightConfig.worldMinY), FlightConfig.worldMaxY)
