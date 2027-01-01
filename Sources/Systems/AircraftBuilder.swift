@@ -182,3 +182,5 @@ enum AircraftBuilder {
 
     private static func material(_ color: UIColor, metalness: CGFloat, roughness: CGFloat) -> SCNMaterial {
         let m = SCNMaterial()
+        m.lightingModel = .physicallyBased
+        m.diffuse.contents = color
