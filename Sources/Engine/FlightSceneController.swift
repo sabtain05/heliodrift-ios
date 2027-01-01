@@ -302,3 +302,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
         worldOffsetZ += moveZ
         terrainSystem.update(worldOffsetZ: worldOffsetZ)
+        let targetImmersion = cloudSystem.update(moveZ: moveZ, dt: dt, playerPos: playerPos, tod: todSystem.state)
+        cloudImmersion += (targetImmersion - cloudImmersion) * min(max(dt * 4.5, 0.0), 1.0)
