@@ -16,3 +16,5 @@ enum FlightConfig {
     static let maxInterceptors: Int = 8
     static let maxCloudClusters: Int = 28
     static let puffsPerCluster: Int = 5
+    static let maxStars: Int = 160
+
