@@ -370,3 +370,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         bankAngle += (-steerX * 0.68 - bankAngle) * min(max(dt * 6.2, 0.0), 1.0)
         pitchAngle += (steerY * 0.35 - pitchAngle) * min(max(dt * 6.2, 0.0), 1.0)
         yawAngle += (-steerX * 0.16 - yawAngle) * min(max(dt * 5.0, 0.0), 1.0)
+
+        let desiredCam = SIMD3<Float>(playerPos.x - bankAngle * 3.8, playerPos.y + 3.8 - pitchAngle * 2.6, 13.2 + (boostActive ? 1.8 : 0.0))
