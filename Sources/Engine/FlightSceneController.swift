@@ -212,3 +212,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         flareCooldown = FlightConfig.flareCooldown
         audio.triggerFlare()
         lightHaptic.impactOccurred()
+
+        var firstFlareIdx = -1
