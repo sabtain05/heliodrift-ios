@@ -4,3 +4,5 @@ import UIKit
 
 struct JF17Rig {
     let rootNode: SCNNode
+    let flameOuterNode: SCNNode
+    let flameCoreNode: SCNNode
