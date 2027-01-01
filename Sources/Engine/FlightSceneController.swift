@@ -446,3 +446,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             if cm.targetMissileIndex >= 0 && missiles[cm.targetMissileIndex].active {
                 let tgt = missiles[cm.targetMissileIndex]
                 let desired = simd_normalize(tgt.position - cm.position)
+                let curDir = simd_normalize(cm.velocity)
+                let nextDir = simd_normalize(simd_mix(curDir, desired, SIMD3(repeating: min(max(dt * 10.5, 0.0), 1.0))))
