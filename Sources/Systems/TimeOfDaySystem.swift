@@ -214,3 +214,5 @@ final class TimeOfDaySystem {
                     end: CGPoint(x: 0, y: size.height),
                     options: []
                 )
+            }
+        }
