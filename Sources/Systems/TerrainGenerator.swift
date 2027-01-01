@@ -188,3 +188,5 @@ final class HimalayanTerrainSystem {
 
         for iz in 0..<(gz - 1) {
             for ix in 0..<(gx - 1) {
+                let a = UInt32(iz * gx + ix)
+                let b = UInt32(iz * gx + ix + 1)
