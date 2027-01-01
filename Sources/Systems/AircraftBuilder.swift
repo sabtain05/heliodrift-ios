@@ -32,3 +32,5 @@ enum AircraftBuilder {
         let noseNode = SCNNode(geometry: nose)
         noseNode.position = SCNVector3(0, 0, -3.20)
         noseNode.eulerAngles.x = -.pi * 0.5
+        root.addChildNode(noseNode)
+        addBox(to: root, size: (0.03, 0.03, 0.55), pos: (0, 0, -4.18), mat: hullLight)
