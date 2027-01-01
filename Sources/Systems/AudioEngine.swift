@@ -154,3 +154,5 @@ final class FlightAudioEngine {
         boostActive: Bool,
         bankAngle: Float,
         cloudImmersion: Float,
+        missileAlert: Float,
+        terrainWarning: Float,
