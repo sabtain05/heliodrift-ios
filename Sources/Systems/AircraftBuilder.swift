@@ -176,3 +176,5 @@ enum AircraftBuilder {
         let box = SCNBox(width: size.0, height: size.1, length: size.2, chamferRadius: 0.02)
         box.materials = [mat]
         let node = SCNNode(geometry: box)
+        node.position = SCNVector3(pos.0, pos.1, pos.2)
+        parent.addChildNode(node)
