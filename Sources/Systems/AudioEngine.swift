@@ -116,3 +116,5 @@ final class FlightAudioEngine {
                     self.gpwsClock = 0.0
                 }
 
+                var sfx: Float = 0.0
+                if flare > 0.001 {
