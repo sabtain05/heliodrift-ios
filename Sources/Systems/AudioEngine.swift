@@ -54,3 +54,5 @@ final class FlightAudioEngine {
 
             self.lock.lock()
             let master = self.masterFade
+            let spd = self.speedNorm
+            let ab = self.boostFade
