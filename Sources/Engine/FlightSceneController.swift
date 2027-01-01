@@ -388,3 +388,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
         if clearanceNow <= 1.35 {
             triggerCrash(.terrain)
+            return
+        }
