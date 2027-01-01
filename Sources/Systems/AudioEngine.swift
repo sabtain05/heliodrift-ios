@@ -14,3 +14,5 @@ final class FlightAudioEngine {
     private var cloudImmersion: Float = 0.0
     private var rwrAlert: Float = 0.0
     private var gpwsAlert: Float = 0.0
+
+    // One-shot envelope triggers
