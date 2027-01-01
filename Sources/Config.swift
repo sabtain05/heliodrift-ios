@@ -24,3 +24,5 @@ enum FlightConfig {
     static let terrainWidth: Float = 720.0
     static let terrainChunkLength: Float = 94.0
 
+    static let flareCooldown: Float = 2.6
+    static let interceptorCooldown: Float = 2.2
