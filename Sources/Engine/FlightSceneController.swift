@@ -362,3 +362,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let latSpeed = 42.0 + difficulty * 10.0
         let vertSpeed = 29.0 + difficulty * 6.0
         playerVel.x += (steerX * latSpeed - playerVel.x) * min(max(dt * 6.8, 0.0), 1.0)
+        playerVel.y += (steerY * vertSpeed - playerVel.y) * min(max(dt * 6.8, 0.0), 1.0)
+
