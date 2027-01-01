@@ -218,3 +218,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             for (idx, f) in flares.enumerated() where !f.active {
                 let spreadX: Float = k == 0 ? -16.0 : (k == 1 ? 16.0 : Float.random(in: -6...6))
                 f.active = true
+                f.position = SIMD3(playerPos.x, playerPos.y - 0.5, playerPos.z + 1.8)
+                f.velocity = SIMD3(spreadX, Float.random(in: -7.5 ... -3.5), Float.random(in: 4.0...9.5))
