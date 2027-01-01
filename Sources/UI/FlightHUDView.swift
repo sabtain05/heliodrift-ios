@@ -96,3 +96,5 @@ struct FlightRootView: View {
                             .cornerRadius(6)
                     }
 
+                    Button(action: { ctrl.togglePause() }) {
+                        Text("PAUSE")
