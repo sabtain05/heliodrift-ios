@@ -20,3 +20,5 @@ enum AircraftBuilder {
         let darkGrey = material(UIColor(red: 0.20, green: 0.24, blue: 0.29, alpha: 1.0), metalness: 0.45, roughness: 0.50)
         let canopyMat = material(UIColor(red: 0.08, green: 0.16, blue: 0.28, alpha: 0.92), metalness: 0.75, roughness: 0.15)
         let pafGreen = material(UIColor(red: 0.09, green: 0.38, blue: 0.22, alpha: 1.0), metalness: 0.15, roughness: 0.55)
+        let podWhite = material(UIColor(red: 0.84, green: 0.88, blue: 0.93, alpha: 1.0), metalness: 0.25, roughness: 0.40)
+
