@@ -52,3 +52,5 @@ enum AircraftBuilder {
         addBox(to: root, size: (5.15, 0.065, 1.02), pos: (0, -0.04, 0.88), mat: hullLight)
 
         // Centerline drop tank & twin ventral stability strakes
+        let tank = SCNSphere(radius: 1.0)
+        tank.materials = [hullMid]
