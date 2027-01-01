@@ -76,3 +76,5 @@ final class CounterFlareEntity {
     var active: Bool = false
     let node: SCNNode
 
+    init(node: SCNNode) {
+        self.node = node
