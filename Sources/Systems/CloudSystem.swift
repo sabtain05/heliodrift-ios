@@ -94,3 +94,5 @@ final class CloudSystem {
             holder.addChildNode(puffNode)
         }
 
+        holder.position = SCNVector3(cluster.position.x, cluster.position.y, cluster.position.z)
+        return cluster
