@@ -180,3 +180,5 @@ final class FlightAudioEngine {
     }
 
     func triggerInterceptorLaunch() {
+        lock.lock()
+        launchEnv = 1.0
