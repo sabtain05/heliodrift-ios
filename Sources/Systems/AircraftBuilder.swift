@@ -66,3 +66,5 @@ enum AircraftBuilder {
         addBox(to: root, size: (0.10, 0.10, 1.65), pos: (2.60, -0.03, 0.78), mat: darkGrey)
         addBox(to: root, size: (0.14, 0.14, 1.65), pos: (-1.45, -0.22, 0.45), mat: podWhite)
         addBox(to: root, size: (0.14, 0.14, 1.65), pos: (1.45, -0.22, 0.45), mat: podWhite)
+
+        // Horizontal stabilators & vertical tail fin with PAF crest stripe
