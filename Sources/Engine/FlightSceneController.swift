@@ -108,3 +108,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let starGeom = SCNSphere(radius: 1.1)
         let starMat = SCNMaterial()
         starMat.lightingModel = .constant
+        starMat.diffuse.contents = UIColor(red: 0.91, green: 0.95, blue: 1.0, alpha: 1.0)
+        starMat.emission.contents = UIColor(red: 0.91, green: 0.95, blue: 1.0, alpha: 1.0)
