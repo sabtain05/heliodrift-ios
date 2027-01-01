@@ -12,3 +12,5 @@ final class FlightAudioEngine {
     private var boostFade: Float = 0.0
     private var bankLoad: Float = 0.0
     private var cloudImmersion: Float = 0.0
+    private var rwrAlert: Float = 0.0
+    private var gpwsAlert: Float = 0.0
