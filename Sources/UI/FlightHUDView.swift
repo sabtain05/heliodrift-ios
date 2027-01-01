@@ -30,3 +30,5 @@ struct FlightRootView: View {
             if let ctrl = controller {
                 SceneKitFlightView(controller: ctrl)
                     .ignoresSafeArea()
+                    .gesture(
+                        DragGesture(minimumDistance: 0)
