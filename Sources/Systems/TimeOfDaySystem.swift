@@ -112,3 +112,5 @@ final class TimeOfDaySystem {
 
     private(set) var state = TimeOfDayState()
 
+    init() {
+        update(dt: 1.0, immediate: true)
