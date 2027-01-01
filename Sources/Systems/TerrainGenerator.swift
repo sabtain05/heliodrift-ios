@@ -44,3 +44,5 @@ final class HimalayanTerrainSystem {
                 minBaseZ -= FlightConfig.terrainChunkLength
                 chunks[i].baseWorldZ = minBaseZ
                 chunks[i].node.geometry = buildChunkGeometry(baseWorldZ: minBaseZ)
+                renderZ = minBaseZ + worldOffsetZ
+            }
