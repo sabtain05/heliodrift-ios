@@ -68,3 +68,5 @@ final class TimeOfDaySystem {
             hour: 12.5,
             skyZenith: SIMD3(0.085, 0.360, 0.760),
             skyMid: SIMD3(0.280, 0.620, 0.920),
+            skyHorizon: SIMD3(0.740, 0.870, 0.970),
+            sunColor: SIMD3(1.00, 0.98, 0.93),
