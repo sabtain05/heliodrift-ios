@@ -500,3 +500,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                 let nextDir = simd_normalize(simd_mix(curDir, desired, SIMD3(repeating: min(max(dt * m.turnRate * heatMult, 0.0), 1.0))))
                 m.velocity = nextDir * speed
                 m.position += m.velocity * dt
+            } else if m.decoyed {
+                if m.decoyFlareIndex >= 0 && m.decoyFlareIndex < flares.count && flares[m.decoyFlareIndex].active {
