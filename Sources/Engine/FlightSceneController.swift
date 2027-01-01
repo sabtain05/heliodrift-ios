@@ -70,3 +70,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         self.jf17 = AircraftBuilder.buildJF17()
         super.init()
         setupScene()
+    }
+
