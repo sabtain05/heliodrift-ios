@@ -58,3 +58,5 @@ struct FlightRootView: View {
         }
         .onAppear {
             if controller == nil {
+                controller = FlightSceneController(telemetry: telemetry)
+            }
