@@ -128,3 +128,5 @@ final class CloudSystem {
                 let nx = (Float(x) / Float(size - 1)) * 2.0 - 1.0
                 let dist = sqrt(nx * nx + ny * ny)
                 let radial = min(max(1.0 - dist, 0.0), 1.0)
+                let wave = 0.5 + 0.25 * sin(nx * 4.5 + ny * 3.1) + 0.25 * cos(nx * 7.2 - ny * 5.8)
+                let billow = min(max(radial * 1.15 + (wave - 0.5) * 0.35, 0.0), 1.0)
