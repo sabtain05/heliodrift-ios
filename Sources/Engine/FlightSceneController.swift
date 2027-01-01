@@ -542,3 +542,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                     triggerCrash(.missile)
                     return
                 }
+            }
+        }
