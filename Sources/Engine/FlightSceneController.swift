@@ -660,3 +660,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let cp = camPos + shake
         cameraNode.position = SCNVector3(cp.x, cp.y, cp.z)
         cameraNode.look(at: SCNVector3(camTarget.x, camTarget.y, camTarget.z), up: SCNVector3(sin(camRoll), cos(camRoll), 0), localFront: SCNVector3(0, 0, -1))
+
+        let speedNorm = min(max((speedKmh - FlightConfig.speedMinKmh) / (FlightConfig.speedMaxKmh - FlightConfig.speedMinKmh), 0.0), 1.0)
