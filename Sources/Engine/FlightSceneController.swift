@@ -338,3 +338,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         }
 
         flareCooldown = max(0, flareCooldown - dt)
+        interceptorCooldown = max(0, interceptorCooldown - dt)
+
