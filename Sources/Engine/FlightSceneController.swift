@@ -18,3 +18,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     private let sunLightNode = SCNNode()
     private let ambientLightNode = SCNNode()
     private let starRootNode = SCNNode()
+    private var starNodes: [SCNNode] = []
+
