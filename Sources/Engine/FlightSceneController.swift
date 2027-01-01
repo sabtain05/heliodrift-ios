@@ -270,3 +270,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         }
     }
 
+    // MARK: - SceneKit Frame Loop
+
