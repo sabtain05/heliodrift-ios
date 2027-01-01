@@ -134,3 +134,5 @@ final class CloudSystem {
                 let shade = min(max(0.66 - ny * 0.24 + wave * 0.14, 0.0), 1.0)
 
                 let idx = (y * size + x) * 4
+                let s = UInt8(shade * 255.0)
+                pixels[idx + 0] = s
