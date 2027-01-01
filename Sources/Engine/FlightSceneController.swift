@@ -274,3 +274,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
     func renderer(_ renderer: SCNSceneRenderer, updateAtTime time: TimeInterval) {
         if lastUpdateTime == 0 {
+            lastUpdateTime = time
+            return
