@@ -138,3 +138,5 @@ struct FlightRootView: View {
                     throttleHoldButton(title: "BRAKE", border: .cyan, onPress: { ctrl.setThrottle(-1) }, onRelease: { ctrl.setThrottle(0) })
                 }
 
+                Spacer()
+
