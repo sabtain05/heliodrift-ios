@@ -170,3 +170,5 @@ final class HimalayanTerrainSystem {
             let localZ = -Float(iz) * stepZ
             let worldZ = baseWorldZ + localZ
             for ix in 0..<gx {
+                let idx = iz * gx + ix
+                let x = gridColumnX(ix)
