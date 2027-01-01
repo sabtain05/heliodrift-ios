@@ -48,3 +48,5 @@ cd heliodrift-ios
 ```bash
 xcodegen generate
 ```
+
+3. Open `Heliodrift.xcodeproj` in Xcode, select an iPhone or iPad target (or iOS Simulator), and press **Run (`Cmd + R`)**.
