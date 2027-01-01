@@ -170,3 +170,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         terrainWarning = 0
         missileAlert = 0
         flareCooldown = 0
+        interceptorCooldown = 0
+        missileSpawnTimer = 2.6
