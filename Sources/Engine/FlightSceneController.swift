@@ -374,3 +374,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let desiredCam = SIMD3<Float>(playerPos.x - bankAngle * 3.8, playerPos.y + 3.8 - pitchAngle * 2.6, 13.2 + (boostActive ? 1.8 : 0.0))
         let desiredTgt = SIMD3<Float>(playerPos.x + steerX * 5.5, playerPos.y + 0.9 + steerY * 3.4, -52.0)
         camPos = simd_mix(camPos, desiredCam, SIMD3(repeating: min(max(dt * 6.8, 0.0), 1.0)))
+        camTarget = simd_mix(camTarget, desiredTgt, SIMD3(repeating: min(max(dt * 7.8, 0.0), 1.0)))
+        camRoll += (bankAngle * 0.24 - camRoll) * min(max(dt * 5.5, 0.0), 1.0)
