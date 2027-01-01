@@ -106,3 +106,5 @@ final class CloudSystem {
         if c.layer == 0 {
             y = Float.random(in: -10...12)
             baseRadius = Float.random(in: 22...34)
+        } else if c.layer == 1 {
+            x = Float.random(in: -150...150)
