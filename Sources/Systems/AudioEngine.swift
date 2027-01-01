@@ -16,3 +16,5 @@ final class FlightAudioEngine {
     private var gpwsAlert: Float = 0.0
 
     // One-shot envelope triggers
+    private var flareEnv: Float = 0.0
+    private var launchEnv: Float = 0.0
