@@ -12,3 +12,5 @@ struct SceneKitFlightView: UIViewRepresentable {
         view.loops = true
         view.preferredFramesPerSecond = 60
         view.antialiasingMode = .multisampling4X
+        view.autoenablesDefaultLighting = false
+        view.allowsCameraControl = false
