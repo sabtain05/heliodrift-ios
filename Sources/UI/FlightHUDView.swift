@@ -266,3 +266,5 @@ struct FlightRootView: View {
         case .crashed:
             if telemetry.crashReason == .missile {
                 return "A heat-seeking SAM locked onto your engine burner. Deploy FLARE decoys or fire INTERCEPT anti-missiles to survive."
+            }
+            return "Controlled flight into Himalayan terrain. Pull up on GPWS warnings and follow the canyon valley."
