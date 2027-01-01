@@ -54,3 +54,5 @@ struct TimeOfDayState {
 final class SamMissileEntity {
     var position: SIMD3<Float> = .zero
     var velocity: SIMD3<Float> = .zero
+    var age: Float = 0.0
+    var turnRate: Float = 3.2
