@@ -538,3 +538,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                 if alert > maxAlert { maxAlert = alert }
                 if dist < 3.45 || simd_distance(playerPos, m.position) < 3.25 {
                     m.active = false
+                    m.node.isHidden = true
+                    triggerCrash(.missile)
