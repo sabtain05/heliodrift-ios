@@ -184,3 +184,5 @@ final class FlightAudioEngine {
         launchEnv = 1.0
         lock.unlock()
     }
+
+    func triggerBoom() {
