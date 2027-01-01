@@ -492,3 +492,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             m.age += dt
             if m.tracking {
                 // Relentless IR heat-seeker locked onto the JF-17's burner heat
+                let desired = simd_normalize(burnerPos - m.position)
+                var speed = simd_length(m.velocity)
