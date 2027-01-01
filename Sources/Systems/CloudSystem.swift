@@ -88,3 +88,5 @@ final class CloudSystem {
                 Float.random(in: -0.22...0.38) * baseRadius * 0.5,
                 sin(angle) * spread * 0.85
             )
+            let billboard = SCNBillboardConstraint()
+            billboard.freeAxes = .all
