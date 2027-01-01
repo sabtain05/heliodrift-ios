@@ -142,3 +142,5 @@ final class TimeOfDaySystem {
         if h >= 16.0 && h < 19.0 { return .evening }
         return .night
     }
+
+    private func celestialDirection(_ h: Float) -> SIMD3<Float> {
