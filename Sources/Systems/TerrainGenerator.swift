@@ -62,3 +62,5 @@ final class HimalayanTerrainSystem {
 
         var corridor = min(max((distValley - 36.0) / 145.0, 0.0), 1.0)
         corridor = corridor * corridor * (3.0 - 2.0 * corridor)
+
+        let outerRange = min(max((distValley - 115.0) / 210.0, 0.0), 1.0)
