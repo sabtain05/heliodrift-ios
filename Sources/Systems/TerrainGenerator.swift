@@ -196,3 +196,5 @@ final class HimalayanTerrainSystem {
             }
         }
 
+        let vSource = SCNGeometrySource(vertices: vertices)
+        let nSource = SCNGeometrySource(normals: normals)
