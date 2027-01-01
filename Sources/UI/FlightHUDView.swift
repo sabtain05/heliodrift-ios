@@ -258,3 +258,5 @@ struct FlightRootView: View {
             return "JF-17 THUNDER"
         }
     }
+
+    private var overlayDescription: String {
