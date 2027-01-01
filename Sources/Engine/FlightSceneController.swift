@@ -226,3 +226,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                 if firstFlareIdx < 0 { firstFlareIdx = idx }
                 break
             }
+        }
+
