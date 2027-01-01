@@ -28,3 +28,5 @@ struct FlightRootView: View {
     var body: some View {
         ZStack {
             if let ctrl = controller {
+                SceneKitFlightView(controller: ctrl)
+                    .ignoresSafeArea()
