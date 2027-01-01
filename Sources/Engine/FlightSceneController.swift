@@ -236,3 +236,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             }
         }
     }
+
+    func fireAntiMissile() {
