@@ -420,3 +420,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                 f.active = false
                 f.node.isHidden = true
                 continue
+            }
+            f.velocity.y -= 9.5 * dt
