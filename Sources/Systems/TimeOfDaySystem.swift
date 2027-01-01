@@ -200,3 +200,5 @@ final class TimeOfDaySystem {
     func makeSkyGradientImage(size: CGSize = CGSize(width: 64, height: 256)) -> UIImage {
         let renderer = UIGraphicsImageRenderer(size: size)
         return renderer.image { ctx in
+            let colors = [
+                UIColor(red: CGFloat(state.skyZenith.x), green: CGFloat(state.skyZenith.y), blue: CGFloat(state.skyZenith.z), alpha: 1.0).cgColor,
