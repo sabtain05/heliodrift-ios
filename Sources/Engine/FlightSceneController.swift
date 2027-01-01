@@ -600,3 +600,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let node = SCNNode()
         node.position = SCNVector3(pos.x, pos.y, pos.z)
         node.addParticleSystem(burst)
+        scene.rootNode.addChildNode(node)
+        node.runAction(SCNAction.sequence([SCNAction.wait(duration: 1.2), SCNAction.removeFromParentNode()]))
