@@ -80,3 +80,5 @@ final class FlightAudioEngine {
                 self.lp3 += (self.lp2 - self.lp3) * 0.022
 
                 self.fanPhase += twoPi * fanFreq * invSr
+                if self.fanPhase > twoPi { self.fanPhase -= twoPi }
+                self.turbinePhase += twoPi * turbineFreq * invSr
