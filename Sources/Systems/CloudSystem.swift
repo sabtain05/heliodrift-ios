@@ -34,3 +34,5 @@ final class CloudSystem {
             clusters.append(cluster)
         }
     }
+
+    func update(moveZ: Float, dt: Float, playerPos: SIMD3<Float>, tod: TimeOfDayState) -> Float {
