@@ -14,3 +14,5 @@ targets:
       - path: Sources
     info:
       path: Resources/Info.plist
+    settings:
+      base:
