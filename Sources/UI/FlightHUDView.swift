@@ -202,3 +202,5 @@ struct FlightRootView: View {
             .cornerRadius(7)
             .gesture(
                 DragGesture(minimumDistance: 0)
+                    .onChanged { _ in onPress() }
+                    .onEnded { _ in onRelease() }
