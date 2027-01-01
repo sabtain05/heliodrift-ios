@@ -8,3 +8,5 @@ final class CloudSystem {
         let node: SCNNode
         var position: SIMD3<Float>
         var drift: SIMD3<Float>
+        var radius: Float
+        var layer: Int
