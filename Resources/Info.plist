@@ -42,3 +42,5 @@
     </array>
     <key>NSMotionUsageDescription</key>
     <string>HELIODRIFT uses device motion for optional tilt-to-steer JF-17 flight control.</string>
+</dict>
+</plist>
