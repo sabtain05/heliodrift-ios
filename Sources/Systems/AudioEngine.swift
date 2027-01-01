@@ -42,3 +42,5 @@ final class FlightAudioEngine {
             try session.setActive(true)
         } catch {
             // Audio session activation is best-effort on Simulator
+        }
+
