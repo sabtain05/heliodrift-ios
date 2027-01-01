@@ -158,3 +158,5 @@ struct FlightRootView: View {
                         if telemetry.boostActive {
                             Text("• BOOST")
                                 .foregroundColor(.orange)
+                        }
+                    }
