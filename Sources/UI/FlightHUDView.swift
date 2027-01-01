@@ -238,3 +238,5 @@ struct FlightRootView: View {
                     .font(.system(size: 11, weight: .medium, design: .monospaced))
                     .foregroundColor(.gray)
                     .multilineTextAlignment(.center)
+            }
+            .padding(24)
