@@ -252,3 +252,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                 bestTarget = i
             }
         }
+
+        for cm in interceptors where !cm.active {
