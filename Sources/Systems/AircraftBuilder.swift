@@ -54,3 +54,5 @@ enum AircraftBuilder {
         // Centerline drop tank & twin ventral stability strakes
         let tank = SCNSphere(radius: 1.0)
         tank.materials = [hullMid]
+        let tankNode = SCNNode(geometry: tank)
+        tankNode.scale = SCNVector3(0.18, 0.16, 1.15)
