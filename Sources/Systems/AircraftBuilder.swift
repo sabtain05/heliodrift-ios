@@ -198,3 +198,5 @@ enum AircraftBuilder {
         return m
     }
 
+    private static func makeLightSphere(radius: CGFloat, color: UIColor) -> SCNNode {
+        let s = SCNSphere(radius: radius)
