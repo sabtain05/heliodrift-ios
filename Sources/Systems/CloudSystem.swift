@@ -14,3 +14,5 @@ final class CloudSystem {
 
     let rootNode = SCNNode()
     private var clusters: [Cluster] = []
+    private let puffTexture: UIImage
+    private let cloudMaterial: SCNMaterial
