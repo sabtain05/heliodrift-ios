@@ -150,3 +150,5 @@ struct FlightRootView: View {
                             .foregroundColor(.white)
                         Text("KM/H")
                             .font(.system(size: 12, weight: .semibold, design: .monospaced))
+                            .foregroundColor(.gray)
+                    }
