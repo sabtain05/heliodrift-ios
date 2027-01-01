@@ -488,3 +488,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let heatMult: Float = boostActive ? 1.48 : 1.0
         var maxAlert: Float = 0.0
 
+        for m in missiles where m.active {
+            m.age += dt
