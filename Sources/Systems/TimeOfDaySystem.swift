@@ -212,3 +212,5 @@ final class TimeOfDaySystem {
                     gradient,
                     start: CGPoint(x: 0, y: 0),
                     end: CGPoint(x: 0, y: size.height),
+                    options: []
+                )
