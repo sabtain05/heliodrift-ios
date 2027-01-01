@@ -58,3 +58,5 @@ final class CloudSystem {
                 clusters[i].position.x,
                 clusters[i].position.y,
                 clusters[i].position.z
+            )
+
