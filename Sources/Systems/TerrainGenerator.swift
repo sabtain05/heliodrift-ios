@@ -116,3 +116,5 @@ final class HimalayanTerrainSystem {
             weight = min(max(ridge * 1.85, 0.2), 1.0)
             sum += ridge * amp
             freq *= 2.12
+            amp *= 0.48
+        }
