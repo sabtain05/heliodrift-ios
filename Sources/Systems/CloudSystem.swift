@@ -54,3 +54,5 @@ final class CloudSystem {
                 resetCluster(&clusters[i], z: -Float.random(in: 560...680))
             }
 
+            clusters[i].node.position = SCNVector3(
+                clusters[i].position.x,
