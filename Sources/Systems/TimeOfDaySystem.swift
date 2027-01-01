@@ -202,3 +202,5 @@ final class TimeOfDaySystem {
         return renderer.image { ctx in
             let colors = [
                 UIColor(red: CGFloat(state.skyZenith.x), green: CGFloat(state.skyZenith.y), blue: CGFloat(state.skyZenith.z), alpha: 1.0).cgColor,
+                UIColor(red: CGFloat(state.skyMid.x), green: CGFloat(state.skyMid.y), blue: CGFloat(state.skyMid.z), alpha: 1.0).cgColor,
+                UIColor(red: CGFloat(state.skyHorizon.x), green: CGFloat(state.skyHorizon.y), blue: CGFloat(state.skyHorizon.z), alpha: 1.0).cgColor,
