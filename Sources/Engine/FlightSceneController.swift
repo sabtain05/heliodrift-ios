@@ -528,3 +528,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                     }
                 }
             }
+
+            m.node.position = SCNVector3(m.position.x, m.position.y, m.position.z)
