@@ -12,3 +12,5 @@ A native iOS 3D open-world **JF-17 Thunder** flight experience across the Himala
   - **Evening (16:00–18:59):** Golden-hour amber/orange horizon and dramatic canyon shadows.
   - **Night (19:00–04:59):** Deep navy sky, moonlight, twinkling 3D starfield, and glowing navigation lights.
 - **Dynamic 3D Volumetric Clouds:** Three altitude layers of procedural billowy clouds that naturally surround and partially obscure the aircraft when flying through them.
+- **Relentless Heat-Seeking SAMs & Active Defense:** Ridge-launched IR heat-seeking rockets lock onto your JF-17's engine burner heat (tracking even harder during `BOOST`) and never give up until you deploy **Flares** (`FLARE`) or shoot them down mid-air with your **Anti-Missile Interceptors** (`INTERCEPT`).
+- **Real Terrain Collision (CFIT) & GPWS:** Authentic mountain/canyon collision detection with live `TERRAIN • PULL UP` cautions and cockpit GPWS warning tones.
