@@ -688,3 +688,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             t.speedKmh = kmh
             t.altitudeMeters = alt
             t.boostActive = curBoost
+            t.phaseName = phase
+            t.clockText = clock
