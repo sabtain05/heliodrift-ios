@@ -210,3 +210,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     func deployFlares() {
         guard state == .playing, flareCooldown <= 0.0 else { return }
         flareCooldown = FlightConfig.flareCooldown
+        audio.triggerFlare()
+        lightHaptic.impactOccurred()
