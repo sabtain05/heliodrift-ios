@@ -550,3 +550,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
     private func spawnSamMissile() {
         for m in missiles where !m.active {
+            let side: Float = Bool.random() ? -1.0 : 1.0
+            let launchX = min(max(playerPos.x + side * Float.random(in: 34...82), -98.0), 98.0)
