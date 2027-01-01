@@ -10,3 +10,5 @@ struct SceneKitFlightView: UIViewRepresentable {
         view.delegate = controller
         view.isPlaying = true
         view.loops = true
+        view.preferredFramesPerSecond = 60
+        view.antialiasingMode = .multisampling4X
