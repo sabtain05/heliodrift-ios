@@ -144,3 +144,5 @@ final class FlightAudioEngine {
 
         self.sourceNode = node
         engine.attach(node)
+        engine.connect(node, to: engine.mainMixerNode, format: format)
+        try? engine.start()
