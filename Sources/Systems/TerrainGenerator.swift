@@ -52,3 +52,5 @@ final class HimalayanTerrainSystem {
 
     static func sampleHeight(worldX: Float, worldZ: Float) -> Float {
         let vx = valleyCenterX(worldZ)
+        let distValley = abs(worldX - vx)
+
