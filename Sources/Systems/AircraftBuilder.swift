@@ -92,3 +92,5 @@ enum AircraftBuilder {
         let coreCone = SCNCone(topRadius: 0.0, bottomRadius: 0.13, height: 0.65)
         let coreMat = emissiveMaterial(UIColor(red: 1.0, green: 0.96, blue: 0.82, alpha: 0.95))
         coreCone.materials = [coreMat]
+        let flameCore = SCNNode(geometry: coreCone)
+        flameCore.position = SCNVector3(0, 0, 2.85)
