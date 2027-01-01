@@ -412,3 +412,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         updateVisualNodes()
         syncHUD()
     }
+
+    private func updateFlares(dt: Float, moveZ: Float) {
