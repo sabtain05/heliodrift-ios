@@ -6,3 +6,5 @@ import simd
 
 final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
     let scene = SCNScene()
+    let telemetry: HUDTelemetry
+    let audio = FlightAudioEngine()
