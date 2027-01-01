@@ -118,3 +118,5 @@ enum AircraftBuilder {
             portNavNode: portNav,
             stbdNavNode: stbdNav,
             tailStrobeNode: tailStrobe
+        )
+    }
