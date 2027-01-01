@@ -12,3 +12,5 @@ struct JF17Rig {
 }
 
 enum AircraftBuilder {
+    static func buildJF17() -> JF17Rig {
+        let root = SCNNode()
