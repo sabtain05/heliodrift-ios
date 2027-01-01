@@ -38,3 +38,5 @@ struct FlightRootView: View {
                                 ctrl.setTouchSteer(x: sx, y: sy)
                             }
                             .onEnded { _ in
+                                ctrl.setTouchSteer(x: 0, y: 0)
+                            }
