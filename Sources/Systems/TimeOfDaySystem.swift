@@ -160,3 +160,5 @@ final class TimeOfDaySystem {
     private func sample(hours rawH: Float, blend: Float) {
         var h = rawH
         while h < 0 { h += 24 }
+        while h >= 24 { h -= 24 }
+
