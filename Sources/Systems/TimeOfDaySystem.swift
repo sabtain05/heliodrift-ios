@@ -140,3 +140,5 @@ final class TimeOfDaySystem {
         if h >= 5.0 && h < 11.0 { return .morning }
         if h >= 11.0 && h < 16.0 { return .noon }
         if h >= 16.0 && h < 19.0 { return .evening }
+        return .night
+    }
