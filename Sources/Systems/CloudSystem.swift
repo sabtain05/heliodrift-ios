@@ -52,3 +52,5 @@ final class CloudSystem {
 
             if clusters[i].position.z > 85.0 {
                 resetCluster(&clusters[i], z: -Float.random(in: 560...680))
+            }
+
