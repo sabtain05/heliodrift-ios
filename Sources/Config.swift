@@ -20,3 +20,5 @@ enum FlightConfig {
 
     static let terrainChunks: Int = 8
     static let terrainGridX: Int = 46
+    static let terrainGridZ: Int = 14
+    static let terrainWidth: Float = 720.0
