@@ -20,3 +20,5 @@ final class HimalayanTerrainSystem {
         mat.roughness.contents = 0.88
         mat.specular.contents = UIColor(white: 0.22, alpha: 1.0)
         self.sharedMaterial = mat
+
+        for i in 0..<FlightConfig.terrainChunks {
