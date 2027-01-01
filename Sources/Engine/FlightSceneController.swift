@@ -458,3 +458,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
             for m in missiles where m.active {
                 if simd_distance(cm.position, m.position) < 5.8 {
                     let mid = (cm.position + m.position) * 0.5
+                    spawnExplosionBurst(at: mid)
+                    m.active = false
