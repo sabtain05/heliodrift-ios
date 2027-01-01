@@ -124,3 +124,5 @@ final class CloudSystem {
         var pixels = [UInt8](repeating: 0, count: size * size * 4)
         for y in 0..<size {
             let ny = (Float(y) / Float(size - 1)) * 2.0 - 1.0
+            for x in 0..<size {
+                let nx = (Float(x) / Float(size - 1)) * 2.0 - 1.0
