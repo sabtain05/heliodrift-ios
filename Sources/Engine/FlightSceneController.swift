@@ -678,3 +678,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         let mWarn = missileAlert > 0.25
         let fReady = flareCooldown <= 0.01
         let iReady = interceptorCooldown <= 0.01
+        let mist = Double(min(max(cloudImmersion * 0.45, 0.0), 0.45))
+        let tilt = tiltEnabled
