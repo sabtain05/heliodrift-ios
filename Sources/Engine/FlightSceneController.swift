@@ -246,3 +246,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         var bestTarget = -1
         var bestDist: Float = 1e9
         for (i, m) in missiles.enumerated() where m.active && m.tracking {
+            let d = simd_distance(playerPos, m.position)
+            if d < bestDist {
