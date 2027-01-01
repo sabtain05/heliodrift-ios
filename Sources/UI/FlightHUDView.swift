@@ -78,3 +78,5 @@ struct FlightRootView: View {
                 .font(.system(size: 12, weight: .bold, design: .monospaced))
                 .padding(.horizontal, 12)
                 .padding(.vertical, 8)
+                .background(Color.black.opacity(0.62))
+                .overlay(RoundedRectangle(cornerRadius: 6).stroke(Color.cyan.opacity(0.45), lineWidth: 1))
