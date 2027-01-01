@@ -150,3 +150,5 @@ final class TimeOfDaySystem {
             let azim = -0.85 + 1.70 * dayT
             return simd_normalize(SIMD3(azim, elev, -0.82))
         }
+        let nightH = h >= 19.0 ? (h - 19.0) : (h + 5.0)
+        let nightT = nightH / 10.0
