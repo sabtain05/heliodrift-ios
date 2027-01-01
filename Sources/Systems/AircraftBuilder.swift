@@ -88,3 +88,5 @@ enum AircraftBuilder {
         flameOuter.position = SCNVector3(0, 0, 3.0)
         flameOuter.eulerAngles.x = .pi * 0.5
         root.addChildNode(flameOuter)
+
+        let coreCone = SCNCone(topRadius: 0.0, bottomRadius: 0.13, height: 0.65)
