@@ -8,3 +8,5 @@ enum FlightConfig {
 
     static let speedMinKmh: Float = 480.0
     static let speedCruiseKmh: Float = 840.0
+    static let speedMaxKmh: Float = 1480.0
+    static let speedToWorld: Float = 0.088
