@@ -144,3 +144,5 @@ final class HimalayanTerrainSystem {
         let altSnow = min(max((y - snowHeight) / 28.0, 0.0), 1.0)
         let glacier = min(max((ny - 0.80) * 4.0, 0.0), 1.0) * min(max((y + 4.0) / 20.0, 0.0), 1.0)
         let snowFactor = min(max(altSnow * slopeSnow + glacier * 0.85, 0.0), 1.0)
+
+        let valleyCol = SIMD3<Float>(0.21, 0.25, 0.26)
