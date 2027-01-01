@@ -194,3 +194,5 @@ final class HimalayanTerrainSystem {
                 let d = UInt32((iz + 1) * gx + ix + 1)
                 indices.append(contentsOf: [a, b, c, b, d, c])
             }
+        }
+
