@@ -6,3 +6,5 @@ enum GameState: Int {
     case title = 0
     case playing = 1
     case paused = 2
+    case crashed = 3
+}
