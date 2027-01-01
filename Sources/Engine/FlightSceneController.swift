@@ -592,3 +592,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
         burst.particleLifeSpan = 0.65
         burst.particleSize = 0.85
         burst.particleVelocity = 22.0
+        burst.particleVelocityVariation = 10.0
+        burst.spreadingAngle = 180
