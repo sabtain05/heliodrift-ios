@@ -42,3 +42,5 @@ final class CloudSystem {
             blue: CGFloat(tod.cloudLitColor.z),
             alpha: 0.78
         )
+
+        var maxImmersion: Float = 0.0
