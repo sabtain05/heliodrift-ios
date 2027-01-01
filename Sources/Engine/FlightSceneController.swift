@@ -494,3 +494,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                 // Relentless IR heat-seeker locked onto the JF-17's burner heat
                 let desired = simd_normalize(burnerPos - m.position)
                 var speed = simd_length(m.velocity)
+                let targetSpeed = (108.0 + difficulty * 26.0) * (boostActive ? 1.14 : 1.0)
+                speed += (targetSpeed - speed) * min(max(dt * 1.8, 0.0), 1.0)
