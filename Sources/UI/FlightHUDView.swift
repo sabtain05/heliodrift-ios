@@ -130,3 +130,5 @@ struct FlightRootView: View {
                 VStack(spacing: 9) {
                     combatTapButton(title: "INTERCEPT", border: .cyan, ready: telemetry.interceptorReady) {
                         ctrl.fireAntiMissile()
+                    }
+                    combatTapButton(title: "FLARE", border: .green, ready: telemetry.flaresReady) {
