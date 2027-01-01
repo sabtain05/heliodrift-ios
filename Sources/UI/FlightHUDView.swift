@@ -180,3 +180,5 @@ struct FlightRootView: View {
         }
     }
 
+    private func combatTapButton(title: String, border: Color, ready: Bool, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
