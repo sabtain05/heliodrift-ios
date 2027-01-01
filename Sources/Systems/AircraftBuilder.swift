@@ -10,3 +10,5 @@ struct JF17Rig {
     let stbdNavNode: SCNNode
     let tailStrobeNode: SCNNode
 }
+
+enum AircraftBuilder {
