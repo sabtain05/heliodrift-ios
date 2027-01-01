@@ -174,3 +174,5 @@ final class FlightAudioEngine {
     }
 
     func triggerFlare() {
+        lock.lock()
+        flareEnv = 1.0
