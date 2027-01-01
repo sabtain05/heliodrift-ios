@@ -440,3 +440,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
                     let d = simd_distance(cm.position, m.position)
                     if d < bestD { bestD = d; nextIdx = j }
                 }
+                cm.targetMissileIndex = nextIdx
+            }
