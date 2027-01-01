@@ -198,3 +198,5 @@ final class FlightSceneController: NSObject, SCNSceneRendererDelegate {
 
     func toggleTiltSteering() {
         tiltEnabled.toggle()
+        if tiltEnabled && motionManager.isDeviceMotionAvailable {
+            motionManager.deviceMotionUpdateInterval = 1.0 / 60.0
